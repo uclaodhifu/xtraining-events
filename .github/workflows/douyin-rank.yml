@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "xtraining-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/douyin-creators.json data/douyin-rank.json public/douyin-rank.json public/covers/
+          git add data/douyin-creators.json data/douyin-rank.json public/douyin-rank.json public/covers/ public/avatars/
           if git diff --cached --quiet; then echo "没有变化"; exit 0; fi
           git commit -m "抖音热门视频榜更新 $(TZ=Asia/Shanghai date +%F)"
           git push

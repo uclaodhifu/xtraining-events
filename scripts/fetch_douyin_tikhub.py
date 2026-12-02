@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CREATORS_FILE = ROOT / "data" / "douyin-creators.json"
 RANK_FILE = ROOT / "data" / "douyin-rank.json"
 COVERS_DIR = ROOT / "public" / "covers"
+AVATARS_DIR = ROOT / "public" / "avatars"
 BJ = dt.timezone(dt.timedelta(hours=8))
 
 BASE_URL = os.environ.get("TIKHUB_BASE_URL", "https://api.tikhub.io").rstrip("/")
@@ -131,6 +132,37 @@ def download_cover(url: str, video_id: str) -> bool:
         return False
 
 
+def pick_avatar_url(aweme: dict) -> str:
+    author = aweme.get("author") or {}
+    for key in ("avatar_thumb", "avatar_medium", "avatar_larger"):
+        obj = author.get(key) or {}
+        urls = obj.get("url_list") or []
+        for u in urls:
+            if isinstance(u, str) and u.startswith("http"):
+                return u
+    return ""
+
+
+def download_avatar(url: str, key: str) -> bool:
+    AVATARS_DIR.mkdir(parents=True, exist_ok=True)
+    dst = AVATARS_DIR / f"{key}.jpg"
+    if dst.exists() and dst.stat().st_size > 512:
+        return True
+    if not url:
+        return False
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = resp.read()
+        if len(data) < 512:
+            return False
+        dst.write_bytes(data)
+        return True
+    except Exception as e:
+        print(f"头像下载失败({key})：{e}", file=sys.stderr)
+        return False
+
+
 def fmt_duration(ms: int) -> str:
     sec = max(0, int(ms or 0) // 1000)
     if sec == 0:
@@ -166,11 +198,13 @@ def main():
     now_bj = dt.datetime.now(BJ)
     weekly_days = int(cfg.get("weeklyDays") or 14)
     default_top_n = int(cfg.get("defaultTopN") or 3)
-    cover_base = str(cfg.get("coverBaseUrl") or "https://xtraining-events.vercel.app/covers").rstrip("/")
+    cover_base = str(cfg.get("coverBaseUrl") or "https://events.linshan.cloud/covers").rstrip("/")
+    avatar_base = cover_base[:-len("/covers")] + "/avatars" if cover_base.endswith("/covers") else "https://events.linshan.cloud/avatars"
     cutoff_ts = int((now_bj - dt.timedelta(days=weekly_days)).timestamp())
 
     all_items = []
     used_covers = set()
+    used_avatars = set()
     cfg_dirty = False
 
     for c in active:
@@ -193,12 +227,21 @@ def main():
             print(f"{name or sec_uid[:12]} 未拉到作品，跳过", file=sys.stderr)
             continue
 
+        first_author = awemes[0].get("author") or {}
         if not name:
-            nick = str(((awemes[0].get("author") or {}).get("nickname")) or "").strip()
+            nick = str(first_author.get("nickname") or "").strip()
             if nick:
                 name = nick
                 c["name"] = nick
                 cfg_dirty = True
+
+        avatar_key = re.sub(r"[^A-Za-z0-9_-]", "", str(first_author.get("uid") or sec_uid[:20])) or sec_uid[:16]
+        creator_avatar_url = ""
+        if not args.no_covers:
+            av_src = pick_avatar_url(awemes[0])
+            if download_avatar(av_src, avatar_key):
+                creator_avatar_url = f"{avatar_base}/{avatar_key}.jpg"
+                used_avatars.add(f"{avatar_key}.jpg")
 
         parsed = []
         for a in awemes:
@@ -219,7 +262,7 @@ def main():
             if ctime >= cutoff_ts and "weekly" not in boards:
                 boards.insert(0, "weekly")
 
-            parsed.append({
+            entry = {
                 "id": f"dy-{vid}",
                 "videoId": vid,
                 "title": clean_title(a.get("desc") or "", f"{author_name} 的热门视频"),
@@ -237,7 +280,10 @@ def main():
                 "duration": duration,
                 "_ctime": ctime,
                 "_coverSrc": pick_cover_url(a),
-            })
+            }
+            if creator_avatar_url:
+                entry["creatorAvatar"] = creator_avatar_url
+            parsed.append(entry)
 
         # 0) 近期新发（供今日更新使用）：保留近 3 天内所有新发视频，避免刚发点赞少被筛掉
         today_cutoff = int((now_bj - dt.timedelta(hours=24)).timestamp())
@@ -319,10 +365,14 @@ def main():
     if cfg_dirty:
         CREATORS_FILE.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    # 清理不再上榜的旧封面图
+    # 清理不再上榜的旧封面图和旧头像
     if not args.no_covers and COVERS_DIR.exists():
         for f in COVERS_DIR.glob("*.jpg"):
             if f.name not in used_covers:
+                f.unlink(missing_ok=True)
+    if not args.no_covers and AVATARS_DIR.exists():
+        for f in AVATARS_DIR.glob("*.jpg"):
+            if f.name not in used_avatars:
                 f.unlink(missing_ok=True)
 
     iso = now_bj.isocalendar()

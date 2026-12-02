@@ -120,7 +120,7 @@ def main():
             "comments": max(0, int(it.get("comments") or 0)),
             "hot": compute_hot(it),
         }
-        for opt in ("creatorTag", "url", "videoId", "cover", "creatorLink", "published", "duration"):
+        for opt in ("creatorTag", "url", "videoId", "cover", "creatorAvatar", "creatorLink", "published", "duration"):
             if it.get(opt):
                 val = str(it[opt]).strip()
                 if val:
