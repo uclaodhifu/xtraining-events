@@ -1,0 +1,264 @@
+{
+ "updated": "2026-12-02",
+ "weekLabel": "2026年第49周",
+ "boards": [
+  {
+   "id": "weekly",
+   "title": "周榜",
+   "subtitle": "2026年第49周 · 健身热门",
+   "showTrend": true
+  },
+  {
+   "id": "all",
+   "title": "总榜",
+   "subtitle": "历史高赞高藏总榜",
+   "showTrend": false,
+   "includeAll": true
+  },
+  {
+   "id": "prep",
+   "title": "备赛专场",
+   "subtitle": "自然健美 · 备赛造型精选",
+   "showTrend": false
+  }
+ ],
+ "items": [
+  {
+   "id": "dy-zoey-core",
+   "title": "马甲线养成计划：10分钟深层核心燃脂，零基础也能跟完",
+   "creator": "周六野Zoey",
+   "category": "减脂跟练",
+   "boards": [],
+   "weekly": false,
+   "likes": 412000,
+   "collects": 216000,
+   "comments": 9520,
+   "hot": 872560,
+   "creatorTag": "女生塑形 · 体态",
+   "creatorLink": "周六野Zoey",
+   "published": "2026-09-14",
+   "duration": "10:15",
+   "trend": 0,
+   "isNew": false
+  },
+  {
+   "id": "dy-lxj-deadlift",
+   "title": "硬拉腰疼的真正元凶：髋铰链与核心腹压一次讲透",
+   "creator": "吕小军",
+   "category": "力量科普",
+   "boards": [],
+   "weekly": false,
+   "likes": 318000,
+   "collects": 142000,
+   "comments": 6840,
+   "hot": 622520,
+   "creatorTag": "举重 · 力量",
+   "creatorLink": "吕小军",
+   "published": "2026-10-18",
+   "duration": "03:12",
+   "trend": 0,
+   "isNew": false
+  },
+  {
+   "id": "dy-ksw-chest",
+   "title": "上胸练不饱满？上斜哑铃卧推角度与轨迹保姆级教程",
+   "creator": "凯圣王",
+   "category": "增肌教学",
+   "boards": [
+    "prep"
+   ],
+   "weekly": false,
+   "likes": 289000,
+   "collects": 135400,
+   "comments": 5320,
+   "hot": 575760,
+   "creatorTag": "健身科普 · 增肌",
+   "creatorLink": "凯圣王",
+   "published": "2026-10-05",
+   "duration": "02:42",
+   "trend": 0,
+   "isNew": false
+  },
+  {
+   "id": "dy-lgh-hiit",
+   "title": "20分钟居家无跳跃燃脂跟练，不伤膝盖也能暴汗",
+   "creator": "刘畊宏",
+   "category": "减脂跟练",
+   "boards": [
+    "weekly"
+   ],
+   "weekly": true,
+   "likes": 243000,
+   "collects": 61800,
+   "comments": 7250,
+   "hot": 388350,
+   "creatorTag": "跟练 · 燃脂",
+   "creatorLink": "刘畊宏",
+   "published": "2026-11-28",
+   "duration": "04:12",
+   "trend": -1,
+   "isNew": false
+  },
+  {
+   "id": "dy-zoey-posture",
+   "title": "改善圆肩驼背！每天8分钟开肩瘦背跟练，体态立刻变挺拔",
+   "creator": "周六野Zoey",
+   "category": "减脂跟练",
+   "boards": [
+    "weekly"
+   ],
+   "weekly": true,
+   "likes": 168900,
+   "collects": 94300,
+   "comments": 2890,
+   "hot": 366170,
+   "creatorTag": "女生塑形 · 体态",
+   "creatorLink": "周六野Zoey",
+   "published": "2026-11-27",
+   "duration": "08:05",
+   "trend": 1,
+   "isNew": false
+  },
+  {
+   "id": "dy-ksw-lat",
+   "title": "背肌练不厚？高位下拉这3个发力细节立刻拉满背阔肌",
+   "creator": "凯圣王",
+   "category": "增肌教学",
+   "boards": [
+    "weekly"
+   ],
+   "weekly": true,
+   "likes": 186400,
+   "collects": 74200,
+   "comments": 4120,
+   "hot": 347160,
+   "creatorTag": "健身科普 · 增肌",
+   "creatorLink": "凯圣王",
+   "published": "2026-11-29",
+   "duration": "02:34",
+   "trend": 2,
+   "isNew": false
+  },
+  {
+   "id": "dy-ywwjy-bench",
+   "title": "卧推总卡重量？用生物力学拆解起桥、沉肩与触胸点",
+   "creator": "仰望尾迹云",
+   "category": "力量科普",
+   "boards": [
+    "weekly"
+   ],
+   "weekly": true,
+   "likes": 152800,
+   "collects": 89500,
+   "comments": 3680,
+   "hot": 342840,
+   "creatorTag": "训练科普 · 增肌",
+   "creatorLink": "仰望尾迹云",
+   "published": "2026-11-30",
+   "duration": "03:45",
+   "trend": 4,
+   "isNew": false
+  },
+  {
+   "id": "dy-lxj-squat",
+   "title": "吕小军亲授：深蹲脚踝受限怎么办？3步找到你的黄金站距",
+   "creator": "吕小军",
+   "category": "力量科普",
+   "boards": [
+    "weekly"
+   ],
+   "weekly": true,
+   "likes": 139200,
+   "collects": 58400,
+   "comments": 2410,
+   "hot": 263230,
+   "creatorTag": "举重 · 力量",
+   "creatorLink": "吕小军",
+   "published": "2026-12-01",
+   "duration": "02:18",
+   "isNew": true
+  },
+  {
+   "id": "dy-ksw-delt",
+   "title": "侧平举总是斜方肌酸？换这个手腕角度让中束炸裂充血",
+   "creator": "凯圣王",
+   "category": "增肌教学",
+   "boards": [
+    "weekly"
+   ],
+   "weekly": true,
+   "likes": 114600,
+   "collects": 52100,
+   "comments": 1820,
+   "hot": 224260,
+   "creatorTag": "健身科普 · 增肌",
+   "creatorLink": "凯圣王",
+   "published": "2026-11-26",
+   "duration": "01:56",
+   "trend": 0,
+   "isNew": false
+  },
+  {
+   "id": "dy-ywwjy-restpause",
+   "title": "休息暂停法真比传统组更增肌？2026最新元分析硬核解读",
+   "creator": "仰望尾迹云",
+   "category": "力量科普",
+   "boards": [
+    "weekly",
+    "prep"
+   ],
+   "weekly": true,
+   "likes": 92400,
+   "collects": 47800,
+   "comments": 2150,
+   "hot": 194450,
+   "creatorTag": "训练科普 · 增肌",
+   "creatorLink": "仰望尾迹云",
+   "published": "2026-12-01",
+   "duration": "04:08",
+   "isNew": true
+  },
+  {
+   "id": "dy-qjc-peakweek",
+   "title": "备赛最后一周充碳脱水怎么安排？职业赛场20年实战复盘",
+   "creator": "钱吉成",
+   "category": "健美备赛",
+   "boards": [
+    "weekly",
+    "prep"
+   ],
+   "weekly": true,
+   "likes": 76500,
+   "collects": 39200,
+   "comments": 1940,
+   "hot": 160720,
+   "creatorTag": "健美 · 备赛",
+   "creatorLink": "钱吉成",
+   "published": "2026-11-29",
+   "duration": "03:20",
+   "trend": 3,
+   "isNew": false
+  },
+  {
+   "id": "dy-qjc-posing",
+   "title": "古典健体台上造型怎么摆才显宽？裁判视角逐帧拆解",
+   "creator": "钱吉成",
+   "category": "健美备赛",
+   "boards": [
+    "weekly",
+    "prep"
+   ],
+   "weekly": true,
+   "likes": 64200,
+   "collects": 28600,
+   "comments": 1360,
+   "hot": 125480,
+   "creatorTag": "健美 · 备赛",
+   "creatorLink": "钱吉成",
+   "published": "2026-11-25",
+   "duration": "02:49",
+   "trend": -2,
+   "isNew": false
+  }
+ ]
+}

@@ -19,4 +19,9 @@ X Training App「赛事」页的数据源。每周自动抓取国内健美/健�
 `.github/workflows/update.yml`：每周一次（北京时间周一 6:17），在 Linux 机器上跑，约 1 分钟，有变化才提交。
 抓到的少于 20 场会当作接口出问题，不覆盖旧数据。
 
+## 抖音热门视频榜
+- 源文件：`data/douyin-rank.json`；生成脚本：`python3 scripts/build_douyin_rank.py`（加 `--auto-trend` 可根据上次周榜名次自动算升降趋势）。
+- 发布地址：https://xtraining-events.vercel.app/douyin-rank.json
+- 推送 `data/douyin-rank.json` 后会自动重新生成并发布，App 下拉刷新即可拿到最新榜单。
+
 数据地址：https://xtraining-events.vercel.app/events.json（Vercel 项目 xtraining-events，Root Directory = public）

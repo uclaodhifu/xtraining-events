@@ -8,7 +8,7 @@ on:
   workflow_dispatch:         # 也可以在 Actions 页面手动点 Run workflow
   push:
     branches: [main]
-    paths: ['scripts/**', 'data/manual.json']
+    paths: ['scripts/**', 'data/manual.json', 'data/douyin-rank.json']
 
 permissions:
   contents: write
@@ -25,11 +25,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: 抓取并生成 events.json
         run: python3 scripts/build.py
+      - name: 生成抖音热门视频榜 douyin-rank.json
+        run: python3 scripts/build_douyin_rank.py
       - name: 有变化就提交
         run: |
           git config user.name "xtraining-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add public/events.json data/results.json
+          git add public/events.json public/douyin-rank.json data/results.json
           if git diff --cached --quiet; then echo "没有变化"; exit 0; fi
-          git commit -m "赛事数据更新 $(TZ=Asia/Shanghai date +%F)"
+          git commit -m "赛事与榜单数据更新 $(TZ=Asia/Shanghai date +%F)"
           git push
