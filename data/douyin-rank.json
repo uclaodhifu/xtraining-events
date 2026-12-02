@@ -4,7 +4,7 @@
     {
       "id": "today",
       "title": "今日更新",
-      "subtitle": "今日新发 14 条",
+      "subtitle": "今日新发 5 条",
       "showTrend": false
     },
     {
@@ -33,12 +33,13 @@
       "url": "https://www.douyin.com/video/7607640242580974011",
       "creatorLink": "https://v.douyin.com/uJ95qiUOVn8/",
       "likes": 170870,
-      "collects": 10032,
+      "collects": 10031,
       "comments": 2977,
-      "hot": 199865,
+      "hot": 199863,
       "published": "2026-02-17",
       "duration": "20:18",
-      "cover": "https://xtraining-events.vercel.app/covers/7607640242580974011.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/1359437806450764.jpg",
+      "cover": "https://events.linshan.cloud/covers/7607640242580974011.jpg"
     },
     {
       "id": "dy-7448080069974560039",
@@ -50,13 +51,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7448080069974560039",
       "creatorLink": "https://v.douyin.com/uJ95qiUOVn8/",
-      "likes": 163435,
-      "collects": 11035,
+      "likes": 163441,
+      "collects": 11036,
       "comments": 2206,
-      "hot": 192123,
+      "hot": 192131,
       "published": "2024-12-14",
       "duration": "17:04",
-      "cover": "https://xtraining-events.vercel.app/covers/7448080069974560039.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/1359437806450764.jpg",
+      "cover": "https://events.linshan.cloud/covers/7448080069974560039.jpg"
     },
     {
       "id": "dy-7613217254789195185",
@@ -68,13 +70,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7613217254789195185",
       "creatorLink": "https://v.douyin.com/uJ95qiUOVn8/",
-      "likes": 35406,
-      "collects": 24473,
+      "likes": 35420,
+      "collects": 24488,
       "comments": 1221,
-      "hot": 88015,
+      "hot": 88059,
       "published": "2026-03-04",
       "duration": "16:38",
-      "cover": "https://xtraining-events.vercel.app/covers/7613217254789195185.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/1359437806450764.jpg",
+      "cover": "https://events.linshan.cloud/covers/7613217254789195185.jpg"
     },
     {
       "id": "dy-7653284564262223610",
@@ -86,13 +89,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7653284564262223610",
       "creatorLink": "https://v.douyin.com/uJ95qiUOVn8/",
-      "likes": 42811,
-      "collects": 18000,
+      "likes": 42816,
+      "collects": 17999,
       "comments": 1313,
-      "hot": 82750,
+      "hot": 82753,
       "published": "2026-06-20",
       "duration": "15:12",
-      "cover": "https://xtraining-events.vercel.app/covers/7653284564262223610.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/1359437806450764.jpg",
+      "cover": "https://events.linshan.cloud/covers/7653284564262223610.jpg"
     },
     {
       "id": "dy-7672951878644881337",
@@ -104,13 +108,58 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7672951878644881337",
       "creatorLink": "https://v.douyin.com/uJ95qiUOVn8/",
-      "likes": 38771,
-      "collects": 12355,
+      "likes": 38792,
+      "collects": 12357,
       "comments": 1159,
-      "hot": 66958,
+      "hot": 66983,
       "published": "2026-08-12",
       "duration": "15:44",
-      "cover": "https://xtraining-events.vercel.app/covers/7672951878644881337.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/1359437806450764.jpg",
+      "cover": "https://events.linshan.cloud/covers/7672951878644881337.jpg"
+    },
+    {
+      "id": "dy-7714677715866151296",
+      "videoId": "7714677715866151296",
+      "title": "周期训练和减载从长远看一定需要的 #肌肥大#科学健身#周期训练#减载 今天的自己反驳昨天的自己，现在的左脑反驳右脑，其实我觉得是很正常的一件事情。只有不断的反思总结才能不断的进步。",
+      "creator": "舜（接线上指导）",
+      "creatorTag": "健身博主",
+      "category": "健身综合",
+      "boards": [
+        "today",
+        "weekly"
+      ],
+      "url": "https://www.douyin.com/video/7714677715866151296",
+      "creatorLink": "https://v.douyin.com/zR6DihEeW4Y/",
+      "likes": 233,
+      "collects": 58,
+      "comments": 29,
+      "hot": 436,
+      "published": "2026-12-02",
+      "duration": "07:11",
+      "creatorAvatar": "https://events.linshan.cloud/avatars/2893525736493789.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714677715866151296.jpg"
+    },
+    {
+      "id": "dy-7714610458476988032",
+      "videoId": "7714610458476988032",
+      "title": "躯干B训练 #肌肥大#科学健身 1.器械侧平举x2组 74kgx10 67kgx10 2.上斜15°哑铃飞鸟x2组 25kgx6 20kgx8 3.蝴蝶机夹下胸x2组 138kgx",
+      "creator": "舜（接线上指导）",
+      "creatorTag": "健身博主",
+      "category": "健身综合",
+      "boards": [
+        "today",
+        "weekly"
+      ],
+      "url": "https://www.douyin.com/video/7714610458476988032",
+      "creatorLink": "https://v.douyin.com/zR6DihEeW4Y/",
+      "likes": 354,
+      "collects": 33,
+      "comments": 30,
+      "hot": 510,
+      "published": "2026-12-02",
+      "duration": "00:28",
+      "creatorAvatar": "https://events.linshan.cloud/avatars/2893525736493789.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714610458476988032.jpg"
     },
     {
       "id": "dy-7714256462974013568",
@@ -120,39 +169,18 @@
       "creatorTag": "健身博主",
       "category": "健身综合",
       "boards": [
-        "today",
         "weekly"
       ],
       "url": "https://www.douyin.com/video/7714256462974013568",
       "creatorLink": "https://v.douyin.com/zR6DihEeW4Y/",
-      "likes": 251,
-      "collects": 34,
+      "likes": 263,
+      "collects": 36,
       "comments": 11,
-      "hot": 352,
+      "hot": 368,
       "published": "2026-12-01",
       "duration": "02:24",
-      "cover": "https://xtraining-events.vercel.app/covers/7714256462974013568.jpg"
-    },
-    {
-      "id": "dy-7714243310739309967",
-      "videoId": "7714243310739309967",
-      "title": "关于减载 回复 @Dz.t的评论 #肌肥大#科学健身 我认为与其安排减载更重要的还是去反思自己的训练安排动作质量训练端的合理性 以及恢复端（饮食、睡眠、生活压力等） 那么已经出现这",
-      "creator": "舜（接线上指导）",
-      "creatorTag": "健身博主",
-      "category": "健身综合",
-      "boards": [
-        "today",
-        "weekly"
-      ],
-      "url": "https://www.douyin.com/video/7714243310739309967",
-      "creatorLink": "https://v.douyin.com/zR6DihEeW4Y/",
-      "likes": 347,
-      "collects": 42,
-      "comments": 9,
-      "hot": 458,
-      "published": "2026-12-01",
-      "duration": "03:17",
-      "cover": "https://xtraining-events.vercel.app/covers/7714243310739309967.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/2893525736493789.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714256462974013568.jpg"
     },
     {
       "id": "dy-7714235909798166159",
@@ -162,18 +190,18 @@
       "creatorTag": "健身博主",
       "category": "健身综合",
       "boards": [
-        "today",
         "weekly"
       ],
       "url": "https://www.douyin.com/video/7714235909798166159",
       "creatorLink": "https://v.douyin.com/zR6DihEeW4Y/",
-      "likes": 707,
-      "collects": 87,
-      "comments": 48,
-      "hot": 1025,
+      "likes": 750,
+      "collects": 89,
+      "comments": 51,
+      "hot": 1081,
       "published": "2026-12-01",
       "duration": "00:46",
-      "cover": "https://xtraining-events.vercel.app/covers/7714235909798166159.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/2893525736493789.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714235909798166159.jpg"
     },
     {
       "id": "dy-7714166980924062927",
@@ -187,13 +215,14 @@
       ],
       "url": "https://www.douyin.com/video/7714166980924062927",
       "creatorLink": "https://v.douyin.com/zR6DihEeW4Y/",
-      "likes": 818,
+      "likes": 836,
       "collects": 35,
       "comments": 61,
-      "hot": 1071,
+      "hot": 1089,
       "published": "2026-12-01",
       "duration": "03:48",
-      "cover": "https://xtraining-events.vercel.app/covers/7714166980924062927.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/2893525736493789.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714166980924062927.jpg"
     },
     {
       "id": "dy-7713945012618654184",
@@ -207,13 +236,14 @@
       ],
       "url": "https://www.douyin.com/video/7713945012618654184",
       "creatorLink": "https://v.douyin.com/zR6DihEeW4Y/",
-      "likes": 2221,
-      "collects": 522,
-      "comments": 59,
-      "hot": 3442,
+      "likes": 2264,
+      "collects": 544,
+      "comments": 63,
+      "hot": 3541,
       "published": "2026-11-30",
       "duration": "01:00",
-      "cover": "https://xtraining-events.vercel.app/covers/7713945012618654184.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/2893525736493789.jpg",
+      "cover": "https://events.linshan.cloud/covers/7713945012618654184.jpg"
     },
     {
       "id": "dy-7713902392961491392",
@@ -227,13 +257,14 @@
       ],
       "url": "https://www.douyin.com/video/7713902392961491392",
       "creatorLink": "https://v.douyin.com/zR6DihEeW4Y/",
-      "likes": 1169,
-      "collects": 226,
+      "likes": 1198,
+      "collects": 233,
       "comments": 62,
-      "hot": 1807,
+      "hot": 1850,
       "published": "2026-11-30",
       "duration": "03:24",
-      "cover": "https://xtraining-events.vercel.app/covers/7713902392961491392.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/2893525736493789.jpg",
+      "cover": "https://events.linshan.cloud/covers/7713902392961491392.jpg"
     },
     {
       "id": "dy-7712075380296239183",
@@ -247,31 +278,14 @@
       ],
       "url": "https://www.douyin.com/video/7712075380296239183",
       "creatorLink": "https://v.douyin.com/zR6DihEeW4Y/",
-      "likes": 1951,
-      "collects": 236,
+      "likes": 1958,
+      "collects": 238,
       "comments": 83,
-      "hot": 2672,
+      "hot": 2683,
       "published": "2026-11-25",
       "duration": "09:45",
-      "cover": "https://xtraining-events.vercel.app/covers/7712075380296239183.jpg"
-    },
-    {
-      "id": "dy-7709110360300728552",
-      "videoId": "7709110360300728552",
-      "title": "增肌期保持相对较低体脂有利于提升增肌效率 回复 @你的评论 #肌肥大#科学健身#增肌期 增肌期能保持一个相对较低体脂，一定是要保持一个相对较低体脂，你的肌肥大效率才能更高。所以对于",
-      "creator": "舜（接线上指导）",
-      "creatorTag": "健身博主",
-      "category": "健身综合",
-      "boards": [],
-      "url": "https://www.douyin.com/video/7709110360300728552",
-      "creatorLink": "https://v.douyin.com/zR6DihEeW4Y/",
-      "likes": 1378,
-      "collects": 303,
-      "comments": 95,
-      "hot": 2269,
-      "published": "2026-11-17",
-      "duration": "02:41",
-      "cover": "https://xtraining-events.vercel.app/covers/7709110360300728552.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/2893525736493789.jpg",
+      "cover": "https://events.linshan.cloud/covers/7712075380296239183.jpg"
     },
     {
       "id": "dy-7710592150862112704",
@@ -285,13 +299,55 @@
       ],
       "url": "https://www.douyin.com/video/7710592150862112704",
       "creatorLink": "https://v.douyin.com/zR6DihEeW4Y/",
-      "likes": 1431,
+      "likes": 1434,
       "collects": 44,
       "comments": 111,
-      "hot": 1852,
+      "hot": 1855,
       "published": "2026-11-21",
       "duration": "00:36",
-      "cover": "https://xtraining-events.vercel.app/covers/7710592150862112704.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/2893525736493789.jpg",
+      "cover": "https://events.linshan.cloud/covers/7710592150862112704.jpg"
+    },
+    {
+      "id": "dy-7709118762457249448",
+      "videoId": "7709118762457249448",
+      "title": "回复 @舜（接线上指导）的评论 #肌肥大#科学健身 通过单关节or多关节复合动作主辅项轮换、预先拉长缩短动作初始肌肉长度设置轮换、下降恒定上升阻力曲线轮换，这都是让我们能相对高频率",
+      "creator": "舜（接线上指导）",
+      "creatorTag": "健身博主",
+      "category": "健身综合",
+      "boards": [],
+      "url": "https://www.douyin.com/video/7709118762457249448",
+      "creatorLink": "https://v.douyin.com/zR6DihEeW4Y/",
+      "likes": 1007,
+      "collects": 253,
+      "comments": 46,
+      "hot": 1651,
+      "published": "2026-11-17",
+      "duration": "02:05",
+      "creatorAvatar": "https://events.linshan.cloud/avatars/2893525736493789.jpg",
+      "cover": "https://events.linshan.cloud/covers/7709118762457249448.jpg"
+    },
+    {
+      "id": "dy-7714663392002214265",
+      "videoId": "7714663392002214265",
+      "title": "220kg第三组，下一轮270×3？",
+      "creator": "豹力辰霖",
+      "creatorTag": "健身博主",
+      "category": "健身综合",
+      "boards": [
+        "today",
+        "weekly"
+      ],
+      "url": "https://www.douyin.com/video/7714663392002214265",
+      "creatorLink": "https://v.douyin.com/F-iMsoKJUJk/",
+      "likes": 159,
+      "collects": 3,
+      "comments": 21,
+      "hot": 228,
+      "published": "2026-12-02",
+      "duration": "00:16",
+      "creatorAvatar": "https://events.linshan.cloud/avatars/108915804642.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714663392002214265.jpg"
     },
     {
       "id": "dy-7714319576432288497",
@@ -301,18 +357,18 @@
       "creatorTag": "健身博主",
       "category": "健身综合",
       "boards": [
-        "today",
         "weekly"
       ],
       "url": "https://www.douyin.com/video/7714319576432288497",
       "creatorLink": "https://v.douyin.com/F-iMsoKJUJk/",
-      "likes": 1137,
-      "collects": 23,
-      "comments": 71,
-      "hot": 1396,
+      "likes": 1288,
+      "collects": 29,
+      "comments": 77,
+      "hot": 1577,
       "published": "2026-12-01",
       "duration": "01:25",
-      "cover": "https://xtraining-events.vercel.app/covers/7714319576432288497.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/108915804642.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714319576432288497.jpg"
     },
     {
       "id": "dy-7714247611003449338",
@@ -322,18 +378,18 @@
       "creatorTag": "健身博主",
       "category": "健身综合",
       "boards": [
-        "today",
         "weekly"
       ],
       "url": "https://www.douyin.com/video/7714247611003449338",
       "creatorLink": "https://v.douyin.com/F-iMsoKJUJk/",
-      "likes": 194,
-      "collects": 23,
-      "comments": 10,
-      "hot": 270,
+      "likes": 204,
+      "collects": 28,
+      "comments": 12,
+      "hot": 296,
       "published": "2026-12-01",
       "duration": "00:30",
-      "cover": "https://xtraining-events.vercel.app/covers/7714247611003449338.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/108915804642.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714247611003449338.jpg"
     },
     {
       "id": "dy-7714239646683717371",
@@ -343,18 +399,18 @@
       "creatorTag": "健身博主",
       "category": "健身综合",
       "boards": [
-        "today",
         "weekly"
       ],
       "url": "https://www.douyin.com/video/7714239646683717371",
       "creatorLink": "https://v.douyin.com/F-iMsoKJUJk/",
-      "likes": 386,
-      "collects": 37,
-      "comments": 20,
-      "hot": 520,
+      "likes": 436,
+      "collects": 46,
+      "comments": 23,
+      "hot": 597,
       "published": "2026-12-01",
       "duration": "00:41",
-      "cover": "https://xtraining-events.vercel.app/covers/7714239646683717371.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/108915804642.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714239646683717371.jpg"
     },
     {
       "id": "dy-7714161059871449851",
@@ -368,13 +424,14 @@
       ],
       "url": "https://www.douyin.com/video/7714161059871449851",
       "creatorLink": "https://v.douyin.com/F-iMsoKJUJk/",
-      "likes": 11,
+      "likes": 12,
       "collects": 1,
       "comments": 0,
-      "hot": 13,
+      "hot": 14,
       "published": "2026-12-01",
       "duration": "00:26",
-      "cover": "https://xtraining-events.vercel.app/covers/7714161059871449851.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/108915804642.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714161059871449851.jpg"
     },
     {
       "id": "dy-7713948341809626107",
@@ -388,13 +445,14 @@
       ],
       "url": "https://www.douyin.com/video/7713948341809626107",
       "creatorLink": "https://v.douyin.com/F-iMsoKJUJk/",
-      "likes": 184,
-      "collects": 1,
+      "likes": 191,
+      "collects": 2,
       "comments": 5,
-      "hot": 201,
+      "hot": 210,
       "published": "2026-11-30",
       "duration": "01:02",
-      "cover": "https://xtraining-events.vercel.app/covers/7713948341809626107.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/108915804642.jpg",
+      "cover": "https://events.linshan.cloud/covers/7713948341809626107.jpg"
     },
     {
       "id": "dy-7713942138958821242",
@@ -408,13 +466,14 @@
       ],
       "url": "https://www.douyin.com/video/7713942138958821242",
       "creatorLink": "https://v.douyin.com/F-iMsoKJUJk/",
-      "likes": 342,
-      "collects": 10,
+      "likes": 351,
+      "collects": 11,
       "comments": 11,
-      "hot": 395,
+      "hot": 406,
       "published": "2026-11-30",
       "duration": "01:56",
-      "cover": "https://xtraining-events.vercel.app/covers/7713942138958821242.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/108915804642.jpg",
+      "cover": "https://events.linshan.cloud/covers/7713942138958821242.jpg"
     },
     {
       "id": "dy-7713593991111002545",
@@ -428,13 +487,14 @@
       ],
       "url": "https://www.douyin.com/video/7713593991111002545",
       "creatorLink": "https://v.douyin.com/F-iMsoKJUJk/",
-      "likes": 480,
-      "collects": 30,
-      "comments": 44,
-      "hot": 672,
+      "likes": 497,
+      "collects": 31,
+      "comments": 48,
+      "hot": 703,
       "published": "2026-11-29",
       "duration": "01:42",
-      "cover": "https://xtraining-events.vercel.app/covers/7713593991111002545.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/108915804642.jpg",
+      "cover": "https://events.linshan.cloud/covers/7713593991111002545.jpg"
     },
     {
       "id": "dy-7712851941261347451",
@@ -448,13 +508,14 @@
       ],
       "url": "https://www.douyin.com/video/7712851941261347451",
       "creatorLink": "https://v.douyin.com/F-iMsoKJUJk/",
-      "likes": 3945,
+      "likes": 3954,
       "collects": 277,
       "comments": 412,
-      "hot": 5735,
+      "hot": 5744,
       "published": "2026-11-27",
       "duration": "00:55",
-      "cover": "https://xtraining-events.vercel.app/covers/7712851941261347451.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/108915804642.jpg",
+      "cover": "https://events.linshan.cloud/covers/7712851941261347451.jpg"
     },
     {
       "id": "dy-7713248121636321722",
@@ -468,13 +529,14 @@
       ],
       "url": "https://www.douyin.com/video/7713248121636321722",
       "creatorLink": "https://v.douyin.com/F-iMsoKJUJk/",
-      "likes": 2051,
-      "collects": 229,
-      "comments": 53,
-      "hot": 2668,
+      "likes": 2175,
+      "collects": 243,
+      "comments": 54,
+      "hot": 2823,
       "published": "2026-11-28",
       "duration": "03:39",
-      "cover": "https://xtraining-events.vercel.app/covers/7713248121636321722.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/108915804642.jpg",
+      "cover": "https://events.linshan.cloud/covers/7713248121636321722.jpg"
     },
     {
       "id": "dy-7713468599953078897",
@@ -488,13 +550,14 @@
       ],
       "url": "https://www.douyin.com/video/7713468599953078897",
       "creatorLink": "https://v.douyin.com/F-iMsoKJUJk/",
-      "likes": 687,
-      "collects": 27,
+      "likes": 708,
+      "collects": 29,
       "comments": 62,
-      "hot": 927,
+      "hot": 952,
       "published": "2026-11-29",
       "duration": "00:50",
-      "cover": "https://xtraining-events.vercel.app/covers/7713468599953078897.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/108915804642.jpg",
+      "cover": "https://events.linshan.cloud/covers/7713468599953078897.jpg"
     },
     {
       "id": "dy-7712086932251157241",
@@ -508,13 +571,36 @@
       ],
       "url": "https://www.douyin.com/video/7712086932251157241",
       "creatorLink": "https://v.douyin.com/F-iMsoKJUJk/",
-      "likes": 497,
-      "collects": 59,
+      "likes": 501,
+      "collects": 58,
       "comments": 32,
-      "hot": 711,
+      "hot": 713,
       "published": "2026-11-25",
       "duration": "01:05",
-      "cover": "https://xtraining-events.vercel.app/covers/7712086932251157241.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/108915804642.jpg",
+      "cover": "https://events.linshan.cloud/covers/7712086932251157241.jpg"
+    },
+    {
+      "id": "dy-7714578035327929619",
+      "videoId": "7714578035327929619",
+      "title": "【私教课跟练第20 期】付费内容免费分享！沉浸式胸部跟练计划！动作都一样！结果不一样？高手做训练会有那些不为人知的细节？！全程高能预警！一刀不剪干货满满！细节太多，千万别忘了收藏下",
+      "creator": "赵师的健身日常（成都良子）",
+      "creatorTag": "健身博主",
+      "category": "健身综合",
+      "boards": [
+        "today",
+        "weekly"
+      ],
+      "url": "https://www.douyin.com/video/7714578035327929619",
+      "creatorLink": "https://v.douyin.com/O8ARv-nHeY4/",
+      "likes": 4124,
+      "collects": 1630,
+      "comments": 57,
+      "hot": 7555,
+      "published": "2026-12-02",
+      "duration": "47:07",
+      "creatorAvatar": "https://events.linshan.cloud/avatars/92611810318.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714578035327929619.jpg"
     },
     {
       "id": "dy-7714511248703961722",
@@ -529,13 +615,14 @@
       ],
       "url": "https://www.douyin.com/video/7714511248703961722",
       "creatorLink": "https://v.douyin.com/O8ARv-nHeY4/",
-      "likes": 7555,
-      "collects": 2911,
-      "comments": 172,
-      "hot": 13893,
+      "likes": 12804,
+      "collects": 4724,
+      "comments": 242,
+      "hot": 22978,
       "published": "2026-12-02",
       "duration": "25:39",
-      "cover": "https://xtraining-events.vercel.app/covers/7714511248703961722.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/92611810318.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714511248703961722.jpg"
     },
     {
       "id": "dy-7713797220570919537",
@@ -549,33 +636,14 @@
       ],
       "url": "https://www.douyin.com/video/7713797220570919537",
       "creatorLink": "https://v.douyin.com/O8ARv-nHeY4/",
-      "likes": 6192,
-      "collects": 2423,
+      "likes": 6322,
+      "collects": 2495,
       "comments": 194,
-      "hot": 11620,
+      "hot": 11894,
       "published": "2026-11-30",
       "duration": "17:38",
-      "cover": "https://xtraining-events.vercel.app/covers/7713797220570919537.jpg"
-    },
-    {
-      "id": "dy-7713468867998289576",
-      "videoId": "7713468867998289576",
-      "title": "#英之素 土豆真是一个不错的食材，不方便做的宝贝们可以试试这款英之素的燕麦土豆粉，开水一冲就能吃，口味就和土豆泥差不多，加点黑胡椒盐就很好吃了。有需要的宝贝们可以试试，感谢支持！#",
-      "creator": "赵师的健身日常（成都良子）",
-      "creatorTag": "健身博主",
-      "category": "健身综合",
-      "boards": [
-        "weekly"
-      ],
-      "url": "https://www.douyin.com/video/7713468867998289576",
-      "creatorLink": "https://v.douyin.com/O8ARv-nHeY4/",
-      "likes": 986,
-      "collects": 82,
-      "comments": 23,
-      "hot": 1219,
-      "published": "2026-11-29",
-      "duration": "00:58",
-      "cover": "https://xtraining-events.vercel.app/covers/7713468867998289576.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/92611810318.jpg",
+      "cover": "https://events.linshan.cloud/covers/7713797220570919537.jpg"
     },
     {
       "id": "dy-7710071521074990329",
@@ -589,13 +657,14 @@
       ],
       "url": "https://www.douyin.com/video/7710071521074990329",
       "creatorLink": "https://v.douyin.com/O8ARv-nHeY4/",
-      "likes": 23685,
-      "collects": 10056,
+      "likes": 23862,
+      "collects": 10127,
       "comments": 365,
-      "hot": 44892,
+      "hot": 45211,
       "published": "2026-11-20",
       "duration": "18:06",
-      "cover": "https://xtraining-events.vercel.app/covers/7710071521074990329.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/92611810318.jpg",
+      "cover": "https://events.linshan.cloud/covers/7710071521074990329.jpg"
     },
     {
       "id": "dy-7712677005946908328",
@@ -609,13 +678,14 @@
       ],
       "url": "https://www.douyin.com/video/7712677005946908328",
       "creatorLink": "https://v.douyin.com/O8ARv-nHeY4/",
-      "likes": 18095,
-      "collects": 6010,
-      "comments": 401,
-      "hot": 31318,
+      "likes": 18500,
+      "collects": 6166,
+      "comments": 408,
+      "hot": 32056,
       "published": "2026-11-27",
       "duration": "20:21",
-      "cover": "https://xtraining-events.vercel.app/covers/7712677005946908328.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/92611810318.jpg",
+      "cover": "https://events.linshan.cloud/covers/7712677005946908328.jpg"
     },
     {
       "id": "dy-7680510391117602545",
@@ -627,13 +697,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7680510391117602545",
       "creatorLink": "https://v.douyin.com/O8ARv-nHeY4/",
-      "likes": 39572,
-      "collects": 24656,
-      "comments": 742,
-      "hot": 91110,
+      "likes": 39606,
+      "collects": 24684,
+      "comments": 745,
+      "hot": 91209,
       "published": "2026-09-01",
       "duration": "51:29",
-      "cover": "https://xtraining-events.vercel.app/covers/7680510391117602545.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/92611810318.jpg",
+      "cover": "https://events.linshan.cloud/covers/7680510391117602545.jpg"
     },
     {
       "id": "dy-7375824979528584485",
@@ -645,13 +716,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7375824979528584485",
       "creatorLink": "https://v.douyin.com/O8ARv-nHeY4/",
-      "likes": 71293,
+      "likes": 71321,
       "collects": 4328,
-      "comments": 1130,
-      "hot": 83339,
+      "comments": 1131,
+      "hot": 83370,
       "published": "2024-06-02",
       "duration": "00:17",
-      "cover": "https://xtraining-events.vercel.app/covers/7375824979528584485.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/92611810318.jpg",
+      "cover": "https://events.linshan.cloud/covers/7375824979528584485.jpg"
     },
     {
       "id": "dy-7709320952345256058",
@@ -663,13 +735,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7709320952345256058",
       "creatorLink": "https://v.douyin.com/O8ARv-nHeY4/",
-      "likes": 29734,
-      "collects": 13659,
-      "comments": 321,
-      "hot": 58015,
+      "likes": 30044,
+      "collects": 13800,
+      "comments": 327,
+      "hot": 58625,
       "published": "2026-11-18",
       "duration": "17:07",
-      "cover": "https://xtraining-events.vercel.app/covers/7709320952345256058.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/92611810318.jpg",
+      "cover": "https://events.linshan.cloud/covers/7709320952345256058.jpg"
     },
     {
       "id": "dy-7218815866232769851",
@@ -681,12 +754,13 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7218815866232769851",
       "creatorLink": "https://v.douyin.com/O8ARv-nHeY4/",
-      "likes": 36068,
+      "likes": 36088,
       "collects": 3989,
       "comments": 795,
-      "hot": 46431,
+      "hot": 46451,
       "published": "2023-04-06",
-      "duration": "00:38"
+      "duration": "00:38",
+      "creatorAvatar": "https://events.linshan.cloud/avatars/92611810318.jpg"
     },
     {
       "id": "dy-7708587201614194555",
@@ -698,13 +772,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7708587201614194555",
       "creatorLink": "https://v.douyin.com/O8ARv-nHeY4/",
-      "likes": 22345,
-      "collects": 10832,
-      "comments": 370,
-      "hot": 45119,
+      "likes": 22419,
+      "collects": 10882,
+      "comments": 372,
+      "hot": 45299,
       "published": "2026-11-16",
       "duration": "32:02",
-      "cover": "https://xtraining-events.vercel.app/covers/7708587201614194555.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/92611810318.jpg",
+      "cover": "https://events.linshan.cloud/covers/7708587201614194555.jpg"
     },
     {
       "id": "dy-7711383021827542322",
@@ -718,13 +793,14 @@
       ],
       "url": "https://www.douyin.com/video/7711383021827542322",
       "creatorLink": "https://v.douyin.com/V8hwPZgY38Y/",
-      "likes": 1136,
+      "likes": 1139,
       "collects": 32,
       "comments": 26,
-      "hot": 1278,
+      "hot": 1281,
       "published": "2026-11-24",
       "duration": "04:17",
-      "cover": "https://xtraining-events.vercel.app/covers/7711383021827542322.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/1908346786422136.jpg",
+      "cover": "https://events.linshan.cloud/covers/7711383021827542322.jpg"
     },
     {
       "id": "dy-7710844721976123046",
@@ -738,13 +814,14 @@
       ],
       "url": "https://www.douyin.com/video/7710844721976123046",
       "creatorLink": "https://v.douyin.com/V8hwPZgY38Y/",
-      "likes": 538,
+      "likes": 540,
       "collects": 11,
       "comments": 52,
-      "hot": 716,
+      "hot": 718,
       "published": "2026-11-22",
       "duration": "00:30",
-      "cover": "https://xtraining-events.vercel.app/covers/7710844721976123046.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/1908346786422136.jpg",
+      "cover": "https://events.linshan.cloud/covers/7710844721976123046.jpg"
     },
     {
       "id": "dy-7700204677278862611",
@@ -756,13 +833,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7700204677278862611",
       "creatorLink": "https://v.douyin.com/V8hwPZgY38Y/",
-      "likes": 1358,
+      "likes": 1359,
       "collects": 50,
       "comments": 27,
-      "hot": 1539,
+      "hot": 1540,
       "published": "2026-10-25",
       "duration": "18:06",
-      "cover": "https://xtraining-events.vercel.app/covers/7700204677278862611.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/1908346786422136.jpg",
+      "cover": "https://events.linshan.cloud/covers/7700204677278862611.jpg"
     },
     {
       "id": "dy-7699495688479984931",
@@ -780,7 +858,8 @@
       "hot": 1367,
       "published": "2026-10-23",
       "duration": "09:43",
-      "cover": "https://xtraining-events.vercel.app/covers/7699495688479984931.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/1908346786422136.jpg",
+      "cover": "https://events.linshan.cloud/covers/7699495688479984931.jpg"
     },
     {
       "id": "dy-7706579622711840040",
@@ -798,7 +877,8 @@
       "hot": 1301,
       "published": "2026-11-11",
       "duration": "40:54",
-      "cover": "https://xtraining-events.vercel.app/covers/7706579622711840040.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/1908346786422136.jpg",
+      "cover": "https://events.linshan.cloud/covers/7706579622711840040.jpg"
     },
     {
       "id": "dy-7702099370677718323",
@@ -816,7 +896,8 @@
       "hot": 1152,
       "published": "2026-10-31",
       "duration": "19:10",
-      "cover": "https://xtraining-events.vercel.app/covers/7702099370677718323.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/1908346786422136.jpg",
+      "cover": "https://events.linshan.cloud/covers/7702099370677718323.jpg"
     },
     {
       "id": "dy-7714242771138393841",
@@ -826,18 +907,18 @@
       "creatorTag": "健身博主",
       "category": "健身综合",
       "boards": [
-        "today",
         "weekly"
       ],
       "url": "https://www.douyin.com/video/7714242771138393841",
       "creatorLink": "https://v.douyin.com/gMxIqaOMPOQ/",
-      "likes": 111,
+      "likes": 116,
       "collects": 2,
       "comments": 4,
-      "hot": 127,
+      "hot": 132,
       "published": "2026-12-01",
       "duration": "01:00",
-      "cover": "https://xtraining-events.vercel.app/covers/7714242771138393841.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/4409485151964380.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714242771138393841.jpg"
     },
     {
       "id": "dy-7711762324059950001",
@@ -857,7 +938,8 @@
       "hot": 195,
       "published": "2026-11-24",
       "duration": "00:30",
-      "cover": "https://xtraining-events.vercel.app/covers/7711762324059950001.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/4409485151964380.jpg",
+      "cover": "https://events.linshan.cloud/covers/7711762324059950001.jpg"
     },
     {
       "id": "dy-7711394053552586661",
@@ -877,7 +959,8 @@
       "hot": 141,
       "published": "2026-11-23",
       "duration": "00:57",
-      "cover": "https://xtraining-events.vercel.app/covers/7711394053552586661.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/4409485151964380.jpg",
+      "cover": "https://events.linshan.cloud/covers/7711394053552586661.jpg"
     },
     {
       "id": "dy-7706993647250368889",
@@ -895,7 +978,8 @@
       "hot": 1188,
       "published": "2026-11-12",
       "duration": "02:32",
-      "cover": "https://xtraining-events.vercel.app/covers/7706993647250368889.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/4409485151964380.jpg",
+      "cover": "https://events.linshan.cloud/covers/7706993647250368889.jpg"
     },
     {
       "id": "dy-7693432951270473445",
@@ -913,7 +997,8 @@
       "hot": 712,
       "published": "2026-10-06",
       "duration": "02:36",
-      "cover": "https://xtraining-events.vercel.app/covers/7693432951270473445.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/4409485151964380.jpg",
+      "cover": "https://events.linshan.cloud/covers/7693432951270473445.jpg"
     },
     {
       "id": "dy-7696344750782698597",
@@ -931,7 +1016,8 @@
       "hot": 694,
       "published": "2026-10-14",
       "duration": "03:56",
-      "cover": "https://xtraining-events.vercel.app/covers/7696344750782698597.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/4409485151964380.jpg",
+      "cover": "https://events.linshan.cloud/covers/7696344750782698597.jpg"
     },
     {
       "id": "dy-7698792463901000057",
@@ -949,7 +1035,8 @@
       "hot": 568,
       "published": "2026-10-21",
       "duration": "03:01",
-      "cover": "https://xtraining-events.vercel.app/covers/7698792463901000057.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/4409485151964380.jpg",
+      "cover": "https://events.linshan.cloud/covers/7698792463901000057.jpg"
     },
     {
       "id": "dy-7694674281716533413",
@@ -967,7 +1054,8 @@
       "hot": 553,
       "published": "2026-10-09",
       "duration": "01:49",
-      "cover": "https://xtraining-events.vercel.app/covers/7694674281716533413.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/4409485151964380.jpg",
+      "cover": "https://events.linshan.cloud/covers/7694674281716533413.jpg"
     },
     {
       "id": "dy-7712095992048389417",
@@ -981,13 +1069,14 @@
       ],
       "url": "https://www.douyin.com/video/7712095992048389417",
       "creatorLink": "https://v.douyin.com/kXDKgoy6Bss/",
-      "likes": 1656,
-      "collects": 148,
+      "likes": 1687,
+      "collects": 151,
       "comments": 153,
-      "hot": 2411,
+      "hot": 2448,
       "published": "2026-11-25",
       "duration": "19:26",
-      "cover": "https://xtraining-events.vercel.app/covers/7712095992048389417.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/99926161148.jpg",
+      "cover": "https://events.linshan.cloud/covers/7712095992048389417.jpg"
     },
     {
       "id": "dy-7712032607495970687",
@@ -1001,13 +1090,14 @@
       ],
       "url": "https://www.douyin.com/video/7712032607495970687",
       "creatorLink": "https://v.douyin.com/kXDKgoy6Bss/",
-      "likes": 1325,
+      "likes": 1332,
       "collects": 33,
       "comments": 113,
-      "hot": 1730,
+      "hot": 1737,
       "published": "2026-11-25",
       "duration": "00:11",
-      "cover": "https://xtraining-events.vercel.app/covers/7712032607495970687.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/99926161148.jpg",
+      "cover": "https://events.linshan.cloud/covers/7712032607495970687.jpg"
     },
     {
       "id": "dy-7662992501096587894",
@@ -1025,7 +1115,8 @@
       "hot": 2367,
       "published": "2026-07-16",
       "duration": "00:55",
-      "cover": "https://xtraining-events.vercel.app/covers/7662992501096587894.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/99926161148.jpg",
+      "cover": "https://events.linshan.cloud/covers/7662992501096587894.jpg"
     },
     {
       "id": "dy-7302725924187933961",
@@ -1043,7 +1134,8 @@
       "hot": 2268,
       "published": "2023-11-18",
       "duration": "00:55",
-      "cover": "https://xtraining-events.vercel.app/covers/7302725924187933961.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/99926161148.jpg",
+      "cover": "https://events.linshan.cloud/covers/7302725924187933961.jpg"
     },
     {
       "id": "dy-7706511826394331766",
@@ -1055,13 +1147,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7706511826394331766",
       "creatorLink": "https://v.douyin.com/kXDKgoy6Bss/",
-      "likes": 861,
+      "likes": 862,
       "collects": 220,
       "comments": 67,
-      "hot": 1502,
+      "hot": 1503,
       "published": "2026-11-10",
       "duration": "10:18",
-      "cover": "https://xtraining-events.vercel.app/covers/7706511826394331766.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/99926161148.jpg",
+      "cover": "https://events.linshan.cloud/covers/7706511826394331766.jpg"
     },
     {
       "id": "dy-7714232383269179065",
@@ -1071,18 +1164,18 @@
       "creatorTag": "健身博主",
       "category": "健身综合",
       "boards": [
-        "today",
         "weekly"
       ],
       "url": "https://www.douyin.com/video/7714232383269179065",
       "creatorLink": "https://v.douyin.com/HbP6R56ZMig/",
-      "likes": 72498,
-      "collects": 38573,
-      "comments": 2378,
-      "hot": 156778,
+      "likes": 79510,
+      "collects": 42448,
+      "comments": 2555,
+      "hot": 172071,
       "published": "2026-12-01",
       "duration": "55:12",
-      "cover": "https://xtraining-events.vercel.app/covers/7714232383269179065.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/822069263606973.jpg",
+      "cover": "https://events.linshan.cloud/covers/7714232383269179065.jpg"
     },
     {
       "id": "dy-7711914458485897329",
@@ -1096,13 +1189,14 @@
       ],
       "url": "https://www.douyin.com/video/7711914458485897329",
       "creatorLink": "https://v.douyin.com/HbP6R56ZMig/",
-      "likes": 85155,
-      "collects": 36460,
-      "comments": 1571,
-      "hot": 162788,
+      "likes": 86221,
+      "collects": 37001,
+      "comments": 1585,
+      "hot": 164978,
       "published": "2026-11-25",
       "duration": "14:31",
-      "cover": "https://xtraining-events.vercel.app/covers/7711914458485897329.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/822069263606973.jpg",
+      "cover": "https://events.linshan.cloud/covers/7711914458485897329.jpg"
     },
     {
       "id": "dy-7582048702325181745",
@@ -1114,13 +1208,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7582048702325181745",
       "creatorLink": "https://v.douyin.com/HbP6R56ZMig/",
-      "likes": 741923,
-      "collects": 681171,
-      "comments": 17156,
-      "hot": 2155733,
+      "likes": 742493,
+      "collects": 681677,
+      "comments": 17168,
+      "hot": 2157351,
       "published": "2025-12-10",
       "duration": "26:36",
-      "cover": "https://xtraining-events.vercel.app/covers/7582048702325181745.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/822069263606973.jpg",
+      "cover": "https://events.linshan.cloud/covers/7582048702325181745.jpg"
     },
     {
       "id": "dy-7618962209967965617",
@@ -1132,13 +1227,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7618962209967965617",
       "creatorLink": "https://v.douyin.com/HbP6R56ZMig/",
-      "likes": 629819,
-      "collects": 465720,
-      "comments": 89038,
-      "hot": 1828373,
+      "likes": 630327,
+      "collects": 466085,
+      "comments": 89171,
+      "hot": 1830010,
       "published": "2026-03-20",
       "duration": "15:50",
-      "cover": "https://xtraining-events.vercel.app/covers/7618962209967965617.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/822069263606973.jpg",
+      "cover": "https://events.linshan.cloud/covers/7618962209967965617.jpg"
     },
     {
       "id": "dy-7699679326988050873",
@@ -1150,13 +1246,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7699679326988050873",
       "creatorLink": "https://v.douyin.com/HbP6R56ZMig/",
-      "likes": 160647,
-      "collects": 58697,
-      "comments": 5175,
-      "hot": 293566,
+      "likes": 160840,
+      "collects": 58774,
+      "comments": 5177,
+      "hot": 293919,
       "published": "2026-10-23",
       "duration": "19:52",
-      "cover": "https://xtraining-events.vercel.app/covers/7699679326988050873.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/822069263606973.jpg",
+      "cover": "https://events.linshan.cloud/covers/7699679326988050873.jpg"
     },
     {
       "id": "dy-7696330468475857893",
@@ -1168,13 +1265,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7696330468475857893",
       "creatorLink": "https://v.douyin.com/HbP6R56ZMig/",
-      "likes": 147051,
-      "collects": 63425,
-      "comments": 2720,
-      "hot": 282061,
+      "likes": 147301,
+      "collects": 63562,
+      "comments": 2722,
+      "hot": 282591,
       "published": "2026-10-14",
       "duration": "13:55",
-      "cover": "https://xtraining-events.vercel.app/covers/7696330468475857893.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/822069263606973.jpg",
+      "cover": "https://events.linshan.cloud/covers/7696330468475857893.jpg"
     },
     {
       "id": "dy-7708580272958194361",
@@ -1186,13 +1284,14 @@
       "boards": [],
       "url": "https://www.douyin.com/video/7708580272958194361",
       "creatorLink": "https://v.douyin.com/HbP6R56ZMig/",
-      "likes": 232915,
-      "collects": 4732,
-      "comments": 9367,
-      "hot": 270480,
+      "likes": 233363,
+      "collects": 4737,
+      "comments": 9369,
+      "hot": 270944,
       "published": "2026-11-16",
       "duration": "00:56",
-      "cover": "https://xtraining-events.vercel.app/covers/7708580272958194361.jpg"
+      "creatorAvatar": "https://events.linshan.cloud/avatars/822069263606973.jpg",
+      "cover": "https://events.linshan.cloud/covers/7708580272958194361.jpg"
     }
   ]
 }
