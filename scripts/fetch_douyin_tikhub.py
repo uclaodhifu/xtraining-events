@@ -112,13 +112,15 @@ def pick_cover_url(aweme: dict) -> str:
 
 
 def download_cover(url: str, video_id: str) -> bool:
-    if not url:
-        return False
     COVERS_DIR.mkdir(parents=True, exist_ok=True)
     dst = COVERS_DIR / f"{video_id}.jpg"
+    if dst.exists() and dst.stat().st_size > 1024:
+        return True
+    if not url:
+        return False
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     try:
-        with urllib.request.urlopen(req, timeout=20) as resp:
+        with urllib.request.urlopen(req, timeout=8) as resp:
             data = resp.read()
         if len(data) < 1024:
             return False
