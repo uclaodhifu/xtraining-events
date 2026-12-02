@@ -15,15 +15,27 @@
       "subtitle": "关注博主高赞视频总榜",
       "showTrend": false,
       "includeAll": true
-    },
-    {
-      "id": "prep",
-      "title": "备赛专场",
-      "subtitle": "自然健美 · 备赛造型精选",
-      "showTrend": false
     }
   ],
   "creators": [
+    {
+      "name": "",
+      "tag": "健身博主",
+      "category": "健身综合",
+      "profileUrl": "https://v.douyin.com/zR6DihEeW4Y/",
+      "secUid": "",
+      "extraBoards": [],
+      "topN": 5
+    },
+    {
+      "name": "",
+      "tag": "健身博主",
+      "category": "健身综合",
+      "profileUrl": "https://v.douyin.com/F-iMsoKJUJk/",
+      "secUid": "",
+      "extraBoards": [],
+      "topN": 5
+    },
     {
       "name": "赵师的健身日常（成都良子）",
       "tag": "健身博主",
@@ -120,9 +132,7 @@
       "category": "健美备赛",
       "profileUrl": "",
       "secUid": "",
-      "extraBoards": [
-        "prep"
-      ],
+      "extraBoards": [],
       "topN": 3
     }
   ]
