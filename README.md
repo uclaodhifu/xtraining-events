@@ -19,9 +19,12 @@ X Training App「赛事」页的数据源。每周自动抓取国内健美/健�
 `.github/workflows/update.yml`：每周一次（北京时间周一 6:17），在 Linux 机器上跑，约 1 分钟，有变化才提交。
 抓到的少于 20 场会当作接口出问题，不覆盖旧数据。
 
-## 抖音热门视频榜
-- 源文件：`data/douyin-rank.json`；生成脚本：`python3 scripts/build_douyin_rank.py`（加 `--auto-trend` 可根据上次周榜名次自动算升降趋势）。
+## 抖音热门视频榜（TikHub 全自动 / 手动均可）
+- **全自动（推荐）**：
+  1. 在 [TikHub](https://tikhub.io) 注册并生成 API Key。
+  2. 在本仓库 GitHub → **Settings → Secrets and variables → Actions** 新增 Secret：`TIKHUB_API_KEY`。
+  3. 在 `data/douyin-creators.json` 里填入你关注博主的抖音主页分享链接（`profileUrl`），推送后会自动触发 `.github/workflows/douyin-rank.yml`（每周一、周四早上 7:00 也会自动跑），拉取每位博主最热视频、缓存封面到 `public/covers/`，生成 `public/douyin-rank.json`（含 `videoId`，iOS App 点击直达抖音视频播放页）。
+- **手动维护**：直接改 `data/douyin-rank.json` 并运行 `python3 scripts/build_douyin_rank.py`（加 `--auto-trend` 可自动算升降趋势）。
 - 发布地址：https://xtraining-events.vercel.app/douyin-rank.json
-- 推送 `data/douyin-rank.json` 后会自动重新生成并发布，App 下拉刷新即可拿到最新榜单。
 
 数据地址：https://xtraining-events.vercel.app/events.json（Vercel 项目 xtraining-events，Root Directory = public）

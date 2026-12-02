@@ -1,0 +1,82 @@
+{
+  "weeklyDays": 14,
+  "defaultTopN": 3,
+  "coverBaseUrl": "https://xtraining-events.vercel.app/covers",
+  "boards": [
+    {
+      "id": "weekly",
+      "title": "周榜",
+      "subtitle": "近14天健身热门视频",
+      "showTrend": true
+    },
+    {
+      "id": "all",
+      "title": "总榜",
+      "subtitle": "关注博主高赞视频总榜",
+      "showTrend": false,
+      "includeAll": true
+    },
+    {
+      "id": "prep",
+      "title": "备赛专场",
+      "subtitle": "自然健美 · 备赛造型精选",
+      "showTrend": false
+    }
+  ],
+  "creators": [
+    {
+      "name": "凯圣王",
+      "tag": "健身科普 · 增肌",
+      "category": "增肌教学",
+      "profileUrl": "",
+      "secUid": "",
+      "extraBoards": [],
+      "topN": 3
+    },
+    {
+      "name": "仰望尾迹云",
+      "tag": "训练科普 · 增肌",
+      "category": "力量科普",
+      "profileUrl": "",
+      "secUid": "",
+      "extraBoards": [],
+      "topN": 3
+    },
+    {
+      "name": "刘畊宏",
+      "tag": "跟练 · 燃脂",
+      "category": "减脂跟练",
+      "profileUrl": "",
+      "secUid": "",
+      "extraBoards": [],
+      "topN": 2
+    },
+    {
+      "name": "周六野Zoey",
+      "tag": "女生塑形 · 体态",
+      "category": "减脂跟练",
+      "profileUrl": "",
+      "secUid": "",
+      "extraBoards": [],
+      "topN": 2
+    },
+    {
+      "name": "吕小军",
+      "tag": "举重 · 力量",
+      "category": "力量科普",
+      "profileUrl": "",
+      "secUid": "",
+      "extraBoards": [],
+      "topN": 2
+    },
+    {
+      "name": "钱吉成",
+      "tag": "健美 · 备赛",
+      "category": "健美备赛",
+      "profileUrl": "",
+      "secUid": "",
+      "extraBoards": ["prep"],
+      "topN": 3
+    }
+  ]
+}

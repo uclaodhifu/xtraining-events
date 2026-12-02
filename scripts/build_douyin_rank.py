@@ -120,11 +120,16 @@ def main():
             "comments": max(0, int(it.get("comments") or 0)),
             "hot": compute_hot(it),
         }
-        for opt in ("creatorTag", "url", "cover", "creatorLink", "published", "duration"):
+        for opt in ("creatorTag", "url", "videoId", "cover", "creatorLink", "published", "duration"):
             if it.get(opt):
                 val = str(it[opt]).strip()
                 if val:
                     entry[opt] = val
+        if "videoId" not in entry and entry.get("url"):
+            import re
+            m = re.search(r"/(?:video|note|share/video)/(\d{15,22})", entry["url"])
+            if m:
+                entry["videoId"] = m.group(1)
         if it.get("trend") is not None:
             entry["trend"] = int(it["trend"])
         if it.get("isNew") is not None:
