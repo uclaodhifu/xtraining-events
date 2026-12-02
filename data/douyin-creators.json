@@ -25,11 +25,11 @@
   ],
   "creators": [
     {
-      "name": "",
+      "name": "KJ the Coach",
       "tag": "健身博主",
       "category": "健身综合",
       "profileUrl": "https://v.douyin.com/gMxIqaOMPOQ/",
-      "secUid": "",
+      "secUid": "MS4wLjABAAAAYvi7Axx7Jf9jkbjJUTpN5deuqUOkpUvsFnpWlLM_OLR7RwFSvjyVZdCPJCt37HPo",
       "extraBoards": [],
       "topN": 5
     },
@@ -84,7 +84,9 @@
       "category": "健美备赛",
       "profileUrl": "",
       "secUid": "",
-      "extraBoards": ["prep"],
+      "extraBoards": [
+        "prep"
+      ],
       "topN": 3
     }
   ]
