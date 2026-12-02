@@ -233,24 +233,55 @@ def main():
                 "hot": hot,
                 "published": published,
                 "duration": duration,
+                "_ctime": ctime,
                 "_coverSrc": pick_cover_url(a),
             })
 
-        # 每位博主取热度最高的 topN 条（如果近14天内有高热作品也优先覆盖）
+        # 1) 近期热门（进周榜）：先找近 weekly_days 天内最热的 2 条；若该博主近期没更，再看近 30 天内最热的 1 条
+        recent = [x for x in parsed if x["_ctime"] >= cutoff_ts]
+        if recent:
+            recent.sort(key=lambda x: (-x["hot"], -x["likes"]))
+            weekly_picks = recent[:2]
+        else:
+            month_cutoff = int((now_bj - dt.timedelta(days=30)).timestamp())
+            recent30 = [x for x in parsed if x["_ctime"] >= month_cutoff]
+            recent30.sort(key=lambda x: (-x["hot"], -x["likes"]))
+            weekly_picks = recent30[:1]
+        for x in weekly_picks:
+            if "weekly" not in x["boards"]:
+                x["boards"].insert(0, "weekly")
+
+        # 2) 总榜高赞：取热度最高的 top_n 条，与周榜合并去重
         parsed.sort(key=lambda x: (-x["hot"], -x["likes"]))
-        chosen = parsed[:top_n]
+        chosen_map = {}
+        for item in weekly_picks + parsed[:top_n]:
+            vid = item["videoId"]
+            if vid not in chosen_map:
+                chosen_map[vid] = item
+            else:
+                for b in item["boards"]:
+                    if b not in chosen_map[vid]["boards"]:
+                        chosen_map[vid]["boards"].append(b)
+        chosen = list(chosen_map.values())
+
         for item in chosen:
+            item.pop("_ctime", None)
             cover_src = item.pop("_coverSrc", "")
             if not args.no_covers and download_cover(cover_src, item["videoId"]):
                 item["cover"] = f"{cover_base}/{item['videoId']}.jpg"
                 used_covers.add(f"{item['videoId']}.jpg")
             all_items.append(item)
-        print(f"已拉取 {name}：{len(chosen)} 条热门视频")
+        print(f"已拉取 {name}：{len(chosen)} 条（周榜 {sum(1 for x in chosen if 'weekly' in x['boards'])} 条）")
         time.sleep(0.5)
 
     if not all_items:
         print("本次未拉取到任何有效视频，保留旧榜单", file=sys.stderr)
         sys.exit(1)
+
+    # 兜底：若周榜仍为空，按发布日期取最新的 10 条进周榜
+    if not any("weekly" in x.get("boards", []) for x in all_items):
+        for x in sorted(all_items, key=lambda i: (i.get("published") or "", i["hot"]), reverse=True)[:10]:
+            x["boards"].insert(0, "weekly")
 
     # 缓存解析好的 secUid，下次少花一次 API 请求
     if cfg_dirty:
