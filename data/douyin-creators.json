@@ -1,7 +1,7 @@
 {
   "weeklyDays": 14,
   "defaultTopN": 3,
-  "coverBaseUrl": "https://xtraining-events.vercel.app/covers",
+  "coverBaseUrl": "https://events.linshan.cloud/covers",
   "boards": [
     {
       "id": "today",
