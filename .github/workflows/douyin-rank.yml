@@ -3,7 +3,7 @@ name: 更新抖音热门视频榜
 
 on:
   schedule:
-    - cron: '0 23 * * 0'      # 每周一 北京时间早上 7:00（每周跑 1 次）
+    - cron: '0 13 * * *'      # 每天 北京时间晚上 21:00 自动更新 1 次
   workflow_dispatch:          # 随时手动点 Run workflow 立刻更新
   push:
     branches: [main]

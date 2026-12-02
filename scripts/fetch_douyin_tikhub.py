@@ -239,6 +239,16 @@ def main():
                 "_coverSrc": pick_cover_url(a),
             })
 
+        # 0) 近期新发（供今日更新使用）：保留近 3 天内所有新发视频，避免刚发点赞少被筛掉
+        today_cutoff = int((now_bj - dt.timedelta(hours=24)).timestamp())
+        recent3d_cutoff = int((now_bj - dt.timedelta(days=3)).timestamp())
+        today_str = now_bj.strftime("%Y-%m-%d")
+        fresh_picks = [x for x in parsed if x["_ctime"] >= recent3d_cutoff or x["published"] == today_str]
+        for x in fresh_picks:
+            if x["_ctime"] >= today_cutoff or x["published"] == today_str:
+                if "today" not in x["boards"]:
+                    x["boards"].insert(0, "today")
+
         # 1) 近期热门（进周榜）：先找近 weekly_days 天内最热的 2 条；若该博主近期没更，再看近 30 天内最热的 1 条
         recent = [x for x in parsed if x["_ctime"] >= cutoff_ts]
         if recent:
@@ -253,10 +263,10 @@ def main():
             if "weekly" not in x["boards"]:
                 x["boards"].insert(0, "weekly")
 
-        # 2) 总榜高赞：取热度最高的 top_n 条，与周榜合并去重
+        # 2) 总榜高赞：取热度最高的 top_n 条，与今日/周榜合并去重
         parsed.sort(key=lambda x: (-x["hot"], -x["likes"]))
         chosen_map = {}
-        for item in weekly_picks + parsed[:top_n]:
+        for item in fresh_picks + weekly_picks + parsed[:top_n]:
             vid = item["videoId"]
             if vid not in chosen_map:
                 chosen_map[vid] = item
@@ -267,23 +277,43 @@ def main():
         chosen = list(chosen_map.values())
 
         for item in chosen:
-            item.pop("_ctime", None)
             cover_src = item.pop("_coverSrc", "")
             if not args.no_covers and download_cover(cover_src, item["videoId"]):
                 item["cover"] = f"{cover_base}/{item['videoId']}.jpg"
                 used_covers.add(f"{item['videoId']}.jpg")
             all_items.append(item)
-        print(f"已拉取 {name}：{len(chosen)} 条（周榜 {sum(1 for x in chosen if 'weekly' in x['boards'])} 条）")
+        print(f"已拉取 {name}：{len(chosen)} 条（今日 {sum(1 for x in chosen if 'today' in x['boards'])} / 周榜 {sum(1 for x in chosen if 'weekly' in x['boards'])}）")
         time.sleep(0.5)
 
     if not all_items:
         print("本次未拉取到任何有效视频，保留旧榜单", file=sys.stderr)
         sys.exit(1)
 
+    # 今日更新兜底：若近 24 小时没人发新片，则取近 3 天新片；若仍为空，取最新发布的 5 条
+    boards_out = [dict(b) for b in (cfg.get("boards") or [])]
+    today_items = [x for x in all_items if "today" in x.get("boards", [])]
+    if not today_items:
+        recent3d_cutoff = int((now_bj - dt.timedelta(days=3)).timestamp())
+        fallback3d = [x for x in all_items if (x.get("_ctime") or 0) >= recent3d_cutoff]
+        fallback_list = fallback3d if fallback3d else sorted(all_items, key=lambda i: (i.get("published") or "", i["hot"]), reverse=True)[:5]
+        for x in fallback_list:
+            if "today" not in x["boards"]:
+                x["boards"].insert(0, "today")
+        for b in boards_out:
+            if b.get("id") == "today":
+                b["subtitle"] = "近3天最新更新" if fallback3d else "近期最新更新"
+    else:
+        for b in boards_out:
+            if b.get("id") == "today":
+                b["subtitle"] = f"今日新发 {len(today_items)} 条"
+
     # 兜底：若周榜仍为空，按发布日期取最新的 10 条进周榜
     if not any("weekly" in x.get("boards", []) for x in all_items):
         for x in sorted(all_items, key=lambda i: (i.get("published") or "", i["hot"]), reverse=True)[:10]:
             x["boards"].insert(0, "weekly")
+
+    for x in all_items:
+        x.pop("_ctime", None)
 
     # 缓存解析好的 secUid，下次少花一次 API 请求
     if cfg_dirty:
@@ -298,7 +328,7 @@ def main():
     iso = now_bj.isocalendar()
     rank_doc = {
         "weekLabel": f"{iso.year}年第{iso.week}周",
-        "boards": cfg.get("boards") or [],
+        "boards": boards_out,
         "items": all_items,
     }
     RANK_FILE.write_text(json.dumps(rank_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

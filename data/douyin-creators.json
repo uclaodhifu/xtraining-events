@@ -4,6 +4,12 @@
   "coverBaseUrl": "https://xtraining-events.vercel.app/covers",
   "boards": [
     {
+      "id": "today",
+      "title": "今日更新",
+      "subtitle": "近24小时新发视频",
+      "showTrend": false
+    },
+    {
       "id": "weekly",
       "title": "周榜",
       "subtitle": "近14天健身热门视频",
