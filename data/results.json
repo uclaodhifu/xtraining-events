@@ -243,8 +243,8 @@
     ]
    }
   ],
-  "checked": "2026-11-27",
-  "done": false
+  "checked": "2026-12-02",
+  "done": true
  },
  "hawaii": {
   "url": "https://www.ifbbpro.com/competition/2026-shawn-rays-hawaiian-classic-masters-pro/",
@@ -278,8 +278,8 @@
     ]
    }
   ],
-  "checked": "2026-11-27",
-  "done": false
+  "checked": "2026-12-02",
+  "done": true
  },
  "atlantic": {
   "url": "https://www.ifbbpro.com/competition/2026-atlantic-coast-pro/",
@@ -378,8 +378,8 @@
     ]
    }
   ],
-  "checked": "2026-11-27",
-  "done": false
+  "checked": "2026-12-02",
+  "done": true
  },
  "mrbig-masters": {
   "url": "https://www.ifbbpro.com/competition/2026-mr-big-evolution-pro-portugal-masters/",
@@ -509,7 +509,7 @@
     ]
    }
   ],
-  "checked": "2026-11-27",
-  "done": false
+  "checked": "2026-12-02",
+  "done": true
  }
 }
