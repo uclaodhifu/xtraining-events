@@ -188,8 +188,15 @@ def main():
 
         awemes = fetch_user_videos(sec_uid, count=20)
         if not awemes:
-            print(f"{name} 未拉到作品，跳过", file=sys.stderr)
+            print(f"{name or sec_uid[:12]} 未拉到作品，跳过", file=sys.stderr)
             continue
+
+        if not name:
+            nick = str(((awemes[0].get("author") or {}).get("nickname")) or "").strip()
+            if nick:
+                name = nick
+                c["name"] = nick
+                cfg_dirty = True
 
         parsed = []
         for a in awemes:
