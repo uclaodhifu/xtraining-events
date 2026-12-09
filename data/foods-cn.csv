@@ -1,0 +1,1011 @@
+name,alias,en,kcal,protein,fat,carb,sodium,unit,unitGrams
+米饭（蒸）,白米饭|大米饭|蒸米饭|米饭|rice,Steamed white rice,116,2.6,0.3,25.9,2.5,碗,150
+糙米饭（蒸）,糙米|brown rice,Steamed brown rice,111,2.6,0.9,23,4,碗,150
+杂粮饭（蒸）,五谷饭|多谷物饭|mixed grain rice,Steamed multigrain rice,118,3.1,0.7,24.8,3,碗,150
+黑米饭（蒸）,紫米饭|黑米|black rice,Steamed black rice,121,3.2,0.8,25.2,4,碗,150
+白米粥,大米粥|稀饭|白粥|congee,White rice porridge,46,1.1,0.3,9.9,2,碗,250
+小米粥,黄米粥|millet porridge,Millet porridge,46,1.4,0.7,8.4,2,碗,250
+八宝粥,杂粮粥|mixed congee,Eight-treasure porridge,85,2.2,0.5,18,20,碗,280
+皮蛋瘦肉粥,瘦肉粥,Century egg and lean pork congee,75,4.1,1.8,10.6,360,碗,300
+海鲜粥,虾仁粥,Seafood congee,72,4.8,1.2,10.5,380,碗,300
+大米（生）,白米|粳米|籼米|raw rice,"White rice, raw",346,7.4,0.8,77.9,3.8,,
+糯米（生）,江米|glutinous rice,"Glutinous rice, raw",348,7.3,1,78.3,2.6,,
+糯米饭（蒸）,蒸糯米,Steamed glutinous rice,136,2.9,0.4,30.2,3,碗,150
+小米（生）,millet,"Millet, raw",358,9,3.1,75.1,4.3,,
+黑米（生）,紫米,"Black rice, raw",341,9.4,2.5,72.2,7.1,,
+糙米（生）,brown rice raw,"Brown rice, raw",348,7.7,2.7,74.6,5.2,,
+藜麦（生）,三色藜麦|quinoa,"Quinoa, raw",368,14.1,6.1,64.2,5,,
+藜麦饭（熟）,煮藜麦|cooked quinoa,"Quinoa, cooked",120,4.4,1.9,21.3,7,碗,150
+燕麦片（生）,即食燕麦|快熟燕麦|纯燕麦|oats|oatmeal,"Rolled oats, dry",377,15,6.7,66.9,3.7,份,40
+燕麦粥（水煮）,熟燕麦|cooked oats,"Oatmeal, cooked with water",68,2.5,1.4,12,3,碗,250
+荞麦面（干）,纯荞麦面|soba,"Buckwheat noodles, dry",340,11.2,2.3,71,12,把,80
+荞麦面（煮熟）,熟荞麦面,"Buckwheat noodles, cooked",109,4.2,0.5,22.1,4,碗,200
+挂面（干）,白面条|干面条|noodles,Dried wheat noodles,348,11,1.2,74.5,450,把,80
+面条（煮熟）,白面条熟|水煮面|cooked noodles,"Wheat noodles, cooked",110,4,0.5,23,120,碗,200
+全麦面条（干）,全麦挂面,"Whole wheat noodles, dry",336,12.8,2,68.5,320,把,80
+全麦面条（熟）,煮全麦面,"Whole wheat noodles, cooked",114,4.6,0.7,23.2,90,碗,200
+意大利面（干）,意面|通心粉|pasta|spaghetti,"Pasta, dry",355,12.5,1.5,73,6,份,80
+意大利面（煮熟）,熟意面|cooked pasta,"Pasta, cooked",131,5,1.1,25,2,碗,200
+粉丝（干）,龙口粉丝|绿豆粉丝,"Mung bean vermicelli, dry",338,0.8,0.2,83.2,10,把,50
+粉丝（泡发熟）,煮粉丝,"Vermicelli, cooked",99,0.3,0.1,24.4,5,碗,150
+米粉（干）,米线干|桂林米粉干,"Rice noodles, dry",352,7.2,0.6,79.4,12,把,80
+米粉（煮熟）,米线|河粉熟|rice noodles,"Rice noodles, cooked",109,1.8,0.2,24.9,15,碗,220
+河粉（湿）,沙河粉|肠粉皮,"Flat rice noodles, fresh",158,3,0.9,34.5,25,份,150
+乌冬面（熟）,udon,"Udon noodles, cooked",105,2.6,0.4,21.6,180,份,200
+拉面（煮熟）,兰州拉面面条,"Hand-pulled noodles, cooked",118,4.2,0.8,24,140,碗,220
+方便面（油炸面饼）,泡面|instant noodles,"Instant noodles, fried",472,9.5,21.1,61.6,1144,包,100
+非油炸方便面,非油炸泡面,"Instant noodles, air-dried",358,10.5,2.2,74,820,包,90
+魔芋丝,魔芋结|蒟蒻|konjac,Konjac noodles,12,0.3,0.1,2.5,10,盒,200
+馒头,白馒头|steamed bun,Steamed wheat bun,223,7,1.1,47,165,个,100
+全麦馒头,杂粮馒头|黑麦馒头,Whole wheat steamed bun,215,8.2,1.5,43.2,160,个,100
+花卷,葱油花卷,Steamed twisted roll,235,6.8,2.8,46.2,210,个,100
+窝窝头,玉米面窝头,Steamed cornmeal bun,208,6.2,1.8,42.5,80,个,80
+烧饼,芝麻烧饼|白吉馍,Baked flatbread,306,8.5,7.6,51.5,340,个,100
+大饼（烙饼）,家常饼|煎饼,Pan-fried flatbread,255,7.2,4.8,46.5,280,张,100
+手抓饼（熟）,台湾手抓饼,Flaky scallion pancake,336,6.9,15.8,41.8,480,张,90
+葱油饼,scallion pancake,Scallion oil pancake,295,6.5,11.2,42.2,420,张,100
+油条,youtiao,Deep-fried dough stick,388,6.9,17.6,51,585,根,60
+油饼,炸油饼,Fried dough cake,398,6.8,19.5,49,480,个,80
+包子（猪肉大葱）,肉包|鲜肉包|pork bun,Steamed pork bun,227,7.8,7.9,31.4,380,个,100
+包子（素菜）,菜包|香菇青菜包,Steamed vegetable bun,178,5.5,3.2,32,310,个,100
+包子（牛肉）,牛肉包,Steamed beef bun,218,9.2,6.1,31.6,360,个,100
+包子（豆沙）,豆沙包,Steamed red bean bun,242,6,2.4,49.5,120,个,90
+小笼包（鲜肉）,灌汤包|xiaolongbao,"Soup dumplings, pork",232,8.6,9.2,28.8,420,个,30
+生煎包,生煎,Pan-fried pork bun,278,8.8,12.6,32.4,430,个,40
+烧麦（糯米）,纸皮烧麦,Sticky rice shumai,218,5.2,4.8,38.5,380,个,45
+水饺（猪肉白菜）,饺子|煮饺子|dumplings,Boiled pork and cabbage dumplings,198,7.6,7.2,25.8,360,个,20
+水饺（猪肉韭菜）,韭菜肉饺,Boiled pork and chive dumplings,204,7.9,7.8,25.5,370,个,20
+水饺（牛肉萝卜）,牛肉水饺,Boiled beef dumplings,192,9,5.4,26.8,350,个,20
+水饺（三鲜虾仁）,三鲜水饺,Boiled shrimp and pork dumplings,186,8.8,5.2,26,380,个,20
+水饺（素三鲜）,鸡蛋韭菜饺,Boiled egg and chive dumplings,172,6.2,5.1,25.4,320,个,20
+煎饺（锅贴）,锅贴,Pan-fried dumplings,252,7.8,11.4,29.5,410,个,25
+馄饨（鲜肉煮）,抄手|云吞|wonton,Boiled pork wontons,176,8.2,6.4,21.5,420,碗,180
+粽子（鲜肉）,肉粽,Pork zongzi,224,6.5,7.8,32,420,个,140
+粽子（蜜枣/豆沙）,甜粽|白米粽,Sweet zongzi,202,3.8,1.2,44.2,40,个,120
+年糕（煮）,水磨年糕|rice cake,Boiled rice cake,154,3.3,0.6,34.7,25,份,100
+汤圆（黑芝麻）,元宵,Black sesame tangyuan,311,4.4,13.8,42.5,30,个,20
+煎饼果子,杂粮煎饼,Chinese crepe with egg,242,7.6,9.8,30.8,520,个,220
+肉夹馍,潼关肉夹馍,Chinese pork burger,274,11.2,10.8,33.2,480,个,180
+白吐司面包,切片面包|吐司|white bread,White toast bread,266,8.3,3.8,49.8,420,片,35
+全麦吐司面包,全麦面包|whole wheat bread,Whole wheat toast bread,246,9.6,3.4,44.2,390,片,35
+欧包（无糖无油全麦）,全麦欧包|碱水包,Whole wheat artisan bread,232,9.8,2.2,43,340,个,100
+贝果（原味）,bagel,Plain bagel,257,10,1.6,50.5,430,个,95
+法棍面包,baguette,French baguette,272,9.2,1.8,54.5,510,段,80
+牛角包（可颂）,羊角包|croissant,Butter croissant,406,8.2,21,45.8,420,个,60
+红薯（蒸/烤）,地瓜|番薯|白薯|sweet potato,Steamed sweet potato,86,1.4,0.2,20.1,28,个,200
+紫薯（蒸）,purple sweet potato,Steamed purple sweet potato,88,1.6,0.2,20.5,25,个,180
+土豆（蒸/煮）,马铃薯|洋芋|potato,Boiled potato,77,2,0.2,17.2,3,个,180
+山药（蒸）,铁棍山药|yam,Steamed Chinese yam,57,1.9,0.2,12.4,18,段,150
+芋头（蒸）,荔浦芋头|毛芋|taro,Steamed taro,81,2.2,0.2,18.1,33,个,100
+玉米（鲜甜煮）,甜玉米|煮玉米|sweet corn,Boiled sweet corn,106,3.6,1.2,22.8,5,根,200
+糯玉米（煮）,粘玉米|白玉米,Boiled waxy corn,142,4.1,1.6,29.8,6,根,200
+南瓜（蒸）,贝贝南瓜|板栗南瓜|pumpkin,Steamed pumpkin,42,1.1,0.2,9.5,2,块,150
+贝贝南瓜（蒸）,小南瓜,Steamed kabocha squash,72,1.8,0.3,16.5,3,个,250
+莲藕（煮）,藕|lotus root,Boiled lotus root,66,1.6,0.2,15.2,42,段,150
+板栗（熟/糖炒）,栗子|chestnut,Roasted chestnut,214,4.2,1.2,46,12,颗,10
+燕麦麸皮,oat bran,Oat bran,346,17.3,7,66.2,4,勺,20
+黑麦片,rye flakes,Rye flakes,338,10.3,1.6,75.9,2,份,40
+玉米面（生）,棒子面|cornmeal,"Cornmeal, dry",341,8.1,3.3,71,10,,
+小麦粉（标准面粉）,面粉|中筋面粉|flour,Wheat flour,349,11.2,1.5,73.6,3,,
+红豆（干）,赤小豆|red bean,"Adzuki bean, dry",324,20.2,0.6,63.4,2.2,,
+绿豆（干）,mung bean,"Mung bean, dry",329,21.6,0.8,62,3.2,,
+鹰嘴豆（干）,chickpea,"Chickpeas, dry",364,19.3,6,60.7,24,,
+鹰嘴豆（煮熟）,熟鹰嘴豆,"Chickpeas, cooked",164,8.9,2.6,27.4,7,份,100
+黑豆（干）,black soybean,"Black soybean, dry",381,36,15.9,33.6,3,,
+芸豆（煮熟）,白芸豆|红腰豆|kidney bean,"Kidney beans, cooked",127,8.7,0.5,22.8,2,份,100
+鸡胸肉（生）,生鸡胸|鸡脯肉|chicken breast raw,"Chicken breast, raw",118,24.6,1.9,0.6,45,块,150
+鸡胸肉（熟）,水煮鸡胸|白灼鸡胸|即食鸡胸|鸡胸|chicken breast,"Chicken breast, cooked",165,31,3.6,0,74,块,150
+香煎鸡胸肉,煎鸡胸,Pan-seared chicken breast,178,29.8,5.8,0.5,280,块,150
+鸡腿肉（去皮生）,生鸡腿|去皮鸡腿,"Chicken thigh, skinless, raw",121,19.8,4.1,0,82,个,120
+鸡腿肉（去皮熟）,烤鸡腿去皮|卤鸡腿去皮|chicken thigh,"Chicken thigh, skinless, cooked",179,25.2,8.2,0,95,个,120
+鸡腿肉（带皮熟）,烤鸡腿|卤鸡腿|炸鸡腿,"Chicken thigh, with skin, cooked",226,23.8,14.2,0,110,个,130
+鸡翅中（熟）,烤鸡翅|奥尔良鸡翅|chicken wing,"Chicken mid-wing, cooked",240,21.5,16.5,1.2,320,个,40
+鸡爪（卤/泡椒）,凤爪|鸡脚,Braised chicken feet,215,21.8,14,0.5,650,个,35
+鸡胗（卤/熟）,鸡肫,Cooked chicken gizzard,142,24.5,3.8,1.5,380,份,100
+鸡肝（熟）,卤鸡肝,Cooked chicken liver,167,24.5,6.5,1.2,120,份,100
+鸭胸肉（去皮熟）,鸭肉|duck breast,"Duck breast, skinless, cooked",162,23.5,7,0,80,份,120
+烤鸭（带皮）,北京烤鸭|roast duck,Roast duck with skin,337,19,28.4,0.5,420,份,100
+盐水鸭,南京盐水鸭|板鸭,Salted boiled duck,242,18.2,18.5,0.4,980,份,100
+鹅肉（熟）,烧鹅|卤鹅,Cooked goose meat,251,22.8,17.5,0,320,份,100
+瘦牛肉（生）,牛里脊生|牛腱子生|牛肉生|beef raw,"Lean beef, raw",118,21.4,3.2,0.2,55,,
+牛腱子（卤/熟）,酱牛肉|卤牛肉|牛肉|braised beef,Braised beef shank,168,28.5,5.2,1.2,480,份,100
+牛里脊（煎/熟）,菲力牛排|牛排|beef tenderloin|steak,Seared beef tenderloin,185,27.6,7.8,0,220,块,150
+西冷牛排（熟）,沙朗牛排|sirloin steak,"Sirloin steak, cooked",212,26.8,11.2,0,240,块,180
+眼肉牛排（熟）,肉眼牛排|肋眼牛排|ribeye steak,"Ribeye steak, cooked",268,24.5,18.6,0,240,块,200
+肥牛卷（熟）,涮肥牛|牛五花,"Sliced fatty beef, cooked",295,17.5,24.5,0.5,95,份,100
+牛腩（炖熟）,炖牛腩|beef brisket,Braised beef brisket,246,22,17.2,0.8,320,份,100
+牛肉干（风干）,手撕牛肉干|beef jerky,Beef jerky,335,48,9.5,14,1250,袋,50
+牛肉丸（煮熟）,潮汕牛肉丸,Boiled beef meatballs,196,15.8,11.2,7.8,560,颗,20
+猪里脊（生）,瘦猪肉生|猪瘦肉生|pork tenderloin raw,"Pork tenderloin, raw",122,21,3.8,0.5,52,,
+猪里脊（熟）,瘦猪肉熟|水煮猪里脊|pork tenderloin,"Pork tenderloin, cooked",162,26.8,5.5,0.4,65,份,100
+猪梅花肉（熟）,猪肩肉|梅花肉,Cooked pork shoulder,232,22,15.8,0,75,份,100
+五花肉（熟）,猪五花|pork belly,Cooked pork belly,395,14.5,37,0.2,70,份,100
+猪排骨（熟）,排骨|小排|pork ribs,Cooked pork ribs,278,21.2,21,0.4,180,块,40
+猪蹄（卤/炖）,猪脚,Braised pork trotter,260,22.6,18.8,0.5,420,个,150
+猪肝（熟）,卤猪肝,Cooked pork liver,165,24,5.2,4.8,140,份,100
+培根（煎熟）,烟熏培根|bacon,Pan-fried bacon,418,24,35,1.4,1550,片,20
+火腿肠（普通）,玉米肠|淀粉肠,Ham sausage,212,11.8,13.5,10.8,920,根,45
+鸡胸肉肠（低脂）,低脂鸡肉肠|健身肉肠,Low-fat chicken sausage,125,18.5,2.8,6.2,580,根,50
+午餐肉,梅林午餐肉|spam,Luncheon meat,268,13,21,6.8,1050,片,40
+腊肠（广式）,香肠|川味腊肠,Chinese cured sausage,485,21.5,39,12,1480,根,50
+瘦羊肉（生）,羊腿肉生|lamb raw,"Lean lamb, raw",128,20.5,4.8,0,68,,
+羊肉（煮/涮熟）,羊腿肉熟|手抓羊肉|lamb,Cooked lean lamb,198,25,10.5,0,82,份,100
+羊肉卷（涮熟）,肥羊卷,"Sliced lamb, cooked",285,18.5,23,0.2,95,份,100
+羊肉串（烤）,烤肉串,Grilled lamb skewers,248,21.5,17.5,1,520,串,30
+兔肉（熟）,麻辣兔丁|rabbit,Cooked rabbit meat,152,26.8,4.5,0,65,份,100
+鸡蛋（煮）,水煮蛋|白煮蛋|鸡蛋|boiled egg|egg,Boiled egg,143,12.8,9.5,1.1,131,个,50
+鸡蛋（煎/荷包蛋）,煎蛋|荷包蛋|fried egg,Fried egg,196,12.6,15.2,1.5,240,个,55
+鸡蛋白（煮）,蛋清|蛋白|egg white,Boiled egg white,52,11,0.2,0.7,166,个,33
+鸡蛋黄（煮）,蛋黄|egg yolk,Boiled egg yolk,322,15.9,26.5,3.6,48,个,17
+茶叶蛋,五香茶叶蛋|卤蛋,Tea egg,148,13,9.8,1.5,420,个,50
+鸡蛋羹（蒸蛋）,水蒸蛋,Steamed egg custard,68,5.6,4.2,1.8,240,碗,150
+鸭蛋（煮）,水煮鸭蛋,Boiled duck egg,180,12.6,13,3.1,106,个,65
+咸鸭蛋,咸蛋,Salted duck egg,190,12.7,12.7,6.3,2700,个,65
+皮蛋（松花蛋）,变蛋,Century egg,171,14.2,10.7,4.5,542,个,60
+鹌鹑蛋（煮）,卤鹌鹑蛋|quail egg,Boiled quail egg,158,13,11.1,0.4,141,个,10
+纯牛奶（全脂）,牛奶|鲜牛奶|whole milk|milk,Whole milk,61,3.2,3.3,4.8,42,盒,250
+低脂牛奶,半脱脂牛奶|low-fat milk,Low-fat milk,46,3.3,1.5,4.9,44,盒,250
+脱脂牛奶,0脂牛奶|skim milk,Skim milk,34,3.4,0.1,4.9,44,盒,250
+水牛奶,高钙水牛奶,Buffalo milk,76,3.8,4.4,5.2,45,盒,200
+原味酸奶（含糖）,普通酸奶|酸奶|yogurt,Plain sweetened yogurt,82,3.1,2.8,11,48,杯,150
+无糖酸奶（全脂）,无蔗糖酸奶|老酸奶无糖,Unsweetened whole yogurt,65,3.6,3.4,5,50,杯,150
+希腊酸奶（无糖低脂）,希腊酸奶|脱乳清酸奶|greek yogurt,Unsweetened low-fat Greek yogurt,73,9.5,1.8,4.5,40,杯,100
+0脂无糖希腊酸奶,0脂希腊酸奶|nonfat greek yogurt,Nonfat plain Greek yogurt,59,10.2,0.2,3.8,36,杯,100
+舒化奶（低脂无乳糖）,无乳糖牛奶,Lactose-free low-fat milk,48,3.2,1.5,5.3,42,盒,220
+切达奶酪,车打芝士|芝士片|cheddar cheese,Cheddar cheese,403,24.9,33.1,1.3,621,片,20
+马苏里拉奶酪,芝士碎|mozzarella,Mozzarella cheese,280,22.2,20,2.2,627,份,30
+低脂再制干酪片,低脂芝士片,Low-fat cheese slice,215,22,10.5,8.2,980,片,20
+茅屋奶酪（低脂）,干酪|cottage cheese,Low-fat cottage cheese,82,11.1,2.3,4.3,350,份,100
+乳清蛋白粉（浓缩）,蛋白粉|乳清蛋白|whey protein,Whey protein concentrate,392,78,6,6.5,220,勺,30
+分离乳清蛋白粉,分离蛋白粉|whey isolate,Whey protein isolate,370,88,1,2.2,180,勺,30
+酪蛋白粉,缓释蛋白|casein,Micellar casein protein,365,80,1.8,7,210,勺,30
+大豆分离蛋白粉,植物蛋白粉|soy protein,Soy protein isolate,375,85,2,4,750,勺,30
+三文鱼（生/刺身）,大西洋鲑|salmon,"Atlantic salmon, raw",208,20.4,13.4,0,59,份,100
+香煎三文鱼,烤三文鱼|cooked salmon,Cooked salmon,226,22.1,14.8,0,180,块,120
+巴沙鱼柳（熟）,龙利鱼|巴沙鱼|basa fish,Cooked basa fillet,96,16.5,2.8,0.8,260,块,150
+鳕鱼（清蒸）,真鳕鱼|cod,Steamed cod,98,21.8,0.9,0,78,块,120
+银鳕鱼（熟）,黑鳕鱼,Cooked sablefish,228,16.5,17.8,0,80,块,120
+鲈鱼（清蒸）,海鲈鱼|sea bass,Steamed sea bass,118,21.5,3.2,0.2,190,份,150
+草鱼（熟）,草鱼块,Cooked grass carp,132,19.6,5.6,0,62,份,150
+鲫鱼（煮汤吃肉）,鲫鱼,Cooked crucian carp,124,19.8,4.2,0.5,58,份,150
+带鱼（煎/红烧）,刀鱼|hairtail,Cooked hairtail fish,185,19.2,11.4,1.2,320,块,100
+黄花鱼（清蒸）,大黄鱼|小黄鱼,Steamed yellow croaker,116,20.2,3.5,0.2,185,条,150
+金枪鱼罐头（水浸）,水浸金枪鱼|吞拿鱼|canned tuna in water,Canned tuna in water,116,25.5,0.8,0,320,罐,140
+金枪鱼罐头（油浸）,油浸金枪鱼,Canned tuna in oil,198,26.5,9.5,0,380,罐,140
+秋刀鱼（烤）,烤秋刀鱼,Grilled Pacific saury,268,20.8,20.2,0.2,240,条,110
+青花鱼（烤）,鲭鱼|挪威青花鱼|mackerel,Grilled mackerel,252,21.2,18.4,0,210,块,120
+鳗鱼（蒲烧）,烤鳗鱼|eel,Grilled unagi eel,264,19.2,16.8,8.8,460,份,100
+罗非鱼（熟）,非洲鲫鱼|tilapia,Cooked tilapia,128,26.2,2.7,0,56,块,120
+黑鱼（水煮鱼片）,乌鱼|财鱼,Cooked snakehead fillet,104,21.8,1.5,0.5,120,份,150
+虾仁（煮熟）,白灼虾|基围虾|大虾|shrimp|prawn,Boiled shrimp,99,20.9,1.1,0.8,165,份,100
+小龙虾（虾尾肉）,麻辣小龙虾肉,Crayfish tail meat,96,18.9,1.4,1.5,380,份,100
+皮皮虾（熟）,虾爬子|濑尿虾,Boiled mantis shrimp,98,19.5,1.2,1.8,280,份,100
+螃蟹（清蒸蟹肉）,大闸蟹|梭子蟹|crab,Steamed crab meat,103,18.2,2.4,1.8,290,只,80
+生蚝（熟/生）,牡蛎|海蛎子|oyster,Oyster meat,73,9.5,2,4.2,270,个,30
+扇贝肉（煮熟）,干贝鲜|scallop,Cooked scallop,92,17.5,0.8,3.2,220,份,100
+花蛤（蛤蜊肉）,蚬子|文蛤|clam,Cooked clam meat,74,12.8,1.1,2.8,320,份,100
+鲍鱼（熟）,abalone,Cooked abalone,105,17.1,0.8,6,301,个,35
+鱿鱼（煮熟）,墨鱼|乌贼|squid,Cooked squid,92,18,1.4,1.8,150,份,100
+章鱼（煮熟）,八爪鱼|octopus,Cooked octopus,96,19.5,1.1,1.8,230,份,100
+海参（水发）,即食海参|sea cucumber,Rehydrated sea cucumber,48,10.6,0.3,0.6,260,根,50
+蟹柳（模拟蟹肉）,蟹棒,Imitation crab stick,98,9.8,0.8,13,680,根,20
+鱼豆腐,火锅鱼豆腐,Fish tofu,142,10.8,6.2,10.8,640,块,25
+北豆腐（老豆腐）,卤水豆腐|老豆腐|firm tofu,Firm tofu,98,10.5,4.8,3.2,8,块,150
+南豆腐（嫩豆腐）,石膏豆腐|嫩豆腐|soft tofu,Soft tofu,57,6.2,2.5,2.4,7,块,150
+内酯豆腐,绢豆腐|silken tofu,Silken tofu,50,5,1.9,3.2,5,盒,300
+日本豆腐（玉子豆腐）,鸡蛋豆腐,Egg tofu,68,4.8,3.2,5,160,条,100
+豆腐干（五香）,豆干|香干,Spiced dried tofu,140,16.2,4.6,8.5,580,块,50
+千张（豆腐皮/百叶）,干豆腐|豆皮,Tofu skin sheets,244,24.5,11.4,11,26,张,50
+腐竹（干）,油豆皮干,Dried yuba,459,44.6,21.7,22.3,26,,
+腐竹（泡发）,湿腐竹,Rehydrated yuba,185,18.2,8.8,8.5,15,份,100
+油豆腐（豆腐泡）,豆泡,Fried tofu puffs,244,17.2,17.6,4.2,15,份,100
+冻豆腐,冰豆腐,Frozen tofu,102,11.2,5,3.2,9,份,100
+素鸡,卤素鸡,Vegetarian chicken tofu roll,192,16.5,11.2,6.2,420,份,100
+毛豆（煮熟去壳）,青毛豆|盐水毛豆|edamame,Boiled edamame,125,11.9,5.2,9.9,12,份,100
+黄豆（干）,大豆|soybean,"Soybeans, dry",390,35,16,34.2,2.2,,
+无糖豆浆,纯豆浆|现磨豆浆|soy milk,Unsweetened soy milk,31,3,1.6,1.2,5,杯,300
+甜豆浆,加糖豆浆,Sweetened soy milk,52,2.8,1.4,7.2,12,杯,300
+豆腐脑（咸/卤）,豆花,Savory tofu pudding,36,2.8,1.2,3.5,220,碗,250
+纳豆,natto,Natto,212,17.7,11,14.4,7,盒,45
+腐乳（红/白）,豆腐乳,Fermented tofu,138,11.8,7.8,5.2,2800,块,15
+西兰花（生/焯水）,绿花菜|broccoli,Broccoli,34,2.8,0.4,6.6,33,份,150
+花菜（菜花）,白花菜|有机花菜|cauliflower,Cauliflower,25,1.9,0.3,5,30,份,150
+菠菜,spinach,Spinach,24,2.6,0.3,4.5,79,份,150
+油菜（小青菜）,上海青|青菜|bok choy,Bok choy,15,1.5,0.2,2.7,56,份,150
+生菜,球生菜|油麦菜生菜|lettuce,Lettuce,15,1.3,0.2,2.2,28,份,100
+油麦菜,凤尾菜,Chinese romaine lettuce,17,1.4,0.3,2.6,35,份,150
+大白菜,白菜|napa cabbage,Napa cabbage,17,1.5,0.1,3.2,57,份,150
+娃娃菜,小白菜,Baby napa cabbage,16,1.4,0.2,2.9,45,颗,150
+包菜（卷心菜）,圆白菜|甘蓝|手撕包菜|cabbage,Green cabbage,24,1.5,0.2,4.8,18,份,150
+紫甘蓝,紫包菜|red cabbage,Red cabbage,31,1.4,0.2,7.4,27,份,100
+空心菜,通菜|蕹菜,Water spinach,20,2.2,0.3,3.6,94,份,150
+芥蓝,白灼芥蓝,Chinese broccoli,22,2.5,0.4,3.8,42,份,150
+菜心,广东菜心,Choy sum,18,1.8,0.2,3.2,48,份,150
+茼蒿,蓬蒿,Garland chrysanthemum,24,1.9,0.3,4,161,份,150
+芹菜,西芹|celery,Celery,16,0.8,0.2,3.5,120,份,150
+韭菜,chives,Chinese chives,26,2.4,0.4,4.6,8,份,100
+蒜苔（蒜薹）,蒜苗,Garlic scapes,61,2,0.4,13.8,12,份,100
+芦笋,绿芦笋|asparagus,Asparagus,20,2.2,0.1,3.9,2,份,100
+羽衣甘蓝,kale,Kale,35,2.9,1.5,4.4,43,份,100
+黄瓜,青瓜|水果黄瓜|cucumber,Cucumber,16,0.8,0.2,3,4,根,180
+西红柿（番茄）,大番茄|tomato,Tomato,19,0.9,0.2,4,5,个,180
+圣女果（小番茄）,千禧果|樱桃番茄|cherry tomato,Cherry tomato,25,1.1,0.2,5.2,6,份,100
+茄子,紫茄子|eggplant,Eggplant,23,1.1,0.2,4.9,5,个,200
+青椒（甜椒）,柿子椒|菜椒|bell pepper,Green bell pepper,22,1,0.2,5,3,个,120
+彩椒（红/黄甜椒）,红甜椒,Red bell pepper,31,1,0.3,6,4,个,150
+尖椒（青辣椒）,杭椒|螺丝椒,Green chili pepper,32,1.4,0.3,6.8,5,份,100
+胡萝卜,红萝卜|carrot,Carrot,39,1,0.2,8.8,71,根,120
+白萝卜,青萝卜|daikon,Daikon radish,20,0.8,0.1,4.5,45,份,150
+冬瓜,wax gourd,Winter melon,12,0.4,0.2,2.6,2,份,200
+丝瓜,胜瓜|loofah,Loofah,20,1,0.2,4.2,3,根,200
+苦瓜,凉瓜|bitter melon,Bitter melon,22,1,0.1,4.9,2,根,180
+西葫芦,角瓜|zucchini,Zucchini,19,0.8,0.2,3.8,3,份,150
+四季豆（豆角）,芸豆角|长豆角|green beans,Green beans,31,2,0.3,6.7,8,份,150
+豇豆（长豆角）,豆角,Yardlong beans,34,2.6,0.2,6.5,7,份,150
+荷兰豆,甜豆|snow peas,Snow peas,42,2.8,0.2,7.6,4,份,100
+青豌豆（鲜）,豌豆粒|green peas,Green peas,81,5.4,0.4,14.5,5,份,100
+绿豆芽,豆芽|bean sprouts,Mung bean sprouts,23,2.1,0.1,4.5,6,份,150
+黄豆芽,大豆芽,Soybean sprouts,47,4.5,1.6,5.2,14,份,150
+洋葱,紫洋葱|白洋葱|onion,Onion,40,1.1,0.1,9.3,4,个,150
+竹笋（春笋/冬笋）,笋|bamboo shoots,Bamboo shoots,27,2.6,0.3,5.2,4,份,100
+秋葵,黄秋葵|okra,Okra,33,2,0.2,7.5,7,份,100
+莴笋（莴苣）,青笋,Celtuce,15,0.9,0.1,2.8,36,份,150
+荸荠（马蹄）,water chestnut,Water chestnut,61,1.2,0.2,14.2,15,份,100
+香菇（鲜）,鲜香菇|shiitake mushroom,Fresh shiitake mushroom,26,2.2,0.3,5.2,2,份,100
+金针菇,enoki mushroom,Enoki mushroom,32,2.4,0.4,6,4,把,100
+杏鲍菇,鸡腿菇|king oyster mushroom,King oyster mushroom,35,2.3,0.2,7.4,5,根,100
+口蘑（白蘑菇）,双孢菇|button mushroom,White button mushroom,24,2.7,0.3,3.8,6,份,100
+平菇,蚝菇|oyster mushroom,Oyster mushroom,28,2.5,0.3,5,4,份,100
+海鲜菇（蟹味菇）,白玉菇,Shimeji mushroom,28,2.2,0.3,5.4,5,份,100
+黑木耳（水发）,木耳|wood ear,Rehydrated wood ear mushroom,27,1.5,0.2,6,12,份,100
+银耳（水发）,白木耳,Rehydrated snow fungus,24,1.1,0.2,5.8,10,份,100
+海带（鲜/水发）,海带丝|海带结|kelp,Fresh kelp,17,1.1,0.1,3.5,150,份,100
+紫菜（干）,海苔原味|nori,Dried laver seaweed,250,26.7,1.1,44.1,710,片,5
+裙带菜（水发）,wakame,Rehydrated wakame,22,1.8,0.3,4.2,240,份,100
+榨菜,乌江榨菜,Pickled mustard tuber,32,1.6,0.5,5.6,2200,小包,30
+泡菜（韩式辣白菜）,辣白菜|kimchi,Kimchi,23,1.5,0.4,4,680,份,50
+苹果,红富士|青苹果|apple,Apple,53,0.3,0.2,13.8,1,个,200
+香蕉,banana,Banana,93,1.4,0.2,22,1,根,120
+橙子,脐橙|甜橙|orange,Orange,48,0.8,0.2,11.8,1,个,200
+橘子（柑橘）,砂糖橘|蜜橘|mandarin,Mandarin orange,45,0.8,0.3,11,1,个,100
+柚子,红心柚|蜜柚|pomelo,Pomelo,42,0.8,0.2,10,2,瓣,80
+西柚（葡萄柚）,红西柚|grapefruit,Grapefruit,38,0.7,0.1,9.5,1,个,250
+梨,雪梨|香梨|皇冠梨|pear,Pear,51,0.4,0.2,13.3,2,个,200
+葡萄,巨峰葡萄|提子|青提|阳光玫瑰|grape,Grapes,65,0.6,0.2,16.5,2,份,100
+草莓,strawberry,Strawberry,32,0.8,0.3,7.6,2,份,100
+蓝莓,blueberry,Blueberry,57,0.7,0.3,14.5,1,盒,125
+猕猴桃（奇异果）,绿心奇异果|金果|kiwi,Kiwifruit,61,1.1,0.5,14.6,3,个,100
+西瓜,watermelon,Watermelon,31,0.6,0.2,7.5,1,块,250
+哈密瓜,甜瓜|网纹瓜|cantaloupe,Cantaloupe,34,0.6,0.2,8.2,16,份,200
+火龙果（红心）,红肉火龙果|dragon fruit,Red dragon fruit,55,1.2,0.2,13.3,4,个,300
+火龙果（白心）,白肉火龙果,White dragon fruit,51,1.1,0.2,12.2,3,个,300
+芒果,台农芒|凯特芒|mango,Mango,58,0.7,0.3,14.8,2,个,200
+桃子,水蜜桃|黄桃|油桃|peach,Peach,42,0.9,0.2,10.1,1,个,180
+李子,西梅鲜|脆李|plum,Plum,46,0.7,0.3,11.4,1,个,60
+樱桃（车厘子）,车厘子|cherry,Sweet cherry,63,1.1,0.2,16,1,份,100
+菠萝（凤梨）,凤梨|pineapple,Pineapple,48,0.5,0.1,12.6,1,份,150
+木瓜,番木瓜|papaya,Papaya,39,0.5,0.2,9.8,8,份,150
+荔枝,lychee,Lychee,71,0.9,0.2,16.6,2,份,100
+龙眼（桂圆鲜）,桂圆|longan,Longan,68,1.2,0.1,16.2,1,份,100
+石榴,软籽石榴|pomegranate,Pomegranate,72,1.5,0.6,17.5,3,份,100
+柿子,脆柿子|persimmon,Persimmon,74,0.5,0.1,18.5,1,个,150
+冬枣（鲜枣）,青枣|脆枣|jujube,Fresh jujube,113,1.2,0.3,27.8,3,份,100
+红枣（干）,大枣|新疆红枣|dried jujube,Dried red dates,276,3.2,0.5,67.8,12,颗,12
+牛油果,鳄梨|avocado,Avocado,160,2,14.7,8.5,7,个,130
+榴莲,猫山王|durian,Durian,147,2.6,3.3,28.3,2,块,100
+山竹,mangosteen,Mangosteen,72,0.4,0.4,18,3,个,40
+杨梅,waxberry,Chinese bayberry,30,0.8,0.2,6.7,1,份,100
+枇杷,loquat,Loquat,41,0.8,0.2,9.3,3,个,35
+百香果,热情果|passion fruit,Passion fruit,97,2.2,0.7,23.4,28,个,30
+柠檬,黄柠檬|香水柠檬|lemon,Lemon,29,1.1,0.3,9.3,2,个,80
+椰子肉（鲜）,老椰肉|coconut meat,Fresh coconut meat,241,3.3,19.5,15.2,20,份,50
+椰子水（纯）,青椰水|coconut water,Coconut water,19,0.7,0.2,3.7,25,瓶,330
+葡萄干,提子干|raisins,Raisins,302,2.5,0.4,79.2,11,把,25
+西梅干,加州西梅|prunes,Dried prunes,240,2.2,0.4,63.9,2,颗,10
+蔓越莓干,dried cranberries,Dried cranberries,308,0.2,1.1,82.8,5,把,20
+桑葚,mulberry,Mulberry,43,1.4,0.4,9.8,10,份,100
+无花果（鲜）,fig,Fresh fig,65,1,0.3,16,2,个,50
+菠萝蜜,jackfruit,Jackfruit,95,1.7,0.6,23.2,3,份,100
+甘蔗（汁/嚼食）,青皮甘蔗,Sugarcane,64,0.4,0.1,16,2,段,150
+巴旦木（原味烤）,扁桃仁|杏仁|almonds,Roasted almonds,579,21.2,49.9,21.6,3,把,25
+核桃仁,核桃|walnuts,Walnuts,654,15.2,65.2,13.7,2,把,25
+腰果（原味烤）,cashews,Roasted cashews,553,18.2,43.8,30.2,12,把,25
+开心果（原味）,pistachios,Pistachios,562,20.2,45.3,27.2,6,把,25
+夏威夷果,澳洲坚果|macadamia,Macadamia nuts,718,7.9,75.8,13.8,5,把,25
+碧根果（长寿果）,山核桃|pecans,Pecans,691,9.2,72,13.9,0,把,25
+花生（炒/烤去壳）,花生米|peanuts,Roasted peanuts,585,25.8,49.2,16.1,18,把,25
+水煮花生（去壳）,五香花生,Boiled peanuts,318,13.5,22,21.3,350,份,50
+葵花籽仁（瓜子）,瓜子|sunflower seeds,Sunflower seed kernels,604,22.6,52.8,13,10,把,25
+南瓜子仁,pumpkin seeds,Pumpkin seed kernels,574,30.2,49,10.7,7,把,25
+黑芝麻（熟）,芝麻|black sesame,Roasted black sesame,565,19.1,46.1,24,11,勺,10
+奇亚籽,chia seeds,Chia seeds,486,16.5,30.7,42.1,16,勺,15
+亚麻籽,flaxseed,Flaxseeds,534,18.3,42.2,28.9,30,勺,15
+纯花生酱（无糖）,花生酱|peanut butter,Unsweetened peanut butter,598,25,50.4,19.5,15,勺,15
+纯芝麻酱,麻酱|tahini,Sesame paste,618,19.2,52.7,17,45,勺,15
+橄榄油,特级初榨橄榄油|olive oil,Olive oil,884,0,100,0,2,勺,10
+菜籽油（植物油）,食用油|花生油|玉米油|大豆油|cooking oil,Vegetable cooking oil,899,0,99.9,0,0,勺,10
+猪油,荤油|lard,Lard,897,0,99.6,0,0,勺,10
+黄油（无盐）,牛油|butter,Unsalted butter,717,0.9,81.1,0.1,11,块,10
+生抽（酱油）,酱油|soy sauce,Light soy sauce,63,8.2,0.1,7.2,5700,勺,10
+蚝油,oyster sauce,Oyster sauce,96,3.8,0.2,19.8,4200,勺,15
+陈醋（米醋）,醋|vinegar,Chinese vinegar,31,1.5,0.1,5.5,210,勺,10
+番茄酱（沙司）,ketchup,Tomato ketchup,112,1.3,0.2,25.8,920,勺,15
+蛋黄酱（沙拉酱）,美乃滋|mayonnaise,Mayonnaise,680,1,75,1,630,勺,15
+油醋汁（0脂/低脂）,沙拉油醋汁|vinaigrette,Low-fat vinaigrette,45,0.5,0.8,9,780,勺,15
+老干妈（风味豆豉）,辣椒酱|辣酱,Chili oil with fermented black beans,620,6.2,58,16,1850,勺,15
+蜂蜜,honey,Honey,304,0.3,0,82.4,4,勺,15
+白砂糖,绵白糖|冰糖|sugar,White sugar,398,0,0,99.6,1,勺,10
+红糖（黑糖）,brown sugar,Brown sugar,389,0.7,0,96.6,28,勺,10
+番茄炒蛋,西红柿炒鸡蛋|西红柿炒蛋,Stir-fried tomato and scrambled eggs,92,4.8,6.2,4.5,340,份,200
+清炒西兰花,蒜蓉西兰花|白灼西兰花,Stir-fried broccoli,58,2.8,2.8,6.2,260,份,180
+蒜蓉油麦菜,清炒油麦菜,Garlic stir-fried romaine,48,1.4,3.4,3,280,份,180
+蒜蓉空心菜,清炒空心菜,Garlic stir-fried water spinach,52,2,3.5,3.4,290,份,180
+清炒上海青,炒青菜|炒油菜,Stir-fried bok choy,46,1.5,3.2,2.8,270,份,180
+手撕包菜,炝炒包菜,Stir-fried hand-torn cabbage,68,1.5,4.6,5.2,340,份,180
+醋溜土豆丝,酸辣土豆丝|炒土豆丝,Stir-fried shredded potato,106,1.8,4.2,15.8,380,份,200
+地三鲜,土豆茄子青椒,"Di San Xian (eggplant, potato, pepper)",148,2.2,9.8,13.5,420,份,220
+红烧茄子,鱼香茄子|油焖茄子,Braised eggplant,122,1.4,8.8,9.6,440,份,200
+干煸四季豆,干煸豆角,Dry-fried green beans,126,2.8,9,8.6,460,份,180
+麻婆豆腐,mapo tofu,Mapo tofu,128,7.6,8.8,4.8,560,份,220
+家常豆腐,红烧豆腐,Braised home-style tofu,142,9.2,9.4,5.4,480,份,200
+小葱拌豆腐,皮蛋豆腐,Cold tofu with scallions,64,6.4,3,2.8,260,份,200
+宫保鸡丁,kung pao chicken,Kung Pao chicken,172,14.5,9.2,8.2,520,份,220
+辣子鸡,歌乐山辣子鸡,Chongqing spicy chicken,246,18.2,17.5,4.2,620,份,180
+口水鸡,白切鸡配辣油,Mouth-watering spicy chicken,192,17.5,12.8,2.2,580,份,180
+白切鸡,白斩鸡|文昌鸡,Poached chicken,188,21.5,11.2,0.5,320,份,180
+黄焖鸡（含肉与配菜）,黄焖鸡米饭菜,Braised chicken with mushrooms,146,14.2,7.8,4.8,540,份,250
+大盘鸡（含土豆鸡块）,新疆大盘鸡,Xinjiang big plate chicken,142,11.8,6.8,8.5,520,份,280
+可乐鸡翅,红烧鸡翅,Cola braised chicken wings,218,17.2,12.6,9.2,480,份,180
+青椒肉丝,青椒炒肉,Stir-fried shredded pork with green pepper,138,10.6,8.4,5.2,460,份,200
+鱼香肉丝,yuxiang pork,Yu-Xiang shredded pork,156,9.8,9.6,7.8,540,份,220
+回锅肉,twice-cooked pork,Twice-cooked pork,276,12.4,23.8,3.2,580,份,180
+红烧肉,东坡肉|braised pork belly,Red braised pork belly,342,11.8,29.8,6.8,520,份,160
+糖醋里脊,锅包肉|咕噜肉,Sweet and sour pork tenderloin,268,12.5,14.8,21.2,440,份,200
+糖醋排骨,红烧排骨,Sweet and sour pork ribs,278,15.8,18.2,12.8,480,份,180
+京酱肉丝,甜面酱肉丝,Shredded pork in sweet bean sauce,182,13.8,10.2,8.8,560,份,200
+木须肉,木耳鸡蛋炒肉,Moo shu pork,136,9.6,9.2,3.8,440,份,200
+小炒黄牛肉,辣椒炒牛肉|杭椒牛柳,Stir-fried spicy beef,152,16.5,8.2,3.2,520,份,200
+黑椒牛柳,黑胡椒牛柳,Black pepper beef strips,158,16.2,8.4,4.6,480,份,200
+西红柿炖牛腩,番茄牛腩,Braised beef brisket with tomato,138,11.5,8.2,4.6,420,份,260
+土豆炖牛肉,咖喱牛肉,Stewed beef with potato,132,10.8,6.2,8.4,410,份,260
+葱爆羊肉,孜然羊肉,Stir-fried lamb with scallion,196,16.8,12.8,3.6,520,份,180
+水煮牛肉,水煮肉片,Sichuan poached spicy beef,168,13.5,11.8,2.4,720,份,260
+酸菜鱼（鱼片为主）,老坛酸菜鱼,Fish with pickled mustard greens,118,13.8,6.2,2,680,份,260
+烤鱼（草鱼/清江鱼）,麻辣烤鱼,Sichuan grilled fish,156,15.2,9.8,2.2,660,份,260
+清蒸鲈鱼（含豉油）,清蒸鱼,Steamed sea bass with soy sauce,114,18.5,3.8,1.5,380,份,200
+油焖大虾,红烧大虾,Braised prawns,142,16.5,6.8,3.8,460,份,180
+虾仁滑蛋,滑蛋虾仁,Scrambled eggs with shrimp,122,12.8,7.2,1.6,360,份,200
+韭菜炒鸡蛋,韭菜炒蛋,Stir-fried chives and eggs,118,7.2,8.6,3.2,340,份,180
+洋葱炒鸡蛋,洋葱炒蛋,Stir-fried onion and eggs,112,6.4,7.6,4.8,320,份,180
+拍黄瓜（凉拌）,凉拌黄瓜,Smashed cucumber salad,38,0.9,2.4,3.5,360,份,180
+凉拌木耳,蒜泥木耳,Cold wood ear mushroom salad,56,1.6,3.2,5.5,380,份,150
+凉拌海带丝,海带丝,Cold shredded kelp salad,46,1.2,2.8,4.2,420,份,150
+皮蛋拌豆腐,凉拌皮蛋豆腐,Century egg with cold tofu,86,8.2,4.8,2.8,360,份,200
+蛋炒饭,扬州炒饭|fried rice,Egg fried rice,174,4.8,6.4,24.5,420,份,300
+牛肉炒饭,黑椒牛肉炒饭,Beef fried rice,182,6.8,6.6,23.8,460,份,320
+炒面（肉丝/蛋）,家常炒面|chow mein,Stir-fried noodles,178,5.8,6.8,23.5,480,份,300
+炒河粉（干炒牛河）,干炒牛河,Stir-fried beef rice noodles,186,6.6,7.6,22.8,520,份,320
+炸酱面（老北京）,肉酱面,Zhajiangmian noodles,168,6.2,5.8,22.8,560,碗,320
+热干面（武汉）,麻酱面,Wuhan hot dry noodles,215,6.8,8.6,27.8,580,碗,280
+重庆小面,麻辣小面,Chongqing spicy noodles,156,4.8,5.8,21.2,680,碗,320
+兰州牛肉面（含汤少喝）,牛肉拉面,Lanzhou beef noodle soup,112,4.6,2.4,18,560,碗,400
+番茄鸡蛋面,西红柿鸡蛋面,Tomato egg noodle soup,104,4.2,2.6,16,460,碗,400
+凉皮（麻酱/辣椒油）,擀面皮|米皮,Cold skin noodles,136,3.2,4.4,21.2,480,份,280
+酸辣粉,红薯酸辣粉,Hot and sour glass noodles,124,1.8,4.2,20,680,碗,350
+螺蛳粉（连配料）,柳州螺蛳粉,Luosifen rice noodles,142,3.6,5.4,19.8,760,碗,400
+麻辣烫（清汤/骨汤平均）,关东煮|冒菜,Malatang mixed bowl,86,5.2,4.2,7.2,580,碗,450
+麻辣香锅（平均）,干锅,Mala Xiangguo spicy stir-fry,164,9.8,11.4,5.8,720,份,350
+紫菜蛋花汤,紫菜汤,Seaweed egg drop soup,22,1.6,1,1.6,260,碗,250
+番茄蛋汤,西红柿鸡蛋汤,Tomato egg drop soup,26,1.5,1.2,2.4,240,碗,250
+冬瓜排骨汤（连肉带汤）,萝卜排骨汤,Winter melon pork rib soup,54,4.2,3.2,2.2,260,碗,300
+鸡汤（去浮油）,老母鸡汤,Skimmed chicken soup,38,3.8,2.2,0.8,240,碗,300
+鸡肉沙拉碗（轻食）,减脂沙拉|健身餐|chicken salad bowl,Grilled chicken salad bowl,108,11.5,3.8,7.2,260,碗,320
+牛肉荞麦面轻食碗,减脂牛肉碗,Beef and buckwheat fitness bowl,128,11.2,3.4,13.5,310,碗,350
+三文鱼波奇饭,poke bowl,Salmon poke bowl,148,9.8,5.4,15.2,340,碗,350
+鸡胸肉全麦三明治,减脂三明治|chicken sandwich,Whole wheat chicken sandwich,186,14.5,5.2,20.5,380,个,180
+金枪鱼三明治,吞拿鱼三明治,Tuna sandwich,198,13.8,6.8,20.8,410,个,180
+寿司（三文鱼握寿司）,三文鱼寿司|salmon sushi,Salmon nigiri sushi,156,8.8,4.2,20.8,280,贯,35
+紫菜包饭（金枪鱼/火腿）,饭团|kimbap,Seaweed rice roll,158,5.4,3.8,25.5,360,份,200
+便利店三角饭团（金枪鱼/三文鱼）,饭团|onigiri,Convenience store onigiri,172,4.6,2.6,32.5,340,个,110
+叉烧饭（港式烧腊）,烧鸭饭|卤肉饭,Char siu rice bowl,188,9.2,6.8,22.8,460,份,380
+煲仔饭（腊味）,腊味煲仔饭,Cantonese claypot rice,208,7.8,8.4,25.6,480,份,380
+牛肉盖饭（吉野家风味）,肥牛饭|牛肉饭,Gyudon beef rice bowl,168,7.4,5.8,21.8,440,碗,380
+照烧鸡腿饭,鸡排饭,Teriyaki chicken rice bowl,174,9.4,5.2,22.6,460,碗,380
+咖喱鸡肉饭,日式咖喱饭,Chicken curry rice,156,6.8,4.8,21.6,420,份,400
+火锅（清汤涮菜涮肉平均）,潮汕牛肉火锅,Clear broth hotpot mix,112,11.2,5.8,3.8,420,份,400
+火锅（牛油麻辣锅平均）,川渝火锅,Spicy beef tallow hotpot mix,188,10.5,14.5,4,780,份,400
+美式咖啡（无糖）,冰美式|黑咖啡|americano|black coffee,Unsweetened Americano,3,0.2,0,0.5,4,杯,350
+拿铁咖啡（无糖全脂奶）,冰拿铁|热拿铁|latte,Unsweetened cafe latte,42,2.2,2.2,3.4,30,杯,350
+生椰拿铁（不另外加糖）,瑞幸生椰拿铁,"Coconut latte, unsweetened",56,1.2,3.2,5.6,35,杯,350
+燕麦拿铁（无糖）,oat latte,Unsweetened oat milk latte,38,0.9,1.4,5.4,38,杯,350
+无糖纯茶（乌龙/绿茶/红茶）,东方树叶|三得利乌龙茶|无糖茶,Unsweetened brewed tea,0,0,0,0,5,瓶,500
+无糖可乐（零度/纤维+）,零度可乐|元气森林苏打气泡水|diet coke,Zero-sugar cola,0,0,0,0,12,罐,330
+可乐（含糖）,可口可乐|百事可乐|雪碧|cola,Regular cola,43,0,0,10.6,10,罐,330
+运动饮料（脉动/宝矿力/佳得乐）,电解质水|宝矿力水特|外星人电解质,Sports drink,25,0,0,6.2,48,瓶,500
+纯橙汁（100% NFC）,鲜榨橙汁|orange juice,100% orange juice,45,0.7,0.2,10.4,2,杯,250
+原味珍珠奶茶（半糖）,波霸奶茶|奶茶|milk tea,"Bubble milk tea, half sugar",68,1.2,2.4,10.5,32,杯,500
+原味奶茶（不另外加糖/鲜奶）,轻乳茶|霸王茶姬伯牙绝弦无糖,"Fresh milk tea, unsweetened",36,1.4,1.6,4,28,杯,470
+果茶（多肉葡萄/芝士莓莓半糖）,水果茶,"Fruit tea, half sugar",46,0.4,0.8,9.4,18,杯,500
+养乐多（原味）,乳酸菌饮料,Yakult probiotic drink,69,1.2,0,15.8,18,瓶,100
+啤酒（普通拉格）,青岛啤酒|雪花啤酒|beer,Lager beer,38,0.4,0,3.2,5,罐,330
+红葡萄酒（干红）,红酒|red wine,Dry red wine,83,0.1,0,2.6,4,杯,150
+白酒（52度高度）,茅台|五粮液,Chinese Baijiu 52%,298,0,0,0,2,两,50
+黑巧克力（70%-85%可可）,黑巧|dark chocolate,Dark chocolate 75%,582,8.2,42.6,38,20,块,10
+牛奶巧克力,德芙巧克力|milk chocolate,Milk chocolate,535,7.6,29.7,59.4,79,块,10
+薯片（油炸原味）,乐事薯片|potato chips,Potato chips,536,7,34.6,52.9,520,包,70
+全麦苏打饼干,梳打饼干|crackers,Whole wheat soda crackers,442,9.8,14.5,68,560,小包,25
+奥利奥夹心饼干,夹心饼干|oreo,Chocolate sandwich cookies,482,5.2,20.5,69.5,380,片,11
+蛋白棒（低糖健身）,能量棒|protein bar,High-protein low-sugar bar,362,32,11,34,320,根,60
+海苔脆（调味即食）,烤海苔,Seasoned roasted seaweed,390,31,14,35,1200,包,5
+肉松（猪肉/鸡肉）,海苔肉松,Pork floss,408,32,16.5,33,1180,份,20
+蛋挞（葡式）,egg tart,Portuguese egg tart,316,5.4,18.8,31.2,165,个,55
+提拉米苏（奶油蛋糕）,慕斯蛋糕|生日蛋糕,Cream cake / Tiramisu,332,5.8,19.5,33.5,180,块,100
+冰淇淋（香草/奶味）,雪糕|甜筒|ice cream,Vanilla ice cream,207,3.5,11,23.6,80,支,80
+绿豆冰棍（老冰棍）,冰棒,Mung bean popsicle,98,1.4,0.5,22,15,支,75
+爆米花（甜味焦糖）,电影院爆米花|popcorn,Caramel popcorn,435,4.2,14.5,72,240,份,50
+辣条（面筋）,卫龙辣条,Spicy wheat gluten strips,412,8.2,20.5,48.5,2400,包,65
+烤冷面（加蛋肠）,东北烤冷面,Grilled cold noodles with egg,232,7.2,9.8,28.8,560,份,260
+章鱼小丸子,takoyaki,Takoyaki,182,6.2,7.6,22.4,480,份,150
+关东煮萝卜,煮白萝卜,Oden daikon,22,0.8,0.1,4.5,380,块,100
+关东煮魔芋丝,魔芋结,Oden konjac,15,0.3,0.1,3,320,串,60
+关东煮鱼丸/撒尿牛丸,火锅丸子,Fish/beef meatball,168,12.2,8.2,11.4,620,颗,22
+红豆薏米粥,红豆粥,Red bean barley porridge,68,2.6,0.3,13.8,4,碗,250
+黑米粥,紫米粥,Black rice porridge,62,1.9,0.5,12.5,3,碗,250
+南瓜小米粥,南瓜粥,Pumpkin millet porridge,48,1.2,0.5,9.8,3,碗,250
+青菜瘦肉粥,生滚瘦肉粥,Pork and greens congee,64,3.8,1.2,9.5,320,碗,300
+豆沙月饼（广式）,月饼|五仁月饼,Cantonese mooncake,408,6.2,16.5,58.6,120,个,75
+绿豆糕,桂花糕,Mung bean cake,346,6.5,10.5,56.5,45,块,35
+发糕（玉米/红糖）,红糖发糕,Steamed sponge cake,238,5.2,2.4,49,140,块,80
+肠粉（鸡蛋/鲜肉）,广式肠粉,Cantonese rice noodle roll,124,4.6,3.2,19.2,340,份,220
+艇仔粥,广式粥,Sampan congee,68,4.2,1.6,9.2,360,碗,300
+虾饺（广式点心）,水晶虾饺|har gow,Cantonese shrimp dumplings,168,9.2,4.6,22.4,420,个,30
+叉烧包,char siu bao,Steamed BBQ pork bun,238,6.8,5.2,41,380,个,75
+凤爪（广式豉汁）,豉汁凤爪,Steamed black bean chicken feet,236,18.8,16.5,3.2,680,份,120
+排骨（广式豉汁）,蒜蓉蒸排骨,Steamed spareribs with black bean,262,16.5,20.5,2.8,540,份,150
+葱油拌面,上海葱油面,Scallion oil noodles,206,4.8,8.6,27.4,460,碗,240
+阳春面（清汤面）,光面,Plain noodle soup,98,3.4,1.4,18,480,碗,350
+红烧牛肉面（台式/康师傅现煮）,牛肉面,Braised beef noodle soup,136,6.2,4.2,18.4,620,碗,420
+过桥米线（全套平均）,云南米线,Crossing-the-bridge rice noodles,118,4.8,3.6,16.8,540,碗,450
+桂林米粉（卤菜粉）,干拌米粉,Guilin rice noodles,152,5.2,4.4,22.8,560,碗,320
+鸭血粉丝汤,南京鸭血粉丝,Duck blood vermicelli soup,78,4.6,2.2,10,520,碗,380
+羊肉泡馍,西安泡馍,Lamb soup with crumbled flatbread,142,6.8,4.2,19.2,560,碗,450
+胡辣汤,河南胡辣汤,Spicy pepper soup,66,3.2,2.4,8,480,碗,300
+豆腐脑（甜）,甜豆花,Sweet tofu pudding,52,2.6,1.1,8,8,碗,250
+油茶面,老北京油茶,Toasted flour paste,135,3.2,5.2,18.8,120,碗,250
+驴打滚,糯米卷,Glutinous rice roll with soybean flour,248,4.8,4.2,47.8,35,块,60
+凉粉（豌豆/绿豆）,川北凉粉,Starch jelly noodles,52,0.5,1.8,8.6,380,碗,250
+冰粉（红糖醪糟）,四川冰粉,Ice jelly with brown sugar,62,0.3,0.2,14.8,8,碗,250
+烧仙草（双皮奶/龟苓膏）,龟苓膏,Herbal grass jelly,38,0.6,0.2,8.6,15,碗,220
+双皮奶（原味）,顺德双皮奶,Double-skin milk pudding,116,4.2,4.8,14,42,碗,180
+姜撞奶,广式姜撞奶,Ginger milk curd,88,3.4,3.6,10.5,40,碗,180
+杨枝甘露,港式甜品,Mango pomelo sago,82,0.9,2,15.2,14,碗,260
+红豆沙（陈皮红豆沙）,绿豆沙,Sweet red bean soup,88,2.8,0.3,18.5,8,碗,250
+酒酿圆子（醪糟汤圆）,甜酒酿,Fermented rice soup with mini tangyuan,104,1.8,0.4,23.2,10,碗,250
+卤鸭脖,周黑鸭|绝味鸭脖,Spicy braised duck neck,225,22.5,12.8,4.8,1120,根,70
+卤鸭翅,鸭锁骨|鸭掌,Spicy braised duck wing,232,21,14.5,4.2,1080,个,50
+卤鸡腿（便利店）,奥尔良烤鸡腿|琵琶腿,Braised chicken drumstick,198,22.8,10.6,2.8,620,个,110
+即食鸡胸肉（低脂调味）,薄荷鸡胸|优形鸡胸|鲨鱼菲特鸡胸,Ready-to-eat seasoned chicken breast,122,24.5,1.8,2,420,袋,100
+即食牛腱子（低脂）,卤牛腱即食,Ready-to-eat lean braised beef,158,27.5,4.2,2.5,520,袋,100
+魔芋爽（卫龙）,素毛肚,Spicy konjac snack,126,1.2,8.8,10.5,1380,小包,18
+烤红薯（街头）,炭烤地瓜,Oven-roasted sweet potato,116,1.8,0.3,27,32,个,220
+糖葫芦（山楂）,冰糖葫芦,Candied hawthorn skewer,182,0.5,0.3,44.5,6,串,110
+茶树菇（干/炒）,干锅茶树菇,"Tea tree mushroom, stir-fried",94,3.5,5.2,8.6,360,份,150
+鸭血（煮熟）,猪血|毛血旺血块,Boiled duck blood,55,13,0.3,0.2,160,份,100
+毛肚（涮熟）,牛百叶|千层肚,Blanched beef tripe,82,14.5,2.2,1,110,份,100
+黄喉（涮熟）,猪黄喉,Blanched aorta,96,17.5,2.5,0.8,120,份,100
+鹅肠（鸭肠涮熟）,鸭肠,Blanched duck intestine,124,15.8,6.2,1.2,130,份,100
+猪脑（脑花）,烤脑花,Cooked pork brain,136,10.8,9.8,1.2,140,副,90
+猪腰（腰花）,爆炒腰花,Cooked pork kidney,142,18.5,6.8,1.6,340,份,150
+猪肚（胡椒猪肚）,猪肚鸡猪肚,Cooked pork stomach,132,16.5,6.8,1,180,份,120
+肥肠（卤大肠）,九转大肠|猪大肠,Braised pork intestine,242,11.2,21,2,480,份,120
+牛肚（卤金钱肚）,牛杂,Braised beef tripe,128,18.2,5.2,1.8,420,份,120
+牛筋（卤牛蹄筋）,牛蹄筋,Braised beef tendon,156,32,2.5,1.2,380,份,100
+牛舌（烤）,厚切牛舌|beef tongue,Grilled beef tongue,242,18.2,18.6,0.4,240,份,100
+鹅肝（煎）,法式鹅肝,Pan-seared foie gras,452,11.4,43.8,3.2,340,块,50
+蒜苔炒肉,蒜薹炒肉丝,Stir-fried pork with garlic scapes,146,9.8,8.8,7.2,440,份,200
+西芹百合,清炒西芹,Stir-fried celery and lily bulb,62,1.6,3.2,7,260,份,180
+清炒荷兰豆,蒜蓉荷兰豆,Stir-fried snow peas,76,2.8,3.8,7.8,250,份,150
+蚝油生菜,白灼生菜,Blanched lettuce with oyster sauce,42,1.4,2,4.6,340,份,180
+清炒豆芽,醋溜绿豆芽,Stir-fried bean sprouts,48,2.1,2.8,4,280,份,180
+香菇青菜,香菇油菜,Stir-fried bok choy and shiitake,54,1.9,3.2,4.4,290,份,180
+肉沫茄子,鱼香肉沫茄子,Braised eggplant with minced pork,136,4.6,9.4,8.6,460,份,200
+肉沫蒸蛋,肉末鸡蛋羹,Steamed egg with minced pork,92,7.8,5.8,2.2,310,碗,180
+蚂蚁上树,肉末炒粉丝,Ants climbing a tree (vermicelli with pork),148,4.8,5.8,19.2,480,份,220
+酸辣白菜,醋溜白菜,Hot and sour stir-fried cabbage,46,1.4,2.8,3.8,340,份,180
+尖椒干豆腐,辣椒炒豆皮,Stir-fried tofu skin with chili,164,14.2,9.6,5.8,460,份,180
+松仁玉米,玉米炒青豆,Stir-fried sweet corn with pine nuts,142,4.2,6.2,18.4,240,份,180
+拔丝红薯,拔丝地瓜,Caramelized sweet potato,242,1.2,7.2,43.2,28,份,150
+梅菜扣肉,扣肉,Steamed pork belly with preserved mustard,318,10.6,28.2,5.4,680,份,160
+粉蒸肉,米粉肉,Steamed pork with rice flour,272,11.4,18.8,14.2,480,份,180
+狮子头（红烧）,四喜丸子,Braised pork meatballs,246,12.8,18.5,7.2,520,个,90
+咕咾肉（菠萝）,菠萝古老肉,Sweet and sour pork with pineapple,248,11.2,13.8,20,420,份,200
+椒盐排条,炸猪排,Salt and pepper fried pork strips,296,16.5,19.2,14.5,520,份,150
+干锅花菜,干锅有机菜花,Dry-pot cauliflower with pork,118,4.2,8.6,6.2,480,份,200
+干锅土豆片,香辣土豆片,Dry-pot sliced potato,148,2.6,8.4,15.8,480,份,200
+干锅千页豆腐,干锅豆干,Dry-pot thousand-layer tofu,168,11.4,11.8,4.6,560,份,180
+白灼菜心,白灼广东菜心,Blanched choy sum with soy sauce,38,1.8,1.8,3.6,320,份,180
+上汤娃娃菜,皮蛋上汤娃娃菜,Braised baby cabbage in broth,52,2.6,2.8,4,340,份,220
+烤茄子（蒜蓉）,烧烤蒜蓉茄子,Grilled eggplant with garlic,112,1.4,8.2,8.2,460,个,180
+烤韭菜,烧烤韭菜,Grilled Chinese chives,92,2.2,7.2,4.8,420,份,100
+烤金针菇,锡纸金针菇,Grilled enoki mushroom,88,2.4,6.2,6,440,份,120
+烤鸡翅（烧烤）,炭烤鸡翅,Charcoal grilled chicken wing,245,21.8,17,1.2,480,串,80
+烤牛肉串,烧烤牛肉串,Grilled beef skewers,218,23.5,13.5,1,520,串,30
+烤五花肉（韩式）,五花肉烤肉,Korean BBQ pork belly,388,15.2,36,0.5,320,份,120
+烤牛五花（烤肉）,牛胸腹肉,Grilled beef short plate,312,18.2,26.2,0.6,320,份,120
+烤生蚝（蒜蓉）,炭烤生蚝,Grilled oysters with garlic,108,9.2,5.8,4.8,420,个,35
+烤面筋,烧烤面筋,Grilled wheat gluten,216,13.8,9.6,18.6,620,串,50
+烤馒头片,烧烤馒头,Grilled steamed bun slice,278,6.8,8.2,44.5,360,串,50
+煎鸡蛋卷（玉子烧）,厚蛋烧|tamagoyaki,Japanese rolled omelette,156,10.6,9.8,6.2,320,份,100
+蒸水蛋（蛤蜊蒸蛋）,花蛤蒸蛋,Steamed egg with clams,74,7.2,4,2,280,碗,180
+三杯鸡,台式三杯鸡,Taiwanese three-cup chicken,214,18.6,13.2,5.2,560,份,200
+盐焗鸡,客家盐焗鸡,Hakka salt-baked chicken,208,22.8,12.6,0.8,620,份,180
+手撕鸡,凉拌手撕鸡,Shredded poached chicken,172,23.5,7.8,1.8,460,份,180
+椰子鸡（连汤吃肉）,海南椰子鸡,Coconut chicken hotpot,128,15.8,5.6,3.6,260,份,250
+猪肚鸡（连汤吃肉）,胡椒猪肚鸡,Pork stomach and chicken soup,122,13.8,6.8,1.5,360,份,280
+烤鸡（山姆/超市整鸡）,烤整鸡|rotisserie chicken,Rotisserie chicken,212,24.2,12.4,0.8,460,份,150
+奥尔良烤鸡胸,新奥尔良鸡胸,Orleans spiced roasted chicken breast,156,27.5,3.6,3.2,480,块,150
+汉堡（麦当劳巨无霸风味）,牛肉汉堡|汉堡包|burger,Beef burger,256,12.8,12.2,23.8,520,个,215
+板烧鸡腿堡（无酱/常规）,麦当劳板烧鸡腿堡,Grilled chicken burger,214,13.2,8.2,21.8,480,个,200
+麦辣鸡腿堡（炸鸡堡）,香辣鸡腿堡,Crispy spicy chicken burger,268,12.4,13.6,24.2,560,个,210
+炸薯条（中份）,薯条|french fries,French fries,312,3.4,15,41.4,240,中份,115
+麦乐鸡（鸡块）,上校鸡块|chicken nuggets,Chicken nuggets,286,15.2,17.5,16.8,560,块,18
+披萨（意式培根/牛肉）,比萨|pizza,Meat pizza,266,11.4,10.2,32,560,片,110
+赛百味鸡胸肉全麦三明治（6寸）,潜艇堡|subway,6-inch grilled chicken sub,148,11.8,2.4,20,380,个,210
+鸡肉卷（老北京/墨西哥）,嫩牛五方|鸡肉卷,Chicken wrap,232,10.8,9.8,25.2,480,个,180
+热狗（面包配烤肠）,美式热狗|hot dog,Hot dog,278,10.6,15.8,23.2,680,个,120
+蛋堡（麦满分火腿蛋）,猪柳蛋麦满分,Egg and ham English muffin,218,11.8,9.2,22,540,个,140
+华夫饼,格子饼|waffle,Waffle,291,7.9,14.1,33,420,块,75
+松饼（美式煎饼）,pancake,Pancake,227,6.4,9.7,28.3,439,片,50
+肉松小贝,鲍师傅肉松小贝,Pork floss sponge cake,368,9.8,21.5,34,460,个,65
+碱水球（德式）,碱水结|pretzel,German pretzel bun,252,9.2,2.8,47.6,520,个,75
+司康（原味）,scone,Plain scone,358,7.2,14.6,49.5,380,个,70
+巴斯克芝士蛋糕,芝士蛋糕|cheesecake,Basque cheesecake,342,7.6,24.5,22.8,220,块,100
+甜甜圈（糖霜）,donut,Glazed donut,418,5.2,22,50,320,个,60
+蛋黄酥,中式糕点,Salted egg yolk pastry,412,7.2,21.8,46.8,240,个,55
+老婆饼,酥皮点心,Wife cake pastry,386,5.8,17.2,52,180,个,55
+桃酥,宫廷桃酥,Chinese walnut cookie,492,6.5,25.4,59.5,160,块,35
+曲奇饼干（黄油）,丹麦曲奇|butter cookies,Butter cookies,508,6.2,26.8,60.5,220,块,12
+威化饼干,巧克力威化|wafer,Chocolate wafer,522,6.8,28.4,59.8,140,块,15
+米饼（旺旺雪饼/仙贝）,雪饼|仙贝,Rice crackers,442,6.2,13.5,74,420,片,8
+话梅（甘草话梅）,九制话梅,Preserved plum,242,1.8,0.8,57,3800,颗,5
+山楂卷（果丹皮）,山楂片,Hawthorn fruit roll,326,0.8,0.4,80,18,卷,15
+冻干草莓脆,草莓干,Freeze-dried strawberry,342,5.8,1.2,78,10,包,20
+芒果干,菲律宾芒果干|dried mango,Dried mango,336,2.2,0.8,80.5,22,片,15
+香蕉片（冻干/低温脆片）,香蕉干,Banana chips,519,2.3,33.6,58.4,6,份,30
+红薯干（无糖倒蒸）,地瓜干,Steamed dried sweet potato,282,3.2,0.6,66,45,条,25
+每日坚果（混合坚果果干）,混合坚果,Mixed nuts and dried fruit,528,14.2,36.8,35.2,15,包,25
+原味脱脂酸奶杯（简爱/如实）,简爱0蔗糖酸奶|如实酸奶,No-added-sugar plain yogurt,72,3.8,3.5,6.2,48,杯,135
+豆本豆无糖豆奶,维他奶低糖|豆奶,Unsweetened soy milk drink,36,3.6,1.8,1.4,24,盒,250
+维他柠檬茶,冰红茶|康师傅冰红茶,Sweetened lemon iced tea,46,0,0,11.4,15,盒,250
+旺仔牛奶,甜牛奶,Sweetened milk drink,78,2.4,2.6,11.2,46,罐,245
+椰树牌椰汁,椰奶,Coconut milk drink,51,0.6,2.2,7.2,22,罐,245
+厚椰乳（菲诺）,生椰乳,Rich coconut milk,92,0.8,6.8,7,42,盒,200
+杏仁露（露露）,核桃露,Almond milk drink,48,0.8,1.8,7.2,28,罐,240
+燕麦奶（OATLY原味）,oat milk,Oat milk,46,1,1.5,6.7,42,杯,250
+红牛（维生素功能饮料）,东鹏特饮|魔爪含糖,Energy drink,46,0,0,11.2,36,罐,250
+无糖魔爪（白魔爪）,零糖能量饮料|monster ultra,Zero-sugar energy drink,2,0,0,0.5,74,罐,330
+清酒（日本清酒）,梅子酒,Japanese sake,105,0.4,0,4.9,2,杯,100
+威士忌（伏特加/金酒/朗姆）,洋酒|whiskey,Whiskey 40%,231,0,0,0,1,杯,45
+紫薯粥,红薯粥,Sweet potato porridge,56,1.1,0.2,12.4,5,碗,250
+绿豆汤（无糖）,绿豆粥,Unsweetened mung bean soup,34,2,0.1,6.3,2,碗,250
+绿豆汤（微甜）,冰镇绿豆汤,Sweetened mung bean soup,58,1.8,0.1,12.5,2,碗,250
+银耳莲子羹（微甜）,红枣银耳汤,Sweet snow fungus lotus seed soup,46,0.8,0.1,10.6,5,碗,250
+黑芝麻糊（冲泡后）,南方黑芝麻糊,Black sesame paste drink,92,2.2,3.2,13.8,18,碗,250
+藕粉（冲泡后）,桂花坚果藕粉,Lotus root starch paste,68,0.4,0.2,16.2,4,碗,250
+青团（豆沙）,艾草青团,Sweet red bean qingtuan,258,4.2,4.8,49.5,32,个,60
+青团（蛋黄肉松）,咸蛋黄青团,Salted yolk pork floss qingtuan,312,7.6,13.2,40.8,360,个,60
+麻团（芝麻球）,煎堆,Fried sesame ball,342,4.6,14.2,49,40,个,55
+春卷（炸）,三丝春卷|spring roll,Fried spring roll,268,5.8,13.5,31,380,个,45
+萝卜糕（煎）,广式萝卜糕,Pan-fried turnip cake,132,2.8,4.6,19.8,380,块,60
+芋头糕（煎）,广式芋头糕,Pan-fried taro cake,156,3.4,5.2,23.8,360,块,60
+马蹄糕（蒸/煎）,荸荠糕,Water chestnut cake,148,0.5,0.8,35,12,块,60
+凉面（麻酱/川味）,鸡丝凉面,Cold sesame noodles,184,6.2,6.8,24.6,480,份,280
+刀削面（煮熟）,山西刀削面,"Knife-cut noodles, cooked",122,4.4,0.6,24.8,110,碗,220
+油泼面（陕西）,biangbiang面,Shaanxi oil-splashed noodles,198,5.8,7.6,26.8,520,碗,300
+烩面（河南羊肉）,羊肉烩面,Henan lamb noodle soup,128,5.8,3.8,17.6,540,碗,420
+朝鲜冷面（含汤）,延吉冷面,Korean cold buckwheat noodles,96,3.2,1,18.6,480,碗,420
+意面（番茄肉酱）,肉酱意面|bolognese pasta,Spaghetti Bolognese,148,7.2,4.6,19.5,380,份,320
+意面（黑椒牛肉/鸡胸）,减脂意面,Chicken breast pasta,142,10.6,3.2,17.8,320,份,320
+法式吐司（西多士）,花生酱西多士|french toast,French toast,296,8.8,14.8,32,360,份,150
+菠萝包（港式）,菠萝油,Pineapple bun,358,7.6,13.8,51,280,个,90
+奶黄包,流沙包,Custard steamed bun,268,6.4,8.2,42,190,个,50
+叉烧酥,港式酥点,BBQ pork puff pastry,376,8.2,22.4,35.4,420,个,65
+锅盔（梅干菜/牛肉）,荆州锅盔,Crispy stuffed flatbread,318,9.2,8.6,51,480,张,140
+鸡蛋灌饼（加生菜）,灌饼,Egg-stuffed pancake,246,7.8,10.4,30.2,420,个,180
+杂粮煎饼（无薄脆加蛋）,减脂煎饼,Multigrain egg crepe (no crispy),192,8.2,5.2,28,360,个,180
+菜煎饼（山东）,山东煎饼,Shandong vegetable pancake,168,5.4,4.8,25.8,340,个,220
+烤冷面（纯面皮加蛋）,无肠烤冷面,Grilled cold noodles with egg only,206,6.8,7.4,28,460,份,210
+糯米鸡（荷叶）,荷叶糯米鸡,Lotus leaf sticky rice chicken,196,7.2,5.8,28.8,420,个,180
+白斩鸭,盐水鸭腿,Poached duck,218,19.6,15.2,0.5,380,份,150
+烧鹅（广式）,深井烧鹅,Cantonese roast goose,286,20.4,22,1.6,460,份,150
+叉烧肉（广式蜜汁）,蜜汁叉烧,Cantonese BBQ pork (Char Siu),272,21.8,16.5,9.2,620,份,120
+脆皮烧肉（广式）,烧腩仔,Cantonese crispy roast pork belly,368,18.2,32.5,0.8,680,份,120
+酱排骨（东北）,酱大骨,Northeast soy-braised pork ribs,268,20.8,19.8,1.8,580,块,100
+锅包肉（东北）,老式锅包肉,Guobaorou crispy sweet-sour pork,286,12.2,16.2,22.8,420,份,200
+溜肉段,焦溜肉段,Fried pork nuggets in gravy,274,13.5,16.8,17.2,480,份,200
+小鸡炖蘑菇,榛蘑炖鸡,Stewed chicken with wild mushrooms,148,15.2,8.2,3.4,440,份,250
+猪肉炖粉条,白菜炖粉条,Stewed pork with glass noodles,156,7.6,9.2,10.6,460,份,260
+酸菜白肉（东北）,酸菜炖五花肉,Stewed pork belly with pickled cabbage,142,6.8,11.4,3.2,540,份,260
+杀猪菜（平均）,血肠酸菜,Northeast stewed pork and blood sausage,136,8.6,9.8,3.4,560,份,260
+白灼虾（带壳折算肉）,盐水虾,Poached prawns,99,20.9,1.1,0.8,240,份,150
+蒜蓉粉丝蒸扇贝,蒜蓉扇贝,Steamed scallops with garlic vermicelli,118,10.8,4.6,8.4,420,个,50
+葱姜炒花蛤,辣炒蛤蜊,Stir-fried clams with ginger scallion,92,12.2,3.2,3.6,480,份,180
+剁椒鱼头（鱼肉为主）,湘味剁椒鱼头,Steamed fish head with chopped chili,128,17.6,5.8,1.6,620,份,220
+糖醋鲤鱼,松鼠鳜鱼,Sweet and sour crispy fish,224,14.5,11.8,15.2,420,份,200
+红烧带鱼,干煎带鱼,Braised hairtail fish,196,18.8,12.6,2,440,份,150
+雪菜黄鱼,红烧小黄鱼,Yellow croaker with pickled greens,126,18.5,4.8,2.2,460,份,180
+盐酥鸡（台式）,鸡米花,Taiwanese popcorn chicken,298,17.5,18.5,15.2,620,份,120
+大鸡排（炸）,正新鸡排,Deep-fried chicken cutlet,292,18.2,16.8,17,640,块,160
+臭豆腐（炸长沙）,黑色臭豆腐,Fried stinky tofu,242,14.5,16.8,8.2,680,份,150
+狼牙土豆（炸拌）,锅巴土豆,Fried crinkle-cut spicy potato,198,2.4,11.2,22,520,份,180
+钵钵鸡（冷锅串串平均）,乐山钵钵鸡,Sichuan cold skewers in chili oil,136,9.8,8.6,5,640,份,250
+卤蛋（鹌鹑蛋）,五香鹌鹑蛋,Braised quail eggs,164,13.2,11.4,1.8,480,份,50
+溏心蛋（日式温泉蛋）,温泉蛋|soft boiled egg,Soft-boiled egg,143,12.8,9.5,1.1,140,个,50
+炒蛋（纯滑蛋）,黄油炒蛋|scrambled eggs,Scrambled eggs,166,10.8,12.6,2.2,280,份,120
+水波蛋（荷包水煮）,poached egg,Poached egg,143,12.6,9.5,0.7,140,个,50
+青椒酿肉,虎皮青椒,Stuffed green peppers with pork,142,9.2,9,6.2,440,份,180
+苦瓜炒蛋,凉瓜炒鸡蛋,Stir-fried bitter melon and eggs,98,6.4,6.8,3.2,320,份,180
+丝瓜炒蛋,丝瓜蛋汤菜,Stir-fried loofah and eggs,84,5.2,5.6,3.4,280,份,200
+黄瓜炒鸡蛋,木耳黄瓜炒蛋,Stir-fried cucumber and eggs,88,5.4,6.2,2.8,290,份,200
+胡萝卜炒肉,胡萝卜炒鸡蛋,Stir-fried carrot with pork,126,8.8,7.6,5.8,380,份,200
+西葫芦炒蛋,清炒西葫芦,Stir-fried zucchini and eggs,86,5.2,5.8,3.4,280,份,200
+芹菜炒香干,西芹炒豆干,Stir-fried celery with dried tofu,104,8.6,5.8,4.6,420,份,180
+芹菜炒牛肉,野山椒牛肉,Stir-fried beef with celery,134,14.2,7.2,3.2,460,份,200
+芦笋炒虾仁,清炒芦笋虾仁,Stir-fried asparagus and shrimp,86,11.8,3.2,2.8,290,份,180
+西蓝花炒虾仁,西兰花虾仁,Stir-fried broccoli and shrimp,88,12.2,3,3.6,280,份,200
+西蓝花炒鸡胸,西兰花鸡胸肉,Stir-fried broccoli and chicken breast,104,15.8,2.8,4,290,份,220
+青豆炒虾仁,玉米虾仁,Stir-fried green peas and shrimp,106,13.2,2.8,7.2,310,份,180
+蒜蓉烤口蘑,黑椒煎口蘑,Pan-seared button mushrooms,58,2.8,3.8,3.8,240,份,150
+黑椒杏鲍菇,手撕杏鲍菇,Black pepper king oyster mushroom,82,2.4,4.8,7.6,360,份,160
+炒合菜（粉丝豆芽鸡蛋）,京味炒合菜,"Stir-fried bean sprouts, vermicelli and egg",108,4.6,5.4,10.6,360,份,200
+油焖春笋,油焖笋,Braised bamboo shoots,94,2.4,6.2,7.4,440,份,160
+腌笃鲜（汤肉笋）,春笋咸肉汤,Shanghai bamboo shoot pork soup,96,7.8,6.4,2.2,520,碗,300
+罗宋汤（海派）,红菜汤,Shanghai borscht soup,58,2.6,2.4,6.6,340,碗,300
+玉米排骨汤（连肉带汤）,山药排骨汤,Corn and pork rib soup,68,4.8,3.6,4.4,260,碗,300
+菌菇鸡汤,香菇炖鸡汤,Mushroom chicken soup,52,5.2,2.8,1.8,260,碗,300
+酸辣汤,胡辣酸辣汤,Hot and sour soup,46,2.8,1.8,4.6,440,碗,280
+味噌汤（日式）,味增汤|miso soup,Miso soup,24,1.8,0.7,2.6,420,碗,220
+海带豆腐汤,裙带菜豆腐汤,Kelp and tofu soup,32,2.6,1.2,2.6,280,碗,260
+鲫鱼豆腐汤,奶白鱼汤,Crucian carp tofu soup,64,7.4,3,1.8,260,碗,300
+莲藕排骨汤（湖北）,藕汤,Lotus root pork rib soup,72,4.8,3.6,5.2,280,碗,320
+猪脚姜,广东猪脚姜,Braised pork trotter in sweet vinegar,248,16.2,16.5,9.2,360,碗,220
+卤味拼盘（豆干海带藕片）,素卤味,Braised vegetarian platter,102,7.2,4.4,8.8,620,份,150
+夫妻肺片,川味红油牛杂,Sliced beef and offal in chili oil,198,16.8,13.8,2,740,份,150
+凉拌鸡丝,椒麻鸡,Cold shredded chicken salad,158,20.5,7.4,2.4,480,份,180
+凉拌皮蛋,擂椒皮蛋,Cold century egg with roasted chili,142,10.6,9.2,4.2,520,份,150
+凉拌腐竹,黄瓜拌腐竹,Cold yuba salad,152,12.8,8.2,6.8,420,份,160
+老醋花生,陈醋花生米,Peanuts in aged vinegar,412,17.5,32.5,14.5,420,份,100
+泡椒凤爪（袋装）,有友泡椒凤爪,Pickled chili chicken feet,198,20.8,12.6,0.8,1150,包,80
+手撕素肉（豆干零食）,劲仔小鱼干|豆干小包装,Spiced tofu jerky snack,232,19.8,12.6,10.2,1180,小包,20
+猪肉脯（蜜汁）,靖江猪肉脯,Sweet dried pork jerky,348,33.5,7.8,36.2,1280,片,20
+烤鱿鱼丝,手撕鱿鱼丝,Shredded dried squid,312,54,2.2,18.5,1420,份,30
+即食鳕鱼肠,儿童鱼肠,Ready-to-eat cod sausage,136,11.2,4.8,12.2,540,根,15
+即食甜玉米粒（罐头/真空）,水果玉米粒,Ready-to-eat sweet corn kernels,92,3,1.1,19.6,120,袋,100
+即食红腰豆/鹰嘴豆（罐头沥干）,沙拉豆,"Canned chickpeas/kidney beans, drained",128,7.8,1.6,21.5,220,份,100
+酸奶碗（希腊酸奶+燕麦水果）,酸奶水果碗,Greek yogurt granola berry bowl,122,6.8,2.8,17.6,42,碗,250
+隔夜燕麦杯（牛奶+燕麦+奇亚籽）,隔夜燕麦|overnight oats,Overnight oats cup,128,5.4,3.2,19.6,45,杯,260
+香蕉牛奶昔（自制无糖）,香蕉奶昔,Banana milk smoothie,74,2.4,2,11.8,26,杯,300
+蛋白粉奶昔（1勺+水）,摇摇杯蛋白粉,Whey protein shake with water,36,7.2,0.5,0.6,22,杯,330
+蛋白粉奶昔（1勺+250ml脱脂奶）,牛奶蛋白粉,Whey protein shake with skim milk,72,11.4,0.7,5.2,62,杯,280
+电解质粉/补剂泡腾片（无糖）,电解质冲剂,Zero-sugar electrolyte drink,4,0,0,1,95,杯,500
+肌酸（一水肌酸）,creatine,Creatine monohydrate,0,0,0,0,0,勺,5
+鱼油胶囊,omega-3,Fish oil softgel,900,0,100,0,0,粒,1
+MCT油,中链甘油三酯,MCT oil,830,0,93,0,0,勺,10
+奇亚籽布丁（无糖奶）,chia pudding,Chia seed pudding,118,4.8,6.2,11.2,38,杯,180
+低糖麦片（烘焙燕麦脆）,卡乐比麦片|granola,Baked granola,436,9.2,14.8,66.5,180,份,40
+玉米片（无糖谷物脆）,家乐氏玉米片|corn flakes,Corn flakes,368,7.5,0.9,83.2,620,份,35
+全麦饼干（消化饼）,麦维他消化饼|digestive biscuit,Wholemeal digestive biscuit,472,7.2,20.4,64.8,480,片,15
+无糖黑麦脆片（Wasa）,黑麦薄脆|crispbread,Rye crispbread,346,10,1.8,72,380,片,12
+米饼（原味糙米饼干）,膨化糙米饼|rice cake,Puffed brown rice cake,387,8.2,2.8,81.5,120,片,9
+即食鸡肉丸（低脂）,低脂鸡胸肉丸,Low-fat chicken breast meatballs,128,19.2,2.6,7,520,颗,18
+即食牛肉丸（低脂）,低脂牛肉丸,Low-fat beef meatballs,148,20.5,4.6,6.2,540,颗,18
+即食虾滑（95%纯虾肉）,手打虾滑,Shrimp paste,98,17.8,1.2,4,420,份,100
+即食鱼滑（龙利鱼滑）,鱼丸滑,Fish paste,92,16.5,1.4,3.6,390,份,100
+卤牛肚（即食）,麻辣牛肚,Ready-to-eat braised beef tripe,136,19.2,5.4,2.6,680,包,80
+香煎鸡排（无裹粉去皮）,黑椒煎鸡腿排,Skinless pan-seared chicken thigh steak,174,24.5,7.8,1.4,340,块,130
+空气炸锅薯角（少油）,烤土豆块,Air-fried potato wedges,124,2.4,3.6,20.6,220,份,150
+空气炸锅鸡米花（少油）,烤鸡米花,Air-fried popcorn chicken,218,19.5,9.2,14.5,520,份,100
+空气炸锅豆腐（脆皮）,烤豆腐,Air-fried crispy tofu,146,13.8,7.6,5.2,260,份,150
+蒸蛋羹（牛奶无糖）,牛奶炖蛋,Steamed milk egg custard,82,5.8,4.4,4.8,72,碗,150
+清蒸南瓜贝贝,烤贝贝南瓜,Roasted kabocha pumpkin,86,2.1,0.4,19.2,4,个,220
+凉拌鸡胸肉丝,手撕鸡胸,Cold shredded chicken breast,146,26.8,3.6,1.8,380,份,150
+凉拌秋葵,白灼秋葵,Blanched okra with soy sauce,44,2.1,1.2,6.8,280,份,120
+凉拌菠菜（果仁菠菜）,花生拌菠菜,Cold spinach with peanuts,84,4.2,5.2,5.4,320,份,160
+凉拌金针菇,蒜蓉金针菇,Cold enoki mushroom salad,54,2.4,2.6,5.8,360,份,150
+凉拌藕片,酸辣藕片,Cold spiced lotus root slices,76,1.6,2.4,12.6,360,份,150
+凉拌土豆片,麻辣土豆片,Cold spiced potato slices,94,1.8,3.4,14.6,420,份,150
+凉拌莴笋丝,爽口莴笋,Cold shredded celtuce,42,1,2.6,3.8,320,份,150
+白灼芥兰,蚝油芥兰,Blanched Chinese broccoli,42,2.4,1.6,4.6,320,份,180
+蒜蓉粉丝娃娃菜,蒸娃娃菜,Steamed baby cabbage with garlic vermicelli,68,1.6,2.8,9.2,340,份,220
+酱爆茄子,豆瓣酱茄子,Eggplant in bean paste,118,1.8,8.2,9.2,480,份,200
+尖椒土豆片,青椒土豆片,Stir-fried sliced potato with pepper,108,1.8,4.4,15.6,360,份,200
+豆角焖面,扁豆焖面,Braised noodles with green beans and pork,176,6.6,6.2,23.8,460,碗,320
+番茄肉酱盖饭,茄汁肉末饭,Tomato minced pork rice bowl,152,6.4,4.4,21.8,420,碗,360
+滑蛋牛肉饭,港式滑蛋牛河饭,Scrambled egg beef rice bowl,158,8.8,5.2,19.2,410,碗,360
+木桶饭（小炒肉盖饭）,农家小炒肉饭,Hunan stir-fried pork rice bowl,168,7.6,6.8,19.4,480,碗,380
+黄焖鸡米饭（连饭带菜）,黄焖鸡套餐,Braised chicken with rice,136,7.8,4.2,16.8,380,份,480
+沙县拌面,花生酱拌面,Shaxian peanut butter noodles,208,6.6,7.8,28.2,480,份,240
+沙县蒸饺,柳叶蒸饺,Shaxian steamed dumplings,202,7.8,7.4,26.2,380,笼,160
+沙县鸡腿饭（去皮）,卤鸡腿盖饭,Braised chicken leg rice bowl,148,9.6,3.8,19.2,380,份,420
+猪脚饭（隆江猪脚饭）,隆江猪脚饭,Longjiang braised pork trotter rice,198,9.8,9.2,19.2,480,份,420
+鸭腿饭（卤鸭腿饭）,烧鸭腿饭,Braised duck leg rice bowl,174,9.2,6.8,19.2,440,份,420
+酸汤肥牛（连肉吃菜）,金汤肥牛,Sour spicy sliced beef soup,146,10.6,9.8,3.8,640,份,280
+毛血旺（平均）,川味毛血旺,Sichuan spicy blood curd stew,142,10.4,9.8,2.8,780,份,300
+辣炒花甲粉,锡纸花甲粉,Foil-baked clam rice noodles,122,6.2,3.8,15.8,580,份,360
+生滚鱼片粥,鱼片粥,Sliced fish congee,62,4.6,1,8.8,320,碗,300
+状元及第粥,猪杂粥,Pork offal congee,74,5.2,1.8,9.2,360,碗,300
+肉松鸡蛋吐司,三明治早餐,Egg and pork floss toast,262,11.4,9.6,32.4,460,个,140
+牛油果鸡蛋吐司,健身早餐吐司|avocado toast,Avocado egg whole wheat toast,198,8.4,9.6,19.8,260,份,160
+花生酱香蕉吐司,练前碳水吐司,Peanut butter banana toast,242,7.6,8.8,33.6,220,份,150
+全麦卷饼（鸡胸蔬菜）,墨西哥鸡肉卷饼|chicken burrito,Whole wheat chicken wrap,168,13.8,4.4,18.4,340,个,220
+荞麦面凉拌鸡胸,减脂荞麦拌面,Cold buckwheat noodles with chicken,124,10.8,2.4,14.8,340,碗,320
+水煮虾仁西兰花糙米碗,健身备餐碗,Shrimp broccoli brown rice bowl,104,9.2,1.4,13.8,210,碗,350
+香煎三文鱼糙米碗,三文鱼减脂餐,Pan-seared salmon brown rice bowl,146,9.6,5.8,13.8,240,碗,350
+低脂金枪鱼玉米沙拉,吞拿鱼沙拉,Tuna sweet corn salad,94,11.6,2.2,6.8,290,碗,260
+凯撒鸡肉沙拉（含酱）,凯撒沙拉|caesar salad,Chicken Caesar salad,136,9.8,8.6,4.8,380,碗,280
+考伯沙拉（鸡蛋培根牛油果鸡胸）,cobb salad,Cobb salad,138,10.6,8.8,4.2,360,碗,300
+烤鸡胸肉意面沙拉,鸡胸意面沙拉,Grilled chicken pasta salad,132,10.8,3.2,14.8,290,碗,300
+白灼生菜,清烫生菜,Blanched lettuce,24,1.3,0.8,2.8,180,份,150
+白灼西兰花,水煮西兰花,Boiled broccoli,34,2.8,0.4,6.6,33,份,150
+水煮油麦菜,白灼油麦菜,Boiled Chinese romaine,18,1.4,0.3,2.6,35,份,150
+水煮菠菜,焯水菠菜,Blanched spinach,23,2.5,0.3,4.2,68,份,150
+清蒸鳕鱼配芦笋,减脂鳕鱼餐,Steamed cod with asparagus,72,14.2,0.8,2,140,份,220
+白灼鱿鱼圈,水煮鱿鱼,Blanched squid rings,92,18,1.4,1.8,150,份,120
+盐水鹅,老鹅,Salted boiled goose,248,21.2,17.8,0.6,820,份,120
+糟溜鱼片,酒糟鱼片,Sauteed fish slices in rice wine sauce,138,16.5,5.6,5.4,380,份,200
+东坡肉,杭州东坡肉,Dongpo braised pork belly,368,11.4,32.5,7.6,520,块,100
+叫花鸡,富贵鸡,Beggar's chicken,204,22,12.2,1.6,460,份,180
+西湖醋鱼,草鱼醋鱼,West Lake vinegar fish,138,16.8,4.2,8.2,420,份,200
+油爆虾（本帮）,上海油爆虾,Shanghai crispy sweet-soy shrimp,186,17.2,9.8,7.2,480,份,150
+响油鳝糊,炒鳝丝,Sizzling eel in soy garlic oil,164,15.8,9.8,3.2,460,份,180
+红烧大排,葱烤大排,Shanghai braised pork chop,242,19.6,15.4,6.2,540,块,130
+咸肉菜饭（上海）,青菜咸肉饭,Shanghai salted pork vegetable rice,152,5.2,4.8,22,440,碗,280
+鲜肉月饼（苏式）,酥皮肉月饼,Suzhou flaky pork mooncake,336,9.4,21.2,27,440,个,60
+蟹粉小笼,蟹黄汤包,Crab roe soup dumplings,242,9.4,10.2,28,440,个,30
+排骨年糕（上海）,炸猪排年糕,Pork chop with rice cake,232,10.2,10.6,24,460,份,240
+牛肉粉丝汤,牛杂粉丝汤,Beef vermicelli soup,84,5.4,2.4,10.2,480,碗,380
+大馄饨（荠菜鲜肉）,菜肉大馄饨,Shepherd's purse pork wontons,184,8,6.8,22.8,420,碗,220
+小馄饨（鲜肉）,泡泡小馄饨,Mini pork wonton soup,78,3.8,2.6,9.8,380,碗,300
+豆腐花（咸鲜紫菜虾皮）,咸豆腐脑,Savory tofu pudding with dried shrimp,38,3.2,1.4,3.2,260,碗,250
+糍粑（红糖糍粑）,炸糍粑,Fried glutinous rice cake with brown sugar,272,3.2,9.6,43.2,20,块,40
+蛋烘糕（成都）,奶油肉松蛋烘糕,Chengdu mini stuffed pancake,268,7.2,9.8,37.6,240,个,50
+甜水面（成都）,甜辣宽面,Chengdu sweet spicy thick noodles,218,5.8,7.2,32.5,480,碗,240
+钟水饺（红油）,红油水饺,Zhong dumplings in sweet chili oil,226,7.6,10.2,26,480,份,220
+担担面,成都担担面,Sichuan Dandan noodles,212,6.8,9.4,25,560,碗,260
+抄手（红油抄手）,四川红油抄手,Wontons in chili oil,208,8.2,9.8,21.8,580,碗,240
+钵仔糕（广式）,红豆钵仔糕,Cantonese put chai ko pudding,148,1.2,0.4,35,12,个,50
+猪肠粉（混酱）,斋肠粉,Plain steamed rice rolls with sauce,156,3.2,4.4,26,380,份,200
+牛腩河粉,港式牛腩面,Beef brisket rice noodle soup,124,6.8,4.2,14.8,520,碗,400
+云吞面（竹升面鲜虾云吞）,港式鲜虾云吞面,Cantonese shrimp wonton noodles,118,6.2,2.8,17,540,碗,380
+干炒牛河（少油）,牛肉炒河粉,Stir-fried beef hor fun,174,6.8,6.2,22.8,480,份,320
+滑蛋叉烧饭,港式滑蛋饭,Scrambled egg char siu rice,172,8.6,6.4,20.2,440,碗,360
+椒盐玉米,咸蛋黄焗玉米,Salt and pepper fried corn,178,3.6,8.8,21.4,340,份,160
+咸蛋黄焗南瓜,蛋黄南瓜,Salted egg yolk pumpkin,162,3.4,9.2,16.4,380,份,160
+蒜蓉粉丝蒸虾,开背蒜蓉虾,Steamed shrimp with garlic vermicelli,124,13.8,3.6,9.2,360,份,200
+避风塘炒蟹（蟹肉）,避风塘炒虾,Typhoon shelter fried crab/shrimp,184,16.5,10.6,5.6,520,份,150
+水煮鱼（去红油）,水煮黑鱼片,Poached fish slices (drained oil),128,16.5,6,1.8,580,份,250
+蒜泥白肉,川味蒜泥白肉,Sliced pork belly with garlic chili sauce,276,12.6,24,2.6,540,份,160
+鱼香茄子煲,砂锅茄子,Yu-Xiang eggplant casserole,126,2.4,8.8,9.4,480,份,220
+咸鱼鸡粒茄子煲,茄子煲,Eggplant chicken casserole,136,5.8,8.6,8.8,520,份,240
+啫啫鸡煲,广式啫啫鸡,Cantonese sizzling chicken pot,198,19.2,12.4,2.4,520,份,220
+啫啫生菜煲,虾酱生菜煲,Sizzling lettuce claypot,62,2,4.4,3.6,420,份,200
+蒜蓉粉丝蒸娃娃菜,金银蒜娃娃菜,Steamed baby cabbage with garlic,66,1.6,2.6,9,320,份,220
+香煎巴沙鱼（黑椒）,煎龙利鱼,Pan-seared black pepper basa,118,16.8,5,1.2,320,块,150
+番茄巴沙鱼,茄汁龙利鱼,Tomato braised basa fillet,88,11.4,2.8,4.4,320,份,240
+酸汤巴沙鱼,金汤龙利鱼,Sour spicy basa fish soup,84,11.8,2.6,3.4,460,份,260
+清炒西兰花胡萝卜,双色西兰花,Stir-fried broccoli and carrot,56,2.2,2.6,6.2,240,份,180
+蒜蓉炒菠菜,清炒菠菜,Garlic stir-fried spinach,52,2.6,3.2,4.2,270,份,180
+蒜蓉油菜,蒜蓉小青菜,Garlic stir-fried bok choy,46,1.5,3.2,2.8,260,份,180
+蚝油杏鲍菇,炒杏鲍菇,Oyster sauce king oyster mushroom,74,2.4,3.8,7.6,360,份,160
+孜然烤土豆,椒盐小土豆,Roasted cumin baby potatoes,118,2.2,3.8,18.8,320,份,160
+蒜香烤西兰花,烤西兰花,Roasted garlic broccoli,64,3,3.2,6.6,210,份,150
+洋葱炒牛肉,黑椒洋葱牛肉,Stir-fried beef with onion,142,15.2,7.4,3.8,420,份,200
+彩椒炒鸡丁,三色椒鸡胸,Stir-fried chicken breast with bell peppers,112,16.8,3.2,4.2,320,份,220
+口蘑炒鸡胸肉,黑椒口蘑鸡胸,Stir-fried chicken breast with mushrooms,116,17.8,3.4,3.2,340,份,220
+西红柿炒牛肉,番茄滑牛肉,Stir-fried beef with tomato,122,13.6,5.6,4.4,380,份,220
+豆芽炒肉丝,绿豆芽炒肉,Stir-fried bean sprouts with pork,98,7.6,5.8,4.2,360,份,200
+洋葱炒肉丝,葱头炒肉,Stir-fried onion with pork,124,8.6,7.2,6.2,380,份,200
+包菜炒粉丝,圆白菜炒粉丝,Stir-fried cabbage with vermicelli,102,2,4.2,14.2,380,份,200
+鸡蛋炒西红柿盖饭,番茄鸡蛋盖饭,Tomato egg rice bowl,128,4.2,3.6,19.6,290,碗,360
+青椒肉丝盖饭,青椒炒肉盖饭,Pepper pork rice bowl,146,6.4,4.6,19.6,360,碗,380
+鱼香肉丝盖饭,鱼香肉丝饭,Yu-Xiang pork rice bowl,154,6,5.2,20.6,390,碗,380
+宫保鸡丁盖饭,宫保鸡丁饭,Kung Pao chicken rice bowl,158,7.8,4.8,20.8,390,碗,380
+麻婆豆腐盖饭,麻婆豆腐饭,Mapo tofu rice bowl,138,5.2,4.8,18.6,410,碗,380
+卤肉饭（台式）,台湾卤肉饭,Taiwanese braised pork rice,196,7.2,8.8,21.8,460,碗,340
+海南鸡饭（去皮白切鸡）,新加坡鸡饭,Hainanese chicken rice,162,10.6,4.8,19.2,380,份,380
+石锅拌饭（韩式牛肉）,韩式拌饭|bibimbap,Korean beef bibimbap,136,6.6,3.8,18.8,420,碗,420
+部队火锅（平均）,韩式部队锅,Korean army stew,148,7.6,7.4,12.8,680,份,400
+寿喜烧（肥牛蔬菜平均）,日式寿喜锅,Japanese sukiyaki,142,11.4,7.8,6.4,520,份,350
+亲子丼（滑蛋鸡肉饭）,日式鸡肉鸡蛋饭|oyakodon,Japanese oyakodon,144,8.8,3.8,18.6,380,碗,380
+猪排饭（日式炸猪排盖饭）,滑蛋猪排饭|katsudon,Japanese katsudon,184,9.2,7.6,19.6,440,碗,380
+鳗鱼饭（日式蒲烧）,蒲烧鳗鱼饭|unadon,Japanese grilled eel rice bowl,182,8.8,6.8,21.4,380,碗,340
+豚骨拉面（日式含叉烧蛋）,日式拉面|tonkotsu ramen,Tonkotsu ramen,142,6.4,5.6,16.4,680,碗,450
+乌冬面（牛肉/肥牛）,牛肉乌冬面,Beef udon noodle soup,114,5.4,3.2,15.8,520,碗,420
+冬阴功汤（海鲜）,泰式冬阴功,Thai Tom Yum seafood soup,56,5.2,2.2,4,560,碗,300
+菠萝炒饭（泰式）,泰式菠萝饭,Thai pineapple fried rice,164,4.8,5.4,24,380,份,320
+青木瓜沙拉（泰式）,木瓜丝沙拉,Thai green papaya salad,54,1.8,1.2,9.6,460,份,180
+打抛猪肉饭（泰式罗勒）,泰式打抛饭,Thai basil pork rice bowl,172,8.4,6.6,19.6,460,份,360
+越南河粉（火车头牛肉粉）,越南牛肉粉|pho,Vietnamese beef pho,96,5.6,1.8,14.2,540,碗,450
+越南春卷（米纸鲜虾生春卷）,鲜虾米纸卷,Vietnamese fresh shrimp spring roll,114,6.8,1.4,18.6,260,个,65
+墨西哥牛肉卷（Burrito）,鸡肉塔可|burrito,Beef burrito,206,10.6,7.8,23.4,480,个,260
+墨西哥塔可（牛肉软壳）,taco,Soft beef taco,216,11.4,9.6,20.8,460,个,100
+牛油果酱（墨西哥）,鳄梨酱|guacamole,Guacamole,152,2,13.8,8.2,280,份,50
+鹰嘴豆泥（中东）,hummus,Hummus,229,7.4,17.1,14.9,380,份,50
+法拉费（炸鹰嘴豆丸）,falafel,Falafel,333,13.3,17.8,31.8,480,颗,30
+希腊沙拉（费塔奶酪橄榄）,greek salad,Greek salad,94,3.6,7.2,4.6,360,碗,240
+意式布拉塔奶酪番茄沙拉,卡普雷塞沙拉,Caprese burrata salad,142,7.4,10.8,4.2,220,份,200
+奶油蘑菇汤（西式）,法式蘑菇浓汤,Cream of mushroom soup,78,2.2,5.2,5.8,380,碗,240
+南瓜浓汤（西式）,奶油南瓜汤,Creamy pumpkin soup,68,1.6,3.2,8.4,280,碗,240
+番茄罗勒浓汤,意式番茄汤,Creamy tomato basil soup,54,1.4,2,7.6,320,碗,240
+班尼迪克蛋（含荷兰酱麦芬）,水波蛋吐司|eggs benedict,Eggs Benedict,228,10.8,14.2,14.2,460,份,220
+美式炒蛋培根早午餐盘,早午餐盘,American breakfast plate,218,11.6,14.8,9.8,480,份,280
+香煎鹅胸（去皮）,烤火鸡胸|turkey breast,Roasted turkey breast,147,30.1,2.1,0,88,份,120
+烟熏三文鱼（即食）,冷熏三文鱼|smoked salmon,Smoked salmon,158,22.8,7.2,0,780,份,60
+金枪鱼刺身（赤身瘦）,蓝鳍金枪鱼赤身,Lean tuna sashimi,109,24.4,0.5,0,45,份,100
+北极贝刺身,北极贝,Surf clam sashimi,74,14.8,0.6,2.4,240,份,80
+甜虾刺身,北极甜虾,Sweet shrimp sashimi,85,19.2,0.6,0.5,160,份,80
+海胆（鲜）,马粪海胆,Fresh sea urchin,120,16,4.8,3.3,240,份,50
+明太子（鳕鱼籽）,蟹籽|鱼籽,Pollock roe (Mentaiko),126,21,3.3,3,1800,份,30
+海带芽（干）,干裙带菜,Dried wakame,168,18,2.2,32,5200,克,10
+枸杞（干）,宁夏枸杞|goji berry,Dried goji berries,312,13.9,1.5,64.1,298,把,15
+桂圆干（龙眼肉干）,干桂圆,Dried longan,286,5,0.5,69,15,颗,5
+无花果干,dried figs,Dried figs,249,3.3,0.9,63.9,10,颗,15
+椰枣（中东蜜枣）,阿联酋椰枣|dates,Medjool dates,277,1.8,0.2,75,1,颗,20
+杏干（新疆）,dried apricots,Dried apricots,241,3.4,0.5,62.6,10,颗,10
+苹果干（无糖）,脆苹果片,Unsweetened dried apple,243,0.9,0.3,65.9,87,份,25
+红豆沙馅（市售）,豆沙,Sweet red bean paste,268,6.2,3.8,52.5,45,勺,20
+黑芝麻馅,麻蓉馅,Sweet black sesame paste,458,9.2,26.8,46,30,勺,20
+炼乳（甜）,雀巢炼乳|condensed milk,Sweetened condensed milk,321,7.9,8.7,54.4,127,勺,15
+淡奶油（动物鲜奶油）,稀奶油|heavy cream,Heavy whipping cream,340,2.1,36.1,2.8,27,勺,15
+奶油奶酪（马斯卡彭/菲力）,奶油芝士|cream cheese,Cream cheese,342,6.2,34.4,4.1,314,份,25
+帕玛森干酪（粉）,帕玛森芝士|parmesan,Grated Parmesan cheese,420,35.8,27.8,4.1,1529,勺,10
+蓝纹奶酪,blue cheese,Blue cheese,353,21.4,28.7,2.3,1146,份,25
+布里奶酪（卡门贝尔）,brie cheese,Brie cheese,334,20.8,27.7,0.5,629,份,25
+山羊奶酪（菲达）,feta cheese,Feta cheese,264,14.2,21.3,4.1,1116,份,30
+牛油果油,avocado oil,Avocado oil,884,0,100,0,0,勺,10
+椰子油,初榨椰子油|coconut oil,Coconut oil,862,0,99.1,0,0,勺,10
+香油（芝麻油）,小磨香油|sesame oil,Sesame oil,884,0,100,0,0,勺,5
+亚麻籽油,flaxseed oil,Flaxseed oil,884,0,100,0,0,勺,10
+核桃油,walnut oil,Walnut oil,884,0,100,0,0,勺,10
+豆瓣酱（郫县）,红油豆瓣,Pixian doubanjiang,128,7.6,5.4,12.2,4800,勺,15
+甜面酱,京酱,Sweet flour paste,168,6.2,1.8,32,2900,勺,15
+沙茶酱,潮汕沙茶酱,Shacha sauce,542,8.8,46.2,23,1650,勺,15
+照烧酱,日式照烧汁|teriyaki sauce,Teriyaki sauce,132,3.6,0.2,29,2400,勺,15
+黑胡椒酱,黑椒汁,Black pepper sauce,96,2.2,2.4,16.5,1680,勺,15
+千岛酱,沙拉千岛酱,Thousand Island dressing,370,1.1,35.2,14.8,860,勺,15
+凯撒沙拉酱,caesar dressing,Caesar salad dressing,442,2.4,45.6,4.6,980,勺,15
+焙煎芝麻酱（丘比）,丘比芝麻沙拉汁,Roasted sesame dressing,392,3.2,36.4,12.8,1240,勺,15
+芥末酱（青芥辣/黄芥末）,黄芥末酱|mustard,Yellow mustard,66,4.4,3.3,5.8,1135,勺,10
+是拉差辣椒酱,sriracha,Sriracha hot sauce,93,2,0.9,19.2,1600,勺,10
+糖浆（枫糖浆）,枫糖|maple syrup,Maple syrup,260,0,0.1,67,12,勺,15
+零卡糖（赤藓糖醇/罗汉果糖）,代糖|erythritol,Zero-calorie sweetener,0,0,0,0,0,勺,5
+可可粉（纯无糖）,生可可粉|cocoa powder,Unsweetened cocoa powder,228,19.6,13.7,57.9,21,勺,10
+抹茶粉（纯无糖）,宇治抹茶粉|matcha powder,Unsweetened matcha powder,324,29.6,5.3,39.1,10,勺,5
+纯藕粉（干粉）,无糖藕粉,Pure lotus root starch,372,0.2,0.1,92.6,12,勺,20
+玉米淀粉（生粉）,土豆淀粉|cornstarch,Cornstarch,381,0.3,0.1,91.3,9,勺,10
+面包糠,裹炸面包糠|breadcrumbs,Breadcrumbs,395,13.4,5.3,72,732,份,20
+紫薯粉（干）,代餐紫薯粉,Purple sweet potato powder,352,4.8,0.8,81.5,42,勺,20
+魔芋粉（干）,魔芋精粉,Konjac flour,186,1.5,0.2,78,15,勺,10
+车前子壳粉（洋车前子）,膳食纤维粉|psyllium husk,Psyllium husk powder,180,1.5,0.5,85,10,勺,5
+椰蓉（无糖干）,椰丝,Unsweetened shredded coconut,660,6.9,64.5,23.7,37,勺,10
+杏仁粉（低脂脱脂/全脂）,巴旦木粉|almond flour,Almond flour,590,21.4,52.5,20,5,份,30
+全麦面粉（黑全麦）,全麦粉|whole wheat flour,Whole wheat flour,340,13.2,2.5,72,2,,
+荞麦面粉（生）,苦荞粉,Buckwheat flour,335,12.6,3.1,70.6,11,,
+鹰嘴豆粉,chickpea flour,Chickpea flour,387,22.4,6.7,57.8,64,,
+糯米粉,水磨糯米粉,Glutinous rice flour,370,6.7,1.3,80.1,4,,
+粘米粉（大米粉）,在来米粉,Rice flour,366,6,1.4,80.1,0,,
+酵母（干酵母）,营养酵母,Nutritional yeast,325,50,5,36,50,勺,5
+松子仁,东北红松子|pine nuts,Pine nuts,673,13.7,68.4,13.1,2,把,20
+榛子仁,大榛子|hazelnuts,Hazelnuts,628,15,60.8,16.7,0,把,25
+巴西坚果,鲍鱼果|brazil nuts,Brazil nuts,659,14.3,67.1,11.7,3,颗,5
+白果（银杏熟）,银杏果,Cooked ginkgo nuts,182,4.3,1.7,37.6,7,份,50
+莲子（干）,湘莲,Dried lotus seeds,332,15.4,2,64.5,5,,
+莲子（鲜）,鲜莲子,Fresh lotus seeds,89,4.1,0.5,17.3,1,份,50
+芡实（干）,鸡头米干,Dried Gorgon fruit,348,8.3,0.3,78.6,28,,
+薏米（生）,薏苡仁,"Job's tears (coix seed), dry",357,12.8,3.3,71.1,3.6,,
+红豆（煮熟）,蜜红豆无糖,Cooked adzuki beans,128,7.5,0.1,24.8,5,份,100
+绿豆（煮熟）,熟绿豆,Cooked mung beans,105,7,0.4,19.2,2,份,100
+黑豆（煮熟）,醋泡黑豆,Cooked black soybeans,172,16.2,7.4,11.8,4,份,100
+扁豆（炒熟）,白扁豆,Cooked hyacinth beans,117,8.2,0.6,20.5,2,份,100
+蚕豆（鲜煮）,胡豆|fava beans,Boiled broad beans,110,8.8,0.4,19.5,5,份,100
+兰花豆（怪味豆）,油炸蚕豆,Fried broad beans,428,22.8,15.6,49,680,把,25
+青豆（炒酥脆）,蒜香青豆,Roasted crispy green peas,446,20.2,16.8,53.5,560,把,25
+板栗仁（即食甘栗仁）,开口甘栗,Ready-to-eat roasted chestnuts,185,3.8,1,40.2,8,包,80
+山药片（蒸/炒脆）,清炒山药,Stir-fried Chinese yam,78,1.8,3.2,11.4,240,份,150
+芋泥（无糖纯芋头）,蒸荔浦芋泥,Unsweetened mashed taro,92,2.2,0.2,20.5,18,份,100
+土豆泥（无奶油纯）,蒸土豆泥,Plain mashed potato,82,2,0.3,18.2,15,份,150
+土豆泥（肯德基风味含鸡汁）,KFC土豆泥,Gravy mashed potato,74,1.8,2.2,12,320,盒,115
+紫薯泥（无糖）,蒸紫薯泥,Unsweetened mashed purple sweet potato,92,1.6,0.2,21.2,18,份,100
+甜玉米棒（真空即食）,即食甜玉米,Vacuum-packed sweet corn cob,104,3.5,1.2,22,12,根,200
+水果萝卜（青萝卜）,心里美萝卜,Crisp green radish,24,0.9,0.1,5.2,36,份,150
+樱桃萝卜,小红萝卜|radish,Red radish,16,0.7,0.1,3.4,39,份,100
+甜菜根（煮熟）,红菜头|beetroot,Boiled beetroot,44,1.7,0.2,10,77,份,100
+孢子甘蓝（烤/煮）,球芽甘蓝|brussels sprouts,Brussels sprouts,43,3.4,0.3,9,25,份,100
+芝麻菜,火箭菜|arugula,Arugula,25,2.6,0.7,3.7,27,份,60
+苦菊,苦苣|endive,Endive / chicory,17,1.3,0.2,3.4,22,份,100
+罗马生菜,romaine lettuce,Romaine lettuce,17,1.2,0.3,3.3,8,份,100
+冰草,冰菜,Ice plant,14,1,0.1,2.6,45,份,100
+西洋菜（豆瓣菜）,水田芥|watercress,Watercress,15,2.3,0.1,1.8,41,份,100
+香椿（焯水）,香椿芽,Chinese toon shoots,47,5.7,0.4,7.2,5,份,50
+荠菜,护生草,Shepherd's purse,27,2.9,0.4,4.6,32,份,100
+马兰头,马兰,Indian kalimeris herb,25,2.6,0.4,4,18,份,100
+豌豆尖（豆苗）,豌豆苗,Pea shoots,32,3.8,0.5,4.2,12,份,100
+红薯叶,番薯叶,Sweet potato leaves,32,2.8,0.4,5.4,14,份,150
+木耳菜,落葵,Malabar spinach,19,1.8,0.3,3.4,24,份,150
+苋菜（红/青）,汉菜,Amaranth greens,25,2.5,0.3,4.4,28,份,150
+茨菰（慈姑）,剪刀草,Arrowhead tuber,94,4.6,0.2,19.6,8,份,100
+茭白,高笋,Water bamboo shoot,23,1.2,0.2,4.8,6,份,150
+菱角（熟）,水菱角,Boiled water caltrop,98,3.6,0.2,21.4,8,份,100
+佛手瓜,合掌瓜,Chayote squash,19,0.8,0.1,4.5,2,个,200
+节瓜（毛瓜）,小冬瓜,Fuzzy melon,15,0.7,0.1,3.2,3,份,200
+洋蓟（朝鲜蓟）,artichoke,Artichoke,47,3.3,0.2,10.5,94,个,120
+牛肝菌（鲜）,云南菌子,Fresh porcini mushroom,38,3.8,0.4,5.4,4,份,100
+松茸（鲜）,matsutake,Fresh matsutake mushroom,26,2,0.4,4.8,3,份,100
+竹荪（水发）,竹笙,Rehydrated bamboo fungus,28,2.4,0.3,4.6,8,份,100
+猴头菇（鲜）,lion's mane mushroom,Fresh lion's mane mushroom,32,2.6,0.4,5.2,4,份,100
+滑子菇,珍珠菇,Nameko mushroom,22,1.8,0.2,4.2,5,份,100
+鸡枞菌（鲜）,黑皮鸡枞,Fresh termite mushroom,35,3.2,0.4,5.6,6,份,100
+羊肚菌（鲜）,morel mushroom,Fresh morel mushroom,31,3.1,0.6,5.1,21,份,100
+鲜百合,兰州百合,Fresh lily bulb,122,3.2,0.2,28,6,份,50
+红毛丹,rambutan,Rambutan,82,0.7,0.2,20.9,11,份,100
+释迦果（番荔枝）,凤梨释迦|sugar apple,Sugar apple,94,2.1,0.3,23.6,9,个,200
+莲雾,洋蒲桃|wax apple,Wax apple,25,0.6,0.3,5.7,2,个,80
+番石榴（芭乐）,红心芭乐|guava,Guava,68,2.6,1,14.3,2,个,150
+杨桃,五敛子|starfruit,Starfruit,31,1,0.3,6.7,2,个,120
+黄皮果,鸡皮果,Wampee fruit,36,1,0.2,8.2,2,份,100
+青梅（鲜）,梅子,Green plum,36,0.9,0.4,7.6,2,份,100
+杏子（鲜）,大黄杏|apricot,Fresh apricot,48,1.4,0.4,11.1,1,个,45
+油柑,余甘子,Indian gooseberry,44,0.9,0.6,10.2,2,份,50
+覆盆子（树莓）,红树莓|raspberry,Raspberry,52,1.2,0.7,11.9,1,盒,125
+黑莓,blackberry,Blackberry,43,1.4,0.5,9.6,1,盒,125
+蔓越莓（鲜）,cranberry,Fresh cranberry,46,0.5,0.1,12.2,2,份,50
+金桔（脆皮金柑）,融安金桔|kumquat,Kumquat,71,1.9,0.9,15.9,10,份,100
+丑橘（不知火/耙耙柑）,春见|沃柑|爱媛橙,Tangerine / Dekopon,47,0.9,0.2,11.4,1,个,180
+羊角蜜（甜瓜）,白兰瓜|伊丽莎白瓜,Honeydew / Yangjiaomi melon,36,0.6,0.1,8.8,14,份,200
+人参果,香瓜茄,Pepino melon,46,0.9,0.2,10.6,2,个,150
+雪莲果,天山雪莲果,Yacon,54,0.6,0.1,13,2,个,200
+山楂（鲜）,红果,Fresh hawthorn,95,0.5,0.6,22,5,份,100
+橄榄（青橄榄）,潮汕青榄,Fresh Chinese olive,52,1.2,1,10.2,4,颗,10
+黑橄榄（腌制切片）,油橄榄|black olives,Canned black olives,115,0.8,10.7,6.3,735,份,30
+青柠（莱姆）,小青柠|lime,Lime,30,0.7,0.2,10.5,2,个,50
+酸角（罗望子）,甜角|tamarind,Tamarind,239,2.8,0.6,62.5,28,份,30
+刺梨,野刺梨,Rosa roxburghii,48,0.8,0.3,11.2,3,份,100
+沙棘果（鲜/原浆）,沙棘原浆,Sea buckthorn puree,62,1.2,3.2,7.6,4,瓶,50
+牛蛙（熟）,美蛙|炭烤牛蛙,Cooked bullfrog meat,96,19.9,1.2,0.5,160,份,150
+鸽子肉（清炖）,乳鸽|pigeon,Stewed pigeon meat,192,23.2,10.8,0.4,95,只,180
+鹌鹑肉（烤）,烤鹌鹑|quail,Roasted quail,227,25.1,14.1,0,88,只,100
+驴肉（酱驴肉）,驴肉火烧肉,Braised donkey meat,146,26.8,3.6,0.8,460,份,100
+鹿肉（瘦熟）,venison,Cooked lean venison,158,30.2,3.2,0,54,份,100
+马肉（熟）,horse meat,Cooked horse meat,175,28.1,6,0,55,份,100
+田螺肉（炒）,螺蛳肉,Stir-fried river snail meat,104,15.2,2.6,4.8,380,份,100
+海螺肉（白灼）,香螺|东风螺,Boiled sea snail meat,118,19.6,1.4,5.6,260,份,100
+海蜇皮（凉拌）,老醋蜇头,Cold jellyfish salad,46,4.2,1.8,3.2,620,份,120
+海肠（捞饭用）,单环刺螠,Cooked spoon worm,92,18.8,1.2,1,220,份,100
+象拔蚌（刺身/灼）,geoduck,Geoduck clam,84,15.6,1,2.8,240,份,80
+蛏子（葱油/爆炒）,竹蛏|razor clam,Cooked razor clams,82,14.2,1.4,3,320,份,120
+青口贝（贻贝熟）,海虹|淡菜|mussels,Cooked mussels,108,16.5,2.8,4.2,290,份,120
+血蛤（蚶子）,泥蚶,Blood cockles,78,13.8,1.2,2.8,240,份,100
+多宝鱼（清蒸）,比目鱼|turbot,Steamed turbot,112,20.4,3,0.2,165,份,150
+石斑鱼（清蒸）,东星斑|珍珠龙胆|grouper,Steamed grouper,118,22.8,2.2,0.2,160,份,150
+鳜鱼（清蒸）,桂鱼,Steamed mandarin fish,116,20.6,3.4,0.2,150,份,150
+武昌鱼（清蒸）,团头鲂,Steamed Wuchang bream,142,19.6,6.8,0.2,140,份,150
+昂刺鱼（黄骨鱼炖汤）,黄辣丁|嘎鱼,Stewed yellow catfish,118,18.8,4.2,0.4,150,份,150
+鲳鱼（清蒸/红烧）,白鲳|金鲳鱼|pomfret,Steamed pomfret,148,19.2,7.6,0.2,160,份,150
+马鲛鱼（鲅鱼熟）,鲅鱼,Cooked Spanish mackerel,168,22.4,8.2,0,120,份,150
+沙丁鱼（罐头水/番茄）,sardines,Canned sardines,185,22.6,10.2,0.8,410,罐,100
+凤尾鱼（罐头油炸）,烤子鱼,Canned fried anchovy,296,21.8,18.6,10.2,720,罐,80
+银鱼（炒蛋用）,太湖银鱼,Whitebait fish,92,17.8,1.8,0.6,120,份,80
+泥鳅（熟）,loach,Cooked loach,108,19.6,2.8,0.5,80,份,120
+甲鱼（清炖）,老鳖,Stewed soft-shell turtle,126,20.4,4.2,1.2,120,份,150
+生鱼片拼盘（综合）,刺身拼盘|sashimi,Assorted sashimi,148,21.8,6.2,0.5,72,份,120
+猪皮冻（皮冻）,肉皮冻,Pork skin aspic,116,18.2,4.2,1.2,340,份,100
+鹅蛋（煮）,水煮鹅蛋,Boiled goose egg,185,13.9,13.3,1.4,138,个,140
+羊奶（全脂纯）,纯羊奶|goat milk,Whole goat milk,69,3.6,4.1,4.5,50,盒,200
+牦牛奶,高原牦牛奶,Yak milk,84,4.2,5.2,4.8,46,盒,200
+奶粉（全脂成人）,脱脂奶粉对比,Whole milk powder,496,26.3,26.7,38.4,371,勺,25
+脱脂奶粉,低脂高钙奶粉|skim milk powder,Skim milk powder,362,36.2,0.8,52,535,勺,25
+酸奶饮品（安慕希/莫斯利安）,常温风味酸奶,Flavored ambient yogurt,96,3.1,3.2,13.6,56,盒,205
+酸奶（每日鲜酪/厚乳）,厚酸奶,Thick sweetened yogurt,118,3.8,5.2,13.8,52,杯,100
+奶皮子（内蒙古）,传统奶皮子,Inner Mongolian milk skin,468,12.6,41.2,11.4,85,份,40
+奶酪棒（儿童原味）,妙可蓝多奶酪棒,Kids cheese stick,258,7.6,18.2,15.8,420,支,20
+烤奶酪（手撕奶条）,蒙古奶条,Dried milk cheese sticks,412,24.5,19.2,35,240,根,15

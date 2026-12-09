@@ -28,3 +28,15 @@ X Training App「赛事」页的数据源。每周自动抓取国内健美/健�
 - 发布地址：https://xtraining-events.vercel.app/douyin-rank.json
 
 数据地址：https://xtraining-events.vercel.app/events.json（Vercel 项目 xtraining-events，Root Directory = public）
+
+## 内置常见食物库（饮食记录）
+- **线上地址**：
+  - 版本元信息：`https://events.linshan.cloud/foods/version.json`
+  - 压缩食物数据：`https://events.linshan.cloud/foods/foods.json`（每 100g 可食部）
+- **数据来源**：
+  1. `data/foods-cn.csv`：中餐及健身日常常见食物营养事实数据，参考《中国食物成分表》（第 6 版）整理（仅收录营养事实数值，不含书本文字说明与图片）。
+  2. **USDA FoodData Central（公有领域）**：来自 https://fdc.nal.usda.gov/download-datasets 的 Foundation Foods 与 SR Legacy CSV（非 Branded），筛选健身常见食材并整理为规范简体中文名与英文原名，与中餐重名时保留中餐条目。
+- **如何更新**：
+  1. 编辑 `data/foods-cn.csv` 新增或校正中餐条目；如需重跑 USDA 提取，可将 Foundation Foods 与 SR Legacy CSV 解压至 `.cache-usda/` 目录。
+  2. 运行 `node scripts/build-foods.mjs`，脚本会自动完成数值区间与宏量一致性校验、唯一 ID 校验、生成压缩版 `public/foods/foods.json` 并自增 `public/foods/version.json` 中的 `version`。
+  3. 推送到 `main` 后 Vercel 自动发布，App 在下次进入饮食页时按版本号增量拉取更新（无需发 App 新版）。
