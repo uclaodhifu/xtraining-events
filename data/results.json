@@ -511,5 +511,71 @@
   ],
   "checked": "2026-12-02",
   "done": true
+ },
+ "saudi": {
+  "url": "https://www.ifbbpro.com/competition/2026-saudi-arabia-pro/",
+  "res": [
+   {
+    "d": "212 健美",
+    "t": [
+     "Mohamed Gomaa",
+     "Abdel Hameed Shabaan",
+     "Rajakumaran Mathavan"
+    ],
+    "c": [
+     "Egypt",
+     "Egypt",
+     "UAE"
+    ]
+   },
+   {
+    "d": "古典健体",
+    "t": [
+     "Mohammed Murshed",
+     "Ahmed Alkhalifah",
+     "Mohamed Gouda"
+    ],
+    "c": [
+     "Iraq",
+     "Egypt",
+     "UAE"
+    ]
+   },
+   {
+    "d": "男子健体",
+    "t": [
+     "Michael Van Niekerk",
+     "Hashem Alfotewi",
+     "Maged Mansour"
+    ],
+    "c": [
+     "Kuwait",
+     "Saudi Arabia",
+     "Egypt"
+    ]
+   }
+  ],
+  "checked": "2026-12-09",
+  "done": false
+ },
+ "nacional": {
+  "url": "https://www.ifbbpro.com/competition/2026-musclecontest-nacional-pro/",
+  "res": [
+   {
+    "d": "健康身材",
+    "t": [
+     "Beatriz Catussatto",
+     "Brenda Moura",
+     "Aline Aline Souza"
+    ],
+    "c": [
+     "Brazil",
+     "Brazil",
+     "Brazil"
+    ]
+   }
+  ],
+  "checked": "2026-12-09",
+  "done": false
  }
 }
