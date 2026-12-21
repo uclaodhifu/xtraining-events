@@ -577,5 +577,62 @@
   ],
   "checked": "2026-12-14",
   "done": true
+ },
+ "india": {
+  "url": "https://www.ifbbpro.com/competition/2026-india-pro/",
+  "res": [
+   {
+    "d": "轮椅健美",
+    "t": [
+     "Manpreet Singh",
+     "Ravinder Singh"
+    ],
+    "c": [
+     "India",
+     "India"
+    ]
+   },
+   {
+    "d": "古典健体",
+    "t": [
+     "Vahid Badpei",
+     "Dylan Dawson",
+     "Mohammad Salar Ravanshad"
+    ],
+    "c": [
+     "Iran",
+     "South Africa",
+     "Iran"
+    ]
+   },
+   {
+    "d": "男子健体",
+    "t": [
+     "Anik Ghosh",
+     "Vardhan Malhotra",
+     "Manoj Patil"
+    ],
+    "c": [
+     "India",
+     "India",
+     "India"
+    ]
+   },
+   {
+    "d": "比基尼",
+    "t": [
+     "Rania Stamatiadou",
+     "Verushqa Andrade",
+     "Alisa Nemtinova"
+    ],
+    "c": [
+     "Greece",
+     "USA",
+     "Russia"
+    ]
+   }
+  ],
+  "checked": "2026-12-21",
+  "done": false
  }
 }
