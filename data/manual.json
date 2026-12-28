@@ -77,6 +77,40 @@
    "est": true,
    "ifbb": [
     "2026 Huanji China Natural Pro Open"
+   ],
+   "res": [
+    {
+     "d": "古典健体",
+     "t": [
+      "Jiajun Ye",
+      "Matt Butale",
+      "Hainan Xiao"
+     ]
+    },
+    {
+     "d": "男子健体",
+     "t": [
+      "Chien Hsin Chen",
+      "Yirun Fang",
+      "Jun Zhang"
+     ]
+    },
+    {
+     "d": "比基尼",
+     "t": [
+      "Alum Cheung",
+      "Flora Wang",
+      "Lin Qi"
+     ]
+    },
+    {
+     "d": "Fit Model",
+     "t": [
+      "Yaohuan Li",
+      "Hui Wu",
+      "Xiaoqing Huang"
+     ]
+    }
    ]
   },
   {
@@ -94,6 +128,24 @@
    "est": true,
    "ifbb": [
     "2026 Huanji China Pro Open"
+   ],
+   "res": [
+    {
+     "d": "古典健体",
+     "t": [
+      "Gao Jian",
+      "Xu Ji",
+      "Kai Liu"
+     ]
+    },
+    {
+     "d": "男子健体",
+     "t": [
+      "Carlos Asiedu Ocran",
+      "Joshua Eng Cherng Shin",
+      "Xiaojie Gu"
+     ]
+    }
    ]
   },
   {
@@ -126,6 +178,48 @@
    "est": true,
    "ifbb": [
     "2026 Huanji China Pro Open"
+   ],
+   "res": [
+    {
+     "d": "古典健体",
+     "t": [
+      "Wen Hsin Huang",
+      "Jarek Crew",
+      "Jun Lang Han"
+     ]
+    },
+    {
+     "d": "男子健体",
+     "t": [
+      "Carlos Asiedu Ocran",
+      "Mengyi Liu",
+      "Khrisna Purnama Putra"
+     ]
+    },
+    {
+     "d": "形体",
+     "t": [
+      "Xinyu Chen",
+      "Polina Polyanskaya",
+      "Darya Lehchakova"
+     ]
+    },
+    {
+     "d": "比基尼",
+     "t": [
+      "Cynthia Chen",
+      "Yana Kuznetsova",
+      "Wu Bi"
+     ]
+    },
+    {
+     "d": "Fit Model",
+     "t": [
+      "Misty Yang",
+      "Hui Wu",
+      "Ying Liu"
+     ]
+    }
    ]
   },
   {
@@ -645,7 +739,7 @@
    "divs": "古典健体、男子健体",
    "desc": "IFBB Pro League 自然职业赛（Southern Natural Showdown Pro），在美国劳伦斯维尔举办，设古典健体、男子健体组。自然职业赛，选手要通过药检。",
    "dy": "Southern Natural Showdown Pro 健美",
-   "url": "https://www.ifbbpro.com/schedule/",
+   "url": "https://www.ifbbpro.com/competition/2026-southern-natural-pro/",
    "region": "world",
    "tz": -5,
    "lt": "10:00"
@@ -806,7 +900,7 @@
    "divs": "男子健美、比基尼",
    "desc": "IFBB Pro League 职业赛（Spain Pro (Emilio Martinez)），在西班牙举办，设男子健美、比基尼组。各组冠军通常能拿到奥赛资格。",
    "dy": "Spain Pro 健美",
-   "url": "https://www.ifbbpro.com/schedule/",
+   "url": "https://www.ifbbpro.com/competition/2026-bigman-weekend-championships-pro-show/",
    "region": "world",
    "tz": 1,
    "lt": "10:00"
@@ -824,7 +918,7 @@
    "divs": "212 健美、古典健体、男子健体、形体、比基尼、健康身材、Fit Model",
    "desc": "IFBB Pro League 职业赛（Taiwan Pro），在中国台湾举办，设212 健美、古典健体、男子健体、形体、比基尼、健康身材、Fit Model 组。各组冠军通常能拿到奥赛资格。",
    "dy": "Taiwan Pro 健美",
-   "url": "https://www.ifbbpro.com/schedule/",
+   "url": "https://www.ifbbpro.com/competition/2026-taiwan-pro-grand-finale/",
    "region": "cn",
    "time": "10:00",
    "est": true,
@@ -847,7 +941,17 @@
    "url": "https://www.ifbbpro.com/schedule/",
    "region": "world",
    "tz": -8,
-   "lt": "10:00"
+   "lt": "10:00",
+   "res": [
+    {
+     "d": "比基尼",
+     "t": [
+      "Iulia Baba",
+      "Chunyan Wilburn",
+      "Cindy Lam"
+     ]
+    }
+   ]
   },
   {
    "id": "saudi",
@@ -880,7 +984,7 @@
    "divs": "轮椅健美、比基尼",
    "desc": "IFBB Pro League 职业赛（South Africa Pro），在南非举办，设轮椅健美、比基尼组。各组冠军通常能拿到奥赛资格。",
    "dy": "South Africa Pro 健美",
-   "url": "https://www.ifbbpro.com/schedule/",
+   "url": "https://www.ifbbpro.com/competition/2026-african-pro/",
    "region": "world",
    "tz": 2,
    "lt": "10:00"
@@ -914,7 +1018,7 @@
    "divs": "古典健体",
    "desc": "IFBB Pro League 职业赛（Austria Pro），在奥地利施韦夏特举办，设古典健体组。40 岁以上大师组。各组冠军通常能拿到奥赛资格。",
    "dy": "Austria Pro 健美",
-   "url": "https://www.ifbbpro.com/schedule/",
+   "url": "https://www.ifbbpro.com/competition/2026-musclecontest-austria-pro/",
    "region": "world",
    "tz": 1,
    "lt": "10:00"
@@ -931,7 +1035,7 @@
    "divs": "男子健体、比基尼",
    "desc": "IFBB Pro League 职业赛（Argentina Pro），在阿根廷举办，设男子健体、比基尼组。各组冠军通常能拿到奥赛资格。",
    "dy": "Argentina Pro 健美",
-   "url": "https://www.ifbbpro.com/schedule/",
+   "url": "https://www.ifbbpro.com/competition/2026-argentina-sur-pro-cup/",
    "region": "world",
    "tz": -3,
    "lt": "10:00"
@@ -949,7 +1053,7 @@
    "divs": "古典健体、男子健体、比基尼",
    "desc": "IFBB Pro League 职业赛（India Pro），在印度孟买举办，设古典健体、男子健体、比基尼组。年底最后几场职业赛之一。各组冠军通常能拿到奥赛资格。",
    "dy": "India Pro 健美",
-   "url": "https://www.ifbbpro.com/schedule/",
+   "url": "https://www.ifbbpro.com/competition/2026-india-pro/",
    "region": "world",
    "tz": 5.5,
    "lt": "10:00"
@@ -967,10 +1071,19 @@
    "divs": "轮椅健美",
    "desc": "IFBB Pro League 职业赛（Bharat India Pro），在印度孟买举办，设轮椅健美组。轮椅健美职业赛。各组冠军通常能拿到奥赛资格。",
    "dy": "Bharat India Pro 健美",
-   "url": "https://www.ifbbpro.com/schedule/",
+   "url": "https://www.ifbbpro.com/competition/2026-india-pro/",
    "region": "world",
    "tz": 5.5,
-   "lt": "10:00"
+   "lt": "10:00",
+   "res": [
+    {
+     "d": "轮椅健美",
+     "t": [
+      "Manpreet Singh",
+      "Ravinder Singh"
+     ]
+    }
+   ]
   },
   {
    "id": "arnold-27",
@@ -981,10 +1094,12 @@
    "org": "阿诺德",
    "level": "IFBB 顶级职业赛",
    "divs": "全部职业组别",
-   "desc": "健美界仅次于奥赛的大赛，由阿诺·施瓦辛格创办，每年在美国哥伦布举办，冠军奖金和名气都很高。2027 年日期官方还没公布。",
+   "desc": "健美界仅次于奥赛的大赛，由阿诺·施瓦辛格创办，每年在美国哥伦布举办，冠军奖金和名气都很高。2027 年定在 3 月 4 日到 7 日。",
    "dy": "阿诺德传奇赛 Arnold Classic",
    "url": "https://www.ifbbpro.com/schedule/",
-   "region": "world"
+   "region": "world",
+   "date": "2027-03-04",
+   "end": "2027-03-07"
   },
   {
    "id": "olympia-27",
@@ -995,6 +1110,234 @@
    "divs": "全部职业组别",
    "desc": "世界最高水平的健美比赛，每年在美国拉斯维加斯举办。各组别的冠军就是当年的世界冠军（比如 Mr. Olympia）。2027 年日期官方还没公布。",
    "dy": "奥赛 Olympia",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "japan-27",
+   "date": "2027-02-27",
+   "name": "日本职业赛",
+   "en": "Musclecontest Japan Pro",
+   "city": "东京",
+   "country": "日本",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "男子健体",
+   "desc": "IFBB Pro League 职业赛（Musclecontest Japan Pro），在日本东京举办。目前核对到的组别有男子健体，其他组别以官网赛程为准。",
+   "dy": "Musclecontest Japan Pro 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "fitworld-27",
+   "date": "2027-03-06",
+   "name": "Fitworld 职业赛",
+   "en": "Fitworld Pro",
+   "city": "圣地亚哥",
+   "country": "美国",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "古典健体",
+   "desc": "IFBB Pro League 职业赛（Fitworld Pro），在美国圣地亚哥举办。目前核对到的组别有古典健体，其他组别以官网赛程为准。",
+   "dy": "Fitworld Pro 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "arnold-uk-27",
+   "date": "2027-03-19",
+   "end": "2027-03-21",
+   "name": "阿诺德英国站",
+   "en": "Arnold Classic UK",
+   "city": "伯明翰",
+   "country": "英国",
+   "org": "阿诺德",
+   "level": "IFBB 职业赛",
+   "divs": "男子健美、古典健体、男子健体",
+   "desc": "IFBB Pro League 职业赛（Arnold Classic UK），在英国伯明翰举办。目前核对到的组别有男子健美、古典健体、男子健体，其他组别以官网赛程为准。",
+   "dy": "Arnold Classic UK 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "utah-27",
+   "date": "2027-03-20",
+   "name": "犹他杯职业赛",
+   "en": "Utah Cup Pro",
+   "city": "盐湖城",
+   "country": "美国",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "古典健体",
+   "desc": "IFBB Pro League 职业赛（Utah Cup Pro），在美国盐湖城举办。目前核对到的组别有古典健体，其他组别以官网赛程为准。",
+   "dy": "Utah Cup Pro 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "taiwan-27",
+   "date": "2027-03-28",
+   "name": "台湾职业赛",
+   "en": "Taiwan Pro",
+   "city": "高雄",
+   "country": "中国台湾",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "男子健体",
+   "desc": "IFBB Pro League 职业赛（Taiwan Pro），在中国台湾高雄举办。目前核对到的组别有男子健体，其他组别以官网赛程为准。",
+   "dy": "Taiwan Pro 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "benelux-27",
+   "date": "2027-03-28",
+   "name": "比荷卢职业赛",
+   "en": "Benelux Pro",
+   "city": "奥斯",
+   "country": "荷兰",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "古典健体",
+   "desc": "IFBB Pro League 职业赛（Benelux Pro），在荷兰奥斯举办。目前核对到的组别有古典健体，其他组别以官网赛程为准。",
+   "dy": "Benelux Pro 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "tricity-27",
+   "date": "2027-04-03",
+   "name": "Tri-City 职业赛",
+   "en": "Tri-City Pro",
+   "city": "哥伦布（佐治亚州）",
+   "country": "美国",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "古典健体、男子健体",
+   "desc": "IFBB Pro League 职业赛（Tri-City Pro），在美国哥伦布（佐治亚州）举办。目前核对到的组别有古典健体、男子健体，其他组别以官网赛程为准。",
+   "dy": "Tri-City Pro 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "fibo-27",
+   "date": "2027-04-10",
+   "name": "FIBO 职业赛",
+   "en": "FIBO Pro",
+   "city": "科隆",
+   "country": "德国",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "男子健美、古典健体",
+   "desc": "IFBB Pro League 职业赛（FIBO Pro），在德国科隆举办。目前核对到的组别有男子健美、古典健体，其他组别以官网赛程为准。",
+   "dy": "FIBO Pro 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "wasatch-27",
+   "date": "2027-04-17",
+   "name": "Wasatch Warrior 职业赛",
+   "en": "Wasatch Warrior Pro",
+   "city": "桑迪",
+   "country": "美国",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "男子健体",
+   "desc": "IFBB Pro League 职业赛（Wasatch Warrior Pro），在美国桑迪举办。目前核对到的组别有男子健体，其他组别以官网赛程为准。",
+   "dy": "Wasatch Warrior Pro 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "la-27",
+   "date": "2027-04-17",
+   "name": "洛杉矶大奖赛职业赛",
+   "en": "Los Angeles Grand Prix Pro",
+   "city": "阿纳海姆",
+   "country": "美国",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "男子健体",
+   "desc": "IFBB Pro League 职业赛（Los Angeles Grand Prix Pro），在美国阿纳海姆举办。目前核对到的组别有男子健体，其他组别以官网赛程为准。",
+   "dy": "Los Angeles Grand Prix Pro 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "nordeste-27",
+   "date": "2027-04-17",
+   "name": "巴西 Nordeste 职业赛",
+   "en": "Musclecontest Nordeste Pro",
+   "city": "累西腓",
+   "country": "巴西",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "男子健体",
+   "desc": "IFBB Pro League 职业赛（Musclecontest Nordeste Pro），在巴西累西腓举办。目前核对到的组别有男子健体，其他组别以官网赛程为准。",
+   "dy": "Musclecontest Nordeste Pro 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "dallas-27",
+   "date": "2027-04-17",
+   "name": "达拉斯职业赛",
+   "en": "Dallas Pro",
+   "city": "达拉斯",
+   "country": "美国",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "男子健美、212 健美",
+   "desc": "IFBB Pro League 职业赛（Dallas Pro），在美国达拉斯举办。目前核对到的组别有男子健美、212 健美，其他组别以官网赛程为准。",
+   "dy": "Dallas Pro 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "emerald-nat-27",
+   "date": "2027-04-23",
+   "name": "翡翠杯自然职业赛",
+   "en": "Emerald Cup Natural Pro",
+   "city": "贝尔维尤",
+   "country": "美国",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "男子健美、古典健体、男子健体",
+   "desc": "IFBB Pro League 职业赛（Emerald Cup Natural Pro），在美国贝尔维尤举办。目前核对到的组别有男子健美、古典健体、男子健体，其他组别以官网赛程为准。",
+   "dy": "Emerald Cup Natural Pro 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "arnold-br-27",
+   "date": "2027-04-23",
+   "end": "2027-04-25",
+   "name": "阿诺德巴西站",
+   "en": "Arnold Classic Brazil",
+   "city": "圣保罗",
+   "country": "巴西",
+   "org": "阿诺德",
+   "level": "IFBB 职业赛",
+   "divs": "男子健美、古典健体",
+   "desc": "IFBB Pro League 职业赛（Arnold Classic Brazil），在巴西圣保罗举办。目前核对到的组别有男子健美、古典健体，其他组别以官网赛程为准。",
+   "dy": "Arnold Classic Brazil 健美",
+   "url": "https://www.ifbbpro.com/schedule/",
+   "region": "world"
+  },
+  {
+   "id": "ny-27",
+   "date": "2027-04-30",
+   "end": "2027-05-01",
+   "name": "纽约职业赛",
+   "en": "New York Pro",
+   "city": "蒂内克",
+   "country": "美国",
+   "org": "IFBB",
+   "level": "IFBB 职业赛",
+   "divs": "男子健美、212 健美、古典健体、男子健体",
+   "desc": "IFBB Pro League 职业赛（New York Pro），在美国蒂内克举办。目前核对到的组别有男子健美、212 健美、古典健体、男子健体，其他组别以官网赛程为准。",
+   "dy": "New York Pro 健美",
    "url": "https://www.ifbbpro.com/schedule/",
    "region": "world"
   }
