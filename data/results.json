@@ -632,7 +632,253 @@
     ]
    }
   ],
-  "checked": "2026-12-21",
-  "done": false
+  "checked": "2026-12-28",
+  "done": true
+ },
+ "southern-nat": {
+  "url": "https://www.ifbbpro.com/competition/2026-southern-natural-pro/",
+  "res": [
+   {
+    "d": "古典健体",
+    "t": [
+     "Yongseung Lee",
+     "Farid Muhammad-Aceto",
+     "Andrew Olugbile"
+    ],
+    "c": [
+     "South Korea",
+     "USA",
+     "USA"
+    ]
+   },
+   {
+    "d": "男子健体",
+    "t": [
+     "Marc Florens Louis",
+     "Deonte Jackson",
+     "Terrell Robertson"
+    ],
+    "c": [
+     "USA",
+     "USA",
+     "USA"
+    ]
+   }
+  ],
+  "checked": "2026-12-28",
+  "done": true
+ },
+ "spain-martinez": {
+  "url": "https://www.ifbbpro.com/competition/2026-bigman-weekend-championships-pro-show/",
+  "res": [
+   {
+    "d": "男子健美",
+    "t": [
+     "Blessing Awodibu",
+     "Iain Valliere",
+     "Pablo Llopis Munoz"
+    ],
+    "c": [
+     "Ireland",
+     "Canada",
+     "Spain"
+    ]
+   },
+   {
+    "d": "比基尼",
+    "t": [
+     "Ivanna Escandar",
+     "Amelie Fronzaroli",
+     "Chantal Hill"
+    ],
+    "c": [
+     "Spain",
+     "France",
+     "Spain"
+    ]
+   }
+  ],
+  "checked": "2026-12-28",
+  "done": true
+ },
+ "taiwan": {
+  "url": "https://www.ifbbpro.com/competition/2026-taiwan-pro-grand-finale/",
+  "res": [
+   {
+    "d": "212 健美",
+    "t": [
+     "Andrei Melnikov",
+     "Seonghwan Kim",
+     "Young Gyu Kim"
+    ],
+    "c": [
+     "Russia",
+     "South Korea",
+     "South Korea"
+    ]
+   },
+   {
+    "d": "古典健体",
+    "t": [
+     "Wen Hsin Huang",
+     "Jun Lang Han",
+     "Jimin Jung"
+    ],
+    "c": [
+     "Taiwan, China",
+     "Taiwan, China",
+     "South Korea"
+    ]
+   },
+   {
+    "d": "男子健体",
+    "t": [
+     "Farouq Ishimoto",
+     "Muhammad Rifqi",
+     "Chien Hsin Chen"
+    ],
+    "c": [
+     "Japan",
+     "Indonesia",
+     "Taiwan, China"
+    ]
+   },
+   {
+    "d": "形体",
+    "t": [
+     "Polina Polyanskaya",
+     "Tereza Linhartova",
+     "Semi Kim"
+    ],
+    "c": [
+     "Russia",
+     "Czech Republic",
+     "South Korea"
+    ]
+   },
+   {
+    "d": "比基尼",
+    "t": [
+     "Christina Yue",
+     "Da Hye Jeon",
+     "A-Song Moon"
+    ],
+    "c": [
+     "Hong Kong, China",
+     "South Korea",
+     "South Korea"
+    ]
+   },
+   {
+    "d": "健康身材",
+    "t": [
+     "Marice Barros Patrizzi",
+     "Monika Kupis",
+     "Rosemary Rodriguez"
+    ],
+    "c": [
+     "Portugal",
+     "Poland",
+     "Paraguay"
+    ]
+   },
+   {
+    "d": "Fit Model",
+    "t": [
+     "Alicia Young",
+     "Larissa Rosenberger",
+     "Taylor Olivia Carney-Martin"
+    ],
+    "c": [
+     "USA",
+     "Australia",
+     "UK"
+    ]
+   }
+  ],
+  "checked": "2026-12-28",
+  "done": true
+ },
+ "sa": {
+  "url": "https://www.ifbbpro.com/competition/2026-african-pro/",
+  "res": [
+   {
+    "d": "轮椅健美",
+    "t": [
+     "Cosmo Trikes"
+    ],
+    "c": [
+     "USA"
+    ]
+   },
+   {
+    "d": "比基尼",
+    "t": [
+     "Luca Katai",
+     "Alisa Nemtinova",
+     "Sharon Pezzera"
+    ],
+    "c": [
+     "Hungary",
+     "Russia",
+     "Italy"
+    ]
+   }
+  ],
+  "checked": "2026-12-28",
+  "done": true
+ },
+ "austria": {
+  "url": "https://www.ifbbpro.com/competition/2026-musclecontest-austria-pro/",
+  "res": [
+   {
+    "d": "古典健体",
+    "t": [
+     "Tomislav Strmecki",
+     "Zhivko Petkov",
+     "Carlo Michellini"
+    ],
+    "c": [
+     "Croatia",
+     "Bulgaria",
+     "Italy"
+    ]
+   }
+  ],
+  "checked": "2026-12-28",
+  "done": true
+ },
+ "argentina": {
+  "url": "https://www.ifbbpro.com/competition/2026-argentina-sur-pro-cup/",
+  "res": [
+   {
+    "d": "男子健体",
+    "t": [
+     "Vitor Chaves",
+     "Francisco Martinez",
+     "Rafael Oliveira"
+    ],
+    "c": [
+     "Brazil",
+     "Paraguay",
+     "Brazil"
+    ]
+   },
+   {
+    "d": "比基尼",
+    "t": [
+     "Amanda Campos",
+     "Beatriz Maiara Rocha Da Silva",
+     "Carolina Coria"
+    ],
+    "c": [
+     "Brazil",
+     "Brazil",
+     "Argentina"
+    ]
+   }
+  ],
+  "checked": "2026-12-28",
+  "done": true
  }
 }
